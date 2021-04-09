@@ -44,7 +44,7 @@ Using a 2000mAh, the low battery warning switched on after around 21 hours, with
 <li>9x M3x8mm countersunk bolts</li>
 <li>1x M5x22mm bolt</li>
 <li>1x M5 nut</li>
-</li>
+</ul>
 
 ## Sourcing parts
 <b>DFRobot SEN0158</b><br>
