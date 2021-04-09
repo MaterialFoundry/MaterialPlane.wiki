@@ -1,5 +1,7 @@
 # This wiki is a work in progress!
 
+## <a href="https://github.com/CDeenen/MaterialPlane/wiki/Current-State-of-Material-Plane">Current state of Material Plane</a>
+
 # Material Plane
 Material Plane is a <a href="https://foundryvtt.com/">Foundry VTT</a> module that allows physical minis to be tracked by Foundry when using a horizontally mounted TV. This allows you to bring the joy of physical minis into Foundry.<br>
 <br>
@@ -9,10 +11,25 @@ You can use any TV, monitor or projector for this.
 
 [![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Module/img/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
 
-# Theory of Operation
-TLDR: You press a switch on the mini's base, the corresponding token moves.<br>
+# Instructions
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Theory-of-Operation">Theory of Operation</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Requirements">Requirements</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Getting-Started">Getting Started</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Module Settings</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Arduino-Instructions">Sensor Module Firmware Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Sensor Module Build Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">IR Base Build Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Sensor Calibration</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
+
+# Software Versions & Module Incompatibilities
+<b>Foundry VTT:</b> Tested on 0.6.6<br>
+<b>Module Incompatibilities:</b> When moving tokens, Foundry's click and drag system is bypassed. So modules that depend on that functionality might not work.<br>
+
+# Feedback
+If you have any suggestions or bugs to report, feel free to contact me on Discord (Cris#6864), or send me an email: cdeenen@outlook.com.
+
+# Credits
+<b>Author:</b> Cristian Deenen (Cris#6864 on Discord)<br>
 <br>
-Minis are placed on top of 3D printed bases that contain IR LEDs. These LEDs are powered by a CR2032 battery that's located in the base, and the LED is switched on using a small switch on the side of the base. An IR sensor (DFRobot SEN0158), which is basically a stand-alone WiiMote camera, interfaces with an ESP32 microcontroller using I2C, and gives the coordinates and intensity of up to 4 IR points.<br>
-To move a token, the switch on the base is pressed, turning on the LED, which is then tracked by the IR sensor. The sensor gives coordinates relative to the sensor's field of view, and are inaccurate due to perspective (the sensor won't be exactly above the TV), so the microcontroller performs a homography transform to project these points on a flat plane (it requires a calibration procedure to find the edge of the screen, by measuring 4 points). Using this calibration, you can place the sensor anywhere, and at any angle, as long as the sensor can see the whole screen.<br>
-The calibrated coordinates can then be mirrored or rotated to correspond with the on-screen coordinate system. So in the end, the microcontroller sends out X and Y coordinates between 0 and 1023, relative to the screen, and an intensity value (0-255) over a websocket to Foundry.<br>
-Foundry then searches for tokens that are close enough to these coordinates, selects the right token, and moves the token so it follows the physical mini.
+Please consider supporting me on <a href="https://www.patreon.com/materialfoundry">Patreon</a>, and feel free to join the Material Foundry <a href="https://discord.gg/3hd4G6TkmA">Discord</a> server.
