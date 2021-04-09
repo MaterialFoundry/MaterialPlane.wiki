@@ -30,3 +30,7 @@ The bases will connect to the dock through spring terminals, and will be held do
 <br>
 <b>Concept art of the charging dock</b><br>
 ![bases](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/MP_Dock_ConceptArt.png)
+
+## The Module and Current Hardware
+Due to my focus on developing new hardware, I have unfortunately neglected support for the old hardware and the module itself.<br>
+Since I'm getting closer to releasing the new hardware, I've spent more time improving the module, and I'll be releasing a new version soon. I will also implement all (applicable) improvements of the new sensor module firmware in the old hardware. Not only is this necessary in order for the old hardware to be compatible with the new module release, but there's also a lot of improvements, especially with regards to setting up the system and handling the token movement that can easily be applied to the old hardware, greatly improving the user experience.
