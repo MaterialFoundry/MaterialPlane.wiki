@@ -7,6 +7,10 @@ You need the following for this module to work:
 </ul>
 Currently you'll have to source everything yourself. I might consider selling parts or complete kits if there's enough demand (let me know if you'd be interested).
 
+### Horizontally mounted TV
+This is pretty self-explanatory. You'll need a TV, or something similar (monitor/projector). You do have to consider the size of your TV, due to the limited detection angle of the sensor. Take a look at the graph below. On the horizontal axis is the TV size, and the vertical axis the distance between the front of the sensor and the top of the TV (assuming perfect alignment, and having the sensor pointed straight down). For example, for a 42" TV you need approximately 157cm (61.8"), add an additional 10cm (4") for the size of the sensor unit, so you'll need 167cm (65.8") from TV to ceiling. You can angle the sensor a bit to create more distance, but the graph should give a reasonable indication of what distance you'll need.<br>
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Module/img/MP_MinDistance.png" width="500">
+
 ### IR Sensor Module
 I recommend building <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">this</a> sensor module. But Material Plane will work fine with just using a generic ESP32 and DFRobot IR sensor.<br>
 See the above link for a full BOM and building instructions for the full sensor unit.
