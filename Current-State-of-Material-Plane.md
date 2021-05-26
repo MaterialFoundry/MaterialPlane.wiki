@@ -14,7 +14,7 @@ The new sensor module uses a better tracking sensor. It has a higher resolution,
 Using a remote control sensor, together with the new bases the sensor module can identify the base (each base has its own identification number), allowing you to link a base to a specific actor/token. This makes the system more reliable, since it no longer relies on the detected position to figure out which token is closest to the base.<br>
 Using this identification, the new sensor module can also identify special tools, such as a (not yet developed) pen that could be used to interact with Foundry, for example to select things, open doors, draw on the canvas, etc. It will basically turn your TV into a digital whiteboard. This could technically be done with the old hardware, but it wouldn't be as seamless, since it'd require you to manually toggle 'pen mode' on or off through a mouse click or keyboard shortcut.<br>
 <br>
-<b>Current revision</b><br>
+<b>Current hardware</b><br>
 ![PCBs](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/SensorBaseAndDock.jpg)
 
 ### IR Bases
