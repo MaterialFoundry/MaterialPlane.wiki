@@ -6,23 +6,22 @@ I have gone through multiple prototypes, getting closer to a final version.<br>
 <br>
 You can find a quick demonstration of the current hardware [here](https://www.youtube.com/watch?v=K3RhkTjiXv4).
 
-## The new hardware
-The new hardware has some clear advantages over the old (currently available) hardware.
+![](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/SensorBaseAndDock.jpg)
 
 ### Sensor Module
 The new sensor module uses a better tracking sensor. It has a higher resolution, it has much more configuration options to filter out noise and find the perfect brightness setting, it can track up to 16 points instead of 4 (although your computer will probably not be able to handle moving that many tokens at the same time).<br>
 Using a remote control sensor, together with the new bases the sensor module can identify the base (each base has its own identification number), allowing you to link a base to a specific actor/token. This makes the system more reliable, since it no longer relies on the detected position to figure out which token is closest to the base.<br>
 Using this identification, the new sensor module can also identify special tools, such as a (not yet developed) pen that could be used to interact with Foundry, for example to select things, open doors, draw on the canvas, etc. It will basically turn your TV into a digital whiteboard. This could technically be done with the old hardware, but it wouldn't be as seamless, since it'd require you to manually toggle 'pen mode' on or off through a mouse click or keyboard shortcut.<br>
 <br>
-<b>Current hardware</b><br>
-![PCBs](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/SensorBaseAndDock.jpg)
+
+![](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/20210420_232709.jpg)
 
 ### IR Bases
 The new bases use an accelerometer to enable the base, instead of a button. So it detects acceleration, either in the form of movement or by angling the base (measuring gravitational acceleration). This makes it much easier to move the base when its surrounded by other minis, and allows you to pick up a base by grabbing the mini (if you've glued them together, or if you use magnets to hold them together) which automatically activates the base.<br>
 The new bases are powered using rechargeable batteries, so you don't need to have a stack of batteries at hand (on the other hand, this means that you have to remember to recharge the bases before the gaming session). They can be charged on a charging dock (see below).<br>
 The bases have magnets in them in order to mount minis. If you glue a small magnet to the bottom of a mini it's strong enough to pick up the base by grabbing the mini. There's additional magnets in the bottom to hold the base onto the charging dock.<br>
 <br>
-<b>Current IR bases</b><br>
+
 ![bases](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/Base.jpg)
 
 ### Charging Dock
