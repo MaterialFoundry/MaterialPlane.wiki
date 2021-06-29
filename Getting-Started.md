@@ -2,7 +2,7 @@ Please make sure you've done the following:<br>
 <ul>
 <li>Got all the components for the sensor module: <a href="https://github.com/CDeenen/MaterialPlane#ir-sensor-module">minimal</a> or <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#full-sensor">full sensor</a></li>
 <li>Build the enclosure, or some other way to mount the sensor: <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#sensor-mount">minimal</a> or <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#build-instructions-1">full sensor</a></li>
-<li>Installed the <a href="https://github.com/CDeenen/MaterialPlane/tree/master/Arduino#arduino-code">Arduino code</a></li>
+<li>Installed the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Arduino code</a></li>
 <li>Made one or more <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#ir-bases">IR bases</a></li>
 <li>Installed the Foundry module</li>
 <li>Set up the module settings (see below)</li>
