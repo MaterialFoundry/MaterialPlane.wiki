@@ -1,8 +1,8 @@
 This page contains instructions on how to install the firmware onto the Material Plane sensor.<br>
 Depending on what hardware you have, you will need to follow a different guide:<br>
-For the beta kit sensor, follow [this](https://github.com/CDeenen/MaterialPlane/wiki/Arduino-Instructions/#beta-kit-sensor) guide.<br>
-For the DIY sensor, follow [this](https://github.com/CDeenen/MaterialPlane/wiki/Arduino-Instructions/#diy-sensor) guide.<br>
-After following one of those guides, please continue to the [configuration](https://github.com/CDeenen/MaterialPlane/wiki/Arduino-Instructions/#configuration) guide.<br>
+For the beta kit sensor, follow [this](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#beta-kit-sensor) guide.<br>
+For the DIY sensor, follow [this](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#diy-sensor) guide.<br>
+After following one of those guides, please continue to the [configuration](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#configuration) guide.<br>
 
 # Beta Kit Sensor
 <ol>
