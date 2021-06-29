@@ -16,7 +16,7 @@ You can use any TV, monitor or projector for this.
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Requirements">Requirements</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Getting-Started">Getting Started</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Module Settings</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Arduino-Instructions">Sensor Module Firmware Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Sensor Module Installation Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Sensor Module Build Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">IR Base Build Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Sensor Calibration</a><br>
