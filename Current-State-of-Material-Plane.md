@@ -24,12 +24,12 @@ The bases have magnets in them in order to mount minis. If you glue a small magn
 
 ![bases](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Img/Beta Hardware/Base.jpg)
 
-### Charging Dock
-I'm also working on a charging dock. Currently it can charge 4 bases at the same time, powered through a usb-c port. Additionally, it will be able to program the bases so the firmware can be updated.<br>
-The bases will connect to the dock through spring terminals, and will be held down using magnets.<br>
+### IR Pen
+The IR pen is a multi-functional tool that can be used to perform various functions, such as opening doors, placing templates, measuring distances, etc.<br>
+You can find a demonstration of the pen [here](https://youtu.be/va-0eVUv_Zc).
 <br>
 
-## The Module and Current Hardware
-Due to my focus on developing new hardware, I have unfortunately neglected support for the old hardware and the module itself.<br>
-Since I'm getting closer to releasing the new hardware, I've spent more time improving the module, and I'll be releasing a new version soon. I will also implement all (applicable) improvements of the new sensor module firmware in the old hardware. Not only is this necessary in order for the old hardware to be compatible with the new module release, but there's also a lot of improvements, especially with regards to setting up the system and handling the token movement that can easily be applied to the old hardware, greatly improving the user experience.<br>
-I expect that I'll be able to release new version of the module and the Arduino firmware in a few weeks.
+### Charging Dock
+The charging dock is used to charge and program the bases and pen. Currently it can charge 4 bases at the same time, powered through a usb-c port. 
+The bases will connect to the dock through spring terminals, and will be held down using magnets.<br>
+<br>
