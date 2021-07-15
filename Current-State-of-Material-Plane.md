@@ -6,7 +6,7 @@ I have gone through multiple prototypes, getting closer to a final version.<br>
 <br>
 You can find a quick demonstration of the current hardware [here](https://www.youtube.com/watch?v=K3RhkTjiXv4).
 
-![](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/SensorBaseAndDock.jpg)
+![](https://github.com/CDeenen/MaterialPlane/tree/master/Img/Beta%20Hardware/SensorBaseAndDock.jpg)
 
 ### Sensor Module
 The new sensor module uses a better tracking sensor. It has a higher resolution, it has much more configuration options to filter out noise and find the perfect brightness setting, it can track up to 16 points instead of 4 (although your computer will probably not be able to handle moving that many tokens at the same time).<br>
@@ -14,7 +14,7 @@ Using a remote control sensor, together with the new bases the sensor module can
 Using this identification, the new sensor module can also identify special tools, such as a (not yet developed) pen that could be used to interact with Foundry, for example to select things, open doors, draw on the canvas, etc. It will basically turn your TV into a digital whiteboard. This could technically be done with the old hardware, but it wouldn't be as seamless, since it'd require you to manually toggle 'pen mode' on or off through a mouse click or keyboard shortcut.<br>
 <br>
 
-![](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/20210420_232709.jpg)
+![](https://github.com/CDeenen/MaterialPlane/tree/master/Img/Beta%20Hardware/20210420_232709.jpg)
 
 ### IR Bases
 The new bases use an accelerometer to enable the base, instead of a button. So it detects acceleration, either in the form of movement or by angling the base (measuring gravitational acceleration). This makes it much easier to move the base when its surrounded by other minis, and allows you to pick up a base by grabbing the mini (if you've glued them together, or if you use magnets to hold them together) which automatically activates the base.<br>
@@ -22,7 +22,7 @@ The new bases are powered using rechargeable batteries, so you don't need to hav
 The bases have magnets in them in order to mount minis. If you glue a small magnet to the bottom of a mini it's strong enough to pick up the base by grabbing the mini. There's additional magnets in the bottom to hold the base onto the charging dock.<br>
 <br>
 
-![bases](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Module/img/Base.jpg)
+![bases](https://github.com/CDeenen/MaterialPlane/tree/master/Img/Beta%20Hardware/Base.jpg)
 
 ### Charging Dock
 I'm also working on a charging dock. Currently it can charge 4 bases at the same time, powered through a usb-c port. Additionally, it will be able to program the bases so the firmware can be updated.<br>
