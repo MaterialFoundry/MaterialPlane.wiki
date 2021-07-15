@@ -1,6 +1,6 @@
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/3D%20Models/img/Bases.jpg" width="500">
-
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/3D%20Models/img/MiniWithBase.jpg" width="500">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/Bases.jpg" width="500">
+ <BR CLEAR="right" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/MiniWithBase.jpg" width="500">
 
 ### BOM
 1x Base<br>
@@ -15,7 +15,7 @@ Superglue<br>
 
 All components should be easy to find, except for the microswitch. Unfortunately I do now know the manufacturer or part number, because I bought it off eBay. If you search for 'switch 3x6x5', you should be able to find it. Just make sure it looks like the one in the photo below. You should be able to get them really cheap (approx. $0.10 each).
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/3D%20Models/img/Switches.jpg" width="500">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/Switches.jpg" width="500">
 
 ### Build Instructions
 Currently, the only available bases are ones designed to be printed with a resin printer. The features around the LED are very thin, making it difficult to print using FDM, though with a small nozzle, it might be possible. If you do not own a 3D printer, and you do not know anyone who does, you could try 3D printing services like <a href="https://https://www.3dhubs.com">3D Hubs</a>, or try a 3D printing Facebook group. I might consider selling bases in the future, please let me know if you'd be interested.<br>
@@ -30,5 +30,5 @@ Currently, the only available bases are ones designed to be printed with a resin
 -Insert the CR2032 battery, positive side facing up<br>
 -Attach the felt, and cut to size<br>
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/3D%20Models/img/BaseBottom.jpg" width="500">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/3D%20Models/img/BaseBottomBattery.jpg" width="500">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/BaseBottom.jpg" width="500">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/BaseBottomBattery.jpg" width="500">
