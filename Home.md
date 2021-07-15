@@ -9,7 +9,7 @@ The system consists of an IR sensor, and IR enabled mini bases. These bases cont
 <br>
 You can use any TV, monitor or projector for this.
 
-[![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Module/img/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
+[![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Img/Other/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
 
 # Instructions
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Theory-of-Operation">Theory of Operation</a><br>
@@ -23,7 +23,7 @@ You can use any TV, monitor or projector for this.
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
 
 # Software Versions & Module Incompatibilities
-<b>Foundry VTT:</b> Tested on 0.6.6<br>
+<b>Foundry VTT:</b> 0.8.6-0.8.8<br>
 <b>Module Incompatibilities:</b> When moving tokens, Foundry's click and drag system is bypassed. So modules that depend on that functionality might not work.<br>
 
 # Feedback
