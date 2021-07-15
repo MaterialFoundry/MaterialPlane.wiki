@@ -1,8 +1,9 @@
-Currently new hardware for Material Plane is being developed. The plan is to release this as pre-built kits, possibly using Kickstarter.<br>
+Currently new hardware for Material Plane is being developed. The plan is to release this as pre-built kits using Kickstarter.<br>
 This page will give a quick overview of the current state.
 
-# Current State as of May 2021
+# Current State as of July 2021
 I have gone through multiple prototypes, getting closer to a final version.<br>
+Right now I'm working on beta kits that will be sent out to a select group of people on the Material Foundry Discord server. Currently, the global silicon shortage is giving a lot of trouble, but ff everything is going well I hope to launch a Kickstarter in a few months.<br>
 <br>
 You can find a quick demonstration of the current hardware [here](https://www.youtube.com/watch?v=K3RhkTjiXv4).
 
