@@ -1,12 +1,11 @@
 Please make sure you've done the following:<br>
 <ul>
-<li>Got all the components for the sensor module: <a href="https://github.com/CDeenen/MaterialPlane#ir-sensor-module">minimal</a> or <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#full-sensor">full sensor</a></li>
-<li>Build the enclosure, or some other way to mount the sensor: <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#sensor-mount">minimal</a> or <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#build-instructions-1">full sensor</a></li>
-<li>Installed the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Arduino code</a></li>
-<li>Made one or more <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models#ir-bases">IR bases</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Built a sensor unit</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Installed the Arduino code</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">Made one or more IR bases</a></li>
 <li>Installed the Foundry module</li>
-<li>Set up the module settings (see below)</li>
-<li>Set up the IR sensor settings in the calibration menu, and calibrated the sensor (see below)</li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Set up the module settings</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Set up the IR sensor settings in the calibration menu, and calibrated the sensor</a></li>
 <li>Disabled SSL in Foundry. Unfortunately SSL is currently not supported (see below)</li>
 </ul>
 
