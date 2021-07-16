@@ -1,8 +1,7 @@
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationMenu.png" align="right" HSPACE="5" width="350">
 Before the module can be used, it has to be calibrated. The calibration values are stored, so a recalibration is only necessary when either the sensor, or the TV has been moved.<br>
 <br>
-You can access the calibration menu from the game settings on the right of the GM's screen. There should be a new button.<br>
-
+You can access the calibration menu from the game settings on the right of the GM's screen, or the TV client's screen (as set up in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">module settings</a>. There should be a new button.<br>
 
 <br>
 The calibration menu has 3 sections: Coordinates, Settings, and Calibration.
