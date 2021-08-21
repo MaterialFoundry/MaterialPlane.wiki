@@ -8,7 +8,7 @@ After following one of those guides, please continue to the [configuration](http
 <ol>
 <li>Download the latest version of <a href="https://www.arduino.cc/">Arduino</a></li>
 <li>Download and install the <a href="https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them">USB drivers</a></li>
-<li>Add the ESP32 boards to Arduino. To do so, follow <a href="https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md">this</a> guide</li>
+<li>Add the ESP32 boards to Arduino. To do so, follow <a href="https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html">this</a> guide</li>
 <li>Download the latest sensor release from <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases">here</a> and extract the .zip file</li>
 <li>Open Sensor.ino, go to the 'userSettings.h' tab, and make sure that at 'HW_VERSION', only 'HW_BETA' is defined (uncommented)</li>
 <li>Click 'Tools', 'Board', 'ESP32 Arduino', and then select 'Node32s'</li>
@@ -19,8 +19,8 @@ After following one of those guides, please continue to the [configuration](http
 # DIY Sensor
 <ol>
 <li>Download the latest version of <a href="https://www.arduino.cc/">Arduino</a></li>
-<li>Download and install the <a href="https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers">USB drivers</a>USB drivers</a></li>
-<li>Add the ESP32 boards to Arduino. To do so, follow <a href="https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md">this</a> guide</li>
+<li>Download and install the <a href="https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers">USB drivers</a></li>
+<li>Add the ESP32 boards to Arduino. To do so, follow <a href="https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html">this</a> guide</li>
 <li>Download the latest sensor release from <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases">here</a> and extract the .zip file</li>
 <li>Open Sensor.ino, go to the 'userSettings.h' tab, and make sure that at 'HW_VERSION', only 'HW_DIY_BASIC' or 'HW_DIY_FULL' is defined (uncommented), depending on what variant you've made</li>
 <li>If necessary, change the pins for the I2C bus for the IR sensor, the LEDs (FULL sensor only) and USB_ACTIVE (FULL sensor only)</li>
