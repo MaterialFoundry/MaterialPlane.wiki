@@ -49,7 +49,7 @@ The sensor will send the update command whenever it first connects to the client
     "offsetX": [offset x value (int, -100 - 100)],
     "offsetY": [offset y value (int, -100 - 100)],
     "calibrationEnable": [calibration enabled (bool)],
-    "offsetEnabled": [offset calibration enabled (bool)]
+    "offsetEnabled": [calibration offset enabled (bool)]
   },
   "sett": {
     "debug": [debug output enabled (bool)],
@@ -95,22 +95,22 @@ Here is a list of all the commands you can send:
  GET WS CLIENTS                                         - Connected clients to the websocket server
 
  SET/GET IR AVERAGE [average count (int, 0 - 20)]	- Average count
- SET/GET IR FRAMEPERIOD [frameperiod]	- float (ms)
- SET/GET IR EXPOSURE [exposure]		- float (ms)
- SET/GET IR GAIN [gain]			- float
- SET/GET IR BRIGHTNESS [brightness]	- 8bit integer
- SET/GET IR NOISE [noise]		- 8bit integer
- SET/GET IR MINAREA [area]		- 8bit integer
- SET/GET IR MAXAREA [area]		- 16bit integer
- SET/GET IR POINTS [points]		- 0 to 16, integer
+ SET/GET IR FRAMEPERIOD [frameperiod (float, 5 - 100)]	- IR Sensor frame period in ms
+ SET/GET IR EXPOSURE [exposure (float, 0.02 - 13)]	- IR sensor exposure in ms
+ SET/GET IR GAIN [gain (float, 1 - 89)]			- IR sensor gain
+ SET/GET IR BRIGHTNESS [brightness (int, 0 - 255)]	- IR sensor brightness threshold
+ SET/GET IR NOISE [noise (int, 0 - 255)]		- IR sensor noise threshold
+ SET/GET IR MINAREA [area (int, 0 - 255)]		- IR sensor minimum area
+ SET/GET IR MAXAREA [area (int, 0 - 65535)]		- IR sensor maximum area
+ SET/GET IR POINTS [points (int, 0 - 16)]		- IR sensor maximum detectable points
 
- PERFORM CALIBRATION [method]		- SINGLE/MULTI
- PERFORM OFFSET [method]		- SINGLE/MULTI
- SET/GET CAL CALIBRATION [enable]	- TRUE/FALSE
- SET/GET CAL OFFSET [enable]		- TRUE/FALSE
- SET/GET CAL MIRRORX [enable]		- TRUE/FALSE
- SET/GET CAL MIRRORY [enable]		- TRUE/FALSE
- SET/GET CAL ROTATION [rotation]	- TRUE/FALSE
- SET/GET CAL OFFSETX [offset]		- 16bit integer
- SET/GET IR OFFSETY [offset]		- 16bit integer
+ PERFORM CALIBRATION [method (String)]		        - Perform calibration using the selected method (SINGLE/MULTI)
+ PERFORM OFFSET [method (String)]		        - Perform offset calibration using the selected method (SINGLE/MULTI)
+ SET/GET CAL CALIBRATION [enable (bool)]	        - Calibration enable state
+ SET/GET CAL OFFSET [enable (bool)]		        - Calibration offset enable state
+ SET/GET CAL MIRRORX [enable (bool)]		        - Mirror X enable state
+ SET/GET CAL MIRRORY [enable (bool)]		        - Mirror Y enable state
+ SET/GET CAL ROTATION [rotation (bool)]	                - Rotation enable state
+ SET/GET CAL OFFSETX [offset (int, -100 - 100)]		- Offset X value
+ SET/GET IR OFFSETY [offset (int, -100 - 100)]		- Offset Y value
 ```
