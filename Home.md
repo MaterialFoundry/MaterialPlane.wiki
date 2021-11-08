@@ -20,6 +20,7 @@ You can use any TV, monitor or projector for this.
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Sensor Module Build Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">IR Base Build Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Sensor Calibration</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">Improving Performance</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
 
 # Software Versions & Module Incompatibilities
