@@ -5,11 +5,14 @@ This guide will go through all the required steps for setting up and using the b
 
 # Contents
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
-> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
-> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
-> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
-> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
-* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-firmware">Updating the Firmware</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-setup">Initial Setup</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-base-or-pen-firmware">Updating the Base or Pen Firmware</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
 
 # Charging the Hardware
 You will need to charge at least the bases and sensor, and potentially also the pen. If you have the sensor charging dock expansion, you can charge everything from the dock, otherwise you'll need to charge the sensor separately.<br>
@@ -90,7 +93,7 @@ Before you can update the firmware, you'll need to properly set up your computer
 7. In the same Boards Manager, search for `megaTinyCore` and press 'Install'
 8. Install the <a href="https://github.com/me-no-dev/arduino-esp32fs-plugin#installation">ESP32 filesystem uploader</a>
 
-## Updating the Base or Pen firmware
+## Updating the Base or Pen Firmware
 You can update the base or pen firmware through the dock. For the bases, you have to use the top-left charging location (if the USB connector is to the left, it's the charging location with 3 spring terminals), for the pen, you connect it as if you'd charge the pen.<br>
 You cannot have a base in the base update location, and the pen connected at the same time while updating the firmware.<br>
 The base or pen that you want to update needs to be switched on. For the base, with the LED side facing up, and the slide switch facing you, move the slider to the left. For the pen, with the bolt side facing up, and the slide switch facing you, move the slider to the right.
