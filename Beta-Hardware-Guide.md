@@ -4,6 +4,12 @@
 This guide will go through all the required steps for setting up and using the beta Material Plane hardware. 
 
 # Contents
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
+> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
+> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
+> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
+> <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
 
 # Charging the Hardware
 You will need to charge at least the bases and sensor, and potentially also the pen. If you have the sensor charging dock expansion, you can charge everything from the dock, otherwise you'll need to charge the sensor separately.<br>
@@ -70,7 +76,7 @@ The top of the sensor charging dock expansion has 2 spring terminals that mate w
 
 Due to a mistake in the hardware, on the dock expansion the sensor will not display its charging state when the sensor is switched off. Leaving the sensor on while charge will not damage it, so if you want charging feedback, you'll have to leave the sensor on. It will still charge the sensor (assuming all the pins are properly lined up).
 
-# Firmware Update
+# Updating the Firmware
 The bases, pen and sensor all use firmware that might need to be updated. Please follow the instruction below to do this.
 
 ## Initial Setup
