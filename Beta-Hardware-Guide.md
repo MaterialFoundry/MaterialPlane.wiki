@@ -4,6 +4,13 @@
 This guide will go through all the required steps for setting up and using the beta Material Plane hardware. 
 
 # Contents
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Hardware Overview</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Base</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Pen</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Sensor</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock Expansions</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Sensor Mount</a>
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
@@ -13,6 +20,20 @@ This guide will go through all the required steps for setting up and using the b
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-setup">Initial Setup</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-base-or-pen-firmware">Updating the Base or Pen Firmware</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
+
+# Hardware Overview
+
+## Base
+
+## Pen
+
+## Sensor
+
+## Dock
+
+## Dock Expansions
+
+## Sensor Mount
 
 # Charging the Hardware
 You will need to charge at least the bases and sensor, and potentially also the pen. If you have the sensor charging dock expansion, you can charge everything from the dock, otherwise you'll need to charge the sensor separately.<br>
