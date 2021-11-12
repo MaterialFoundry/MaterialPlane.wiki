@@ -74,5 +74,41 @@ Due to a mistake in the hardware, on the dock expansion the sensor will not disp
 The bases, pen and sensor all use firmware that might need to be updated. Please follow the instruction below to do this.
 
 ## Initial Setup
-Before you can update the firmware, you'll need to properly set up your computer:
-1. Download 
+Before you can update the firmware, you'll need to properly set up your computer. You have to do this once:
+1. Download the latest version of <a href="https://www.arduino.cc/">Arduino</a>
+2. Download and install the <a href="https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them">USB drivers</a>
+3. Open the Arduino software, go into 'File' -> 'Preferences' and click the icon to the right of 'Additional Boards Manager URLs'
+4. Add the following 2 lines (need to be on their own line): `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json` and `http://drazzy.com/package_drazzy.com_index.json`
+5. Exit out of the preferences, and click 'Tools'-> 'Board: ...' -> 'Boards Manager...'
+6. At the top, search for `esp32`, then click the version pulldown to the left of 'Install' and select `1.0.6`, then press 'Install'. Versions later than 1.0.6 are currently not supported
+7. In the same Boards Manager, search for `megaTinyCore` and press 'Install'
+8. Install the <a href="https://github.com/me-no-dev/arduino-esp32fs-plugin#installation">ESP32 filesystem uploader</a>
+
+## Updating the Base or Pen firmware
+You can update the base or pen firmware through the dock. For the bases, you have to use the top-left charging location (if the USB connector is to the left, it's the charging location with 3 spring terminals), for the pen, you connect it as if you'd charge the pen.<br>
+You cannot have a base in the base update location, and the pen connected at the same time while updating the firmware.<br>
+The base or pen that you want to update needs to be switched on. For the base, with the LED side facing up, and the slide switch facing you, move the slider to the left. For the pen, with the bolt side facing up, and the slide switch facing you, move the slider to the right.
+
+1. Download the latest release (Base.zip or Pen.zip under 'Assets') for the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases?q=base&expanded=true">base</a> or <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases?q=pen&expanded=true">pen</a>
+2. Extract the .zip file and open Base.ino or Pen.ino in the Arduino software
+3. In the Arduino software, click 'Tools' -> 'Board: ...' -> 'megaTinyCore' -> 'ATtiny3226/3216/1626...'
+4. Click 'Tools' -> 'Chip or Board: ...' -> 'ATtiny416'
+5. Click 'Tools' -> 'Clock ...' -> '5MHz internal'
+6. Make sure the dock is not connected and click 'Tools' and see which ports are available under 'Port' (if any)
+7. Connect the dock and click 'Tools' -> 'Port: xxx' and select the port that has just appeared
+8. Make sure the pen or base is switched on and you don't have both a base on the top-left charging location and a pen connected to its charging spot
+9. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
+10. The firmware will now compile and be uploaded. If all went well, near the bottom it should say `Done uploading.`
+
+## Updating the Sensor Firmware
+You can update the sensor by connecting it to your computer through the USB-C port.
+
+1. Download the latest release (Sensor.zip under 'Assets') for the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases?q=sensor&expanded=true">sensor</a>
+2. Extract the .zip file and open Sensor.ino in the Arduino software
+3. In the Arduino software, click 'Tools' -> 'Board: ...' -> 'ESP32 Arduino' -> 'ESP32 Dev Module'
+4. Make sure the seensor is not connected and click 'Tools' and see which ports are available under 'Port' (if any)
+5. Connect the sensor and click 'Tools' -> 'Port: xxx' and select the port that has just appeared
+6. Go into the 'userSettings.h' tab, and make sure that under 'HW_VERSION', `#define HW_BETA` is uncommented (remove '//', '#define' should be dark green)
+9. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
+10. The firmware will now compile and be uploaded. Please note that the compilation might take a while. If all went well, near the bottom it should say `Done uploading.`
+11. Click 'Tools -> 'ESP32 Sketch Data Upload', which will upload the webserver files. If all went well, near the bottom it should say `SPIFFS Image Uploaded`
