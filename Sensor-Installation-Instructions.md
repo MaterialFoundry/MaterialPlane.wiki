@@ -46,7 +46,7 @@ The sensor should now be connected to your access point, so you can connect your
 
 ## Firmware v2.0.1/ Fallback Method
 <ol>
-<li>Open the 'Serial Monitor' in the top-right</li>
+<li>Open the 'Serial Monitor' in the Arduino software, in the top-right</li>
 <li>In the 'Serial Monitor', in the bottom right, set the line-ending to 'Both NL & CR' and set the baud to '250000'</li>
 <li>Send the `GET STATUS` command (type it into the textbox in the top, and press enter or press 'Send'</li>
 <li>You should now see a list of settings. Make sure that 'Hardware Version' is correct</li>
