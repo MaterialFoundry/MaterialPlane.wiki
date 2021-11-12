@@ -122,7 +122,7 @@ You can update the sensor by connecting it to your computer through the USB-C po
 10. The firmware will now compile and be uploaded. Please note that the compilation might take a while. If all went well, near the bottom it should say `Done uploading.`
 11. Click 'Tools -> 'ESP32 Sketch Data Upload', which will upload the webserver files. If all went well, near the bottom it should say `SPIFFS Image Uploaded`
 
-# Using the Hardware
+# Sensor Configuration
 
 ## Initial Sensor Setup
 For this guide, I will assume that you use the sensor in a standard configuration. This means that it is connected to your local WiFi network, your Foundry server is run locally and unsecured (no SSL), and the sensor connects to Foundry directly (without Material Server, and over WiFi). Guides for setup variations will follow at a later time.<br>
@@ -146,3 +146,56 @@ If you run into any issues during this process, please refer to the <a href="htt
 5. We want to connect the sensor to your WiFi. You can get a list of WiFi stations it can see by sending the `SCAN WIFI` command
 6. To connect to your WiFi station, send the following command: `SET WIFI SSID "[ssid name]" "[password]"`. The 'ssid name' and 'password' fields are case sensitive. The sensor should then attempt to connect to the internet. If it's successful, it'll print 'WiFi connected with IP address: ...'
 7. Send the `GET STATUS` command again and test if 'Connected' is set to 'True'
+
+## Sensor Webserver
+The sensor webserver can be accessed through http://materialsensor.local/ when the sensor is either connected to the same WiFi network as your computer, or when your computer connects to the network created by the sensor (see <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>)<br>
+The webserver can be used to configure all the sensor settings, and it can be used to check the status of various things, such as the battery or the WiFi connection. There are 3 tabs: 'Status', 'Network' and 'IR Tracker'.
+
+### Status Tab
+The first tab gives some information on the status of the sensor and the battery. Under the 'Status' section, you can double check that you've configured the firmware for the correct hardware (Beta), and what version of the firmware and webserver the sensor is running.
+
+<b>Status</b>
+* <b>Hardware Version</b>: Displays the hardware version as configured during a firmware upload (should be 'Beta)
+* <b>Firmware Version</b>: Displays the current firmware version
+* <b>Webserver Version</b>: Displays the current webserver version
+* <b>Debug Enable</b>: Can enable debugging over the USB port, should be off during normal operation
+* <b>Serial Output</b>: Enables the sensor to communicate over the USB port (instructions will follow later)
+
+<b>Battery</b>
+* <b>Charging State</b>: Indicates the charging state of the battery
+* <b>USB Connected</b>: Indicates whether the USB cable is connected
+* <b>Voltage</b>: Gives the battery voltage
+* <b>Percentage</b>: Gives the approximate battery life in percent
+<br>
+
+* <b>Reset Settings to Default Values</b>: Resets all the sensor settings (including WiFi configuration) to their defaults
+* <b>Restart Sensor</b>: Restarts the sensor
+
+### Network Tab
+The next tab is the ‘Network’ tab, which will be used to connect to your WiFi router and configure some network related settings.<br>
+At the top you’ll find some Status information. Connecting to a WiFi network is discussed in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>.<br>
+
+<b>Network Status</b>
+* <b>Connection status</b>: This can be either 'Connected' or 'Disconnected', and indicates whether or not the sensor is connected to a WiFi network
+* <b>SSID</b>: Gives the SSID (name of the network) that you've configured the sensor to connect to
+* <b>IP Address</b>: Displays the IP address of the sensor
+* <b>Name</b>: Displays and sets the name of the sensor, see below
+
+#### Name
+If you want, you can customize the name of the sensor. Changing this will do 2 things:
+1. To connect to the webserver, you will have to connect to http://[name].local/
+2. In the Foundry module settings, you will have to change the 'Sensor Module IP Address' to [name].local:30000
+
+When you have 2 or more sensors on the same network, you will have to assign each a unique name, otherwise, you can leave it default.
+
+<b>Access Points</b>
+* <b>Scan for access points</b>: Scan for local WiFi access points (networks). Will be displayed in the field below
+* <b>[list of access points]</b>: Displays a list of all nearby access points after scanning for them. Includes the SSID, signal strength and encryption type
+* <b>Password</b>: Fill in the password of the access point (if any)
+* <b>Connect</b>: Connect to the selected access point
+
+<b>Websocket</b>
+* <b>Mode</b>: Displays the websocket mode. Either 'Server' or 'Client'. Only 'Server' is currently supported
+* <b>Port</b>: Displays and configures the websocket port. Should only be changed if you know what you're doing. Changing it will require you to change the 'Sensor Module IP Address' in the module settings
+* <b>Connected Clients</b>: Displays how many clients are connected to the websocket server and their IP addresses
+
