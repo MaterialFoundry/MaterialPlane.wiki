@@ -41,6 +41,8 @@ This is a guide for setting up and using the Material Plane beta hardware.
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#calilbration-menu">Calibration Menu</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
@@ -403,6 +405,9 @@ For a setup where the sensor is located closer to the top bezel, the top bezel s
 For many groups, this would not work, because they want the players along the long sides of the TV to give them easier access to the whole TV. What you can do, is mount the sensor closer to the right side of the TV, and then have the GM sit on that side.<br>
 
 ## Optimal Sensor Configuration
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" align="right" width="400">
+
 To find the optimal sensor configuration, you'll want to have the sensor mounted in or near its final mounting position.<br>
 This configuration is performed either from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or the calibration screen **[insert hyperlink]**).<br>
 <br>
@@ -424,6 +429,8 @@ There are 2 settings that influence this, 'Frame Period' and 'Average Count'.
 
 Having a high update frequency will reduce any lag between base movement and token movement, but can be quite a burden on your computer. Try setting it as high as possible first (so set the frame period and average count low), and see how it performs, especially in a scene with many walls or lights. If you notice performance issues, try increasing the average count first. For more info on improving the performance, check <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">this</a> page.
 
+<BR CLEAR="right" />
+
 ## Sensor Calibration
 The sensing area of the sensor is bigger than your TV, and your TV is probably not perfectly aligned to the sensor (causing perspective, where the far side of the TV appears smaller than the near side). To fix this, the sensor needs to know the location of a detected base relative to the TV. This is done through something called a <a href="https://en.wikipedia.org/wiki/Homography">homography transorm</a>, for which the sensor needs to know where the 4 corners of your TV are. To do this, you need to perform a calibration procedure. This procedure is necessary whenever you move either the sensor, or the TV.<br>
 <br>
@@ -436,11 +443,17 @@ The latter is much faster, and can provide more reliable calibration, but requir
 Calibration has to be done from the Calibration screen in Foundry **[include hyperlink]**, which can be accessed from the 'Game Settings' sidebar tab in Foundry, from both the GM or TV client.
 
 ### Single Point Calibration
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationProcess.jpg" align="right" width="400">
+
 To perform single-point calibration, go into the 'Calibration' section in the calibration screen.<br>
 Make sure 'Offset Enabled' is off, set 'Calibration Method' to 'Single Point', and press 'Calibrate'.<br>
 If the TV client is connected, an overlay will be displayed, with 4 arrows pointing to each corner. A calibration popup will show for both the GM and TV client.<br>
 To perform the calibration, move a base to a corner of the TV, making sure that the table in the calibration popup is updated. Position the base so that the center of the base is on the corner of the TV, then either place the base down so the IR LED switches off, or place a finger on top of the IR LED (the right one on the base) so the sensor can no longer see it. You should see that below the table, a 5 second countdown will start. After this countdown, the sensor will lock in that calibration point. Before the countdown is finished, you can move the base, and reset the countdown. You can also press 'Next' if you don't want to wait for the countdown.<br>
 After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.<br>
+
+
+<BR CLEAR="right" />
 
 ### Multi Point Calibration
 
@@ -452,10 +465,39 @@ With the sensor calibrated, take a look at the 'Coordinates' section, and while 
 At this point, you can close the calibration screen, and try to move a token around. When you move a base around, you should see a red dot appear in Foundry, move that dot onto a token to 'grab' it. Check if the relative location of the token stays constant when you move the base around. If the distance between token and base increases or decreases a lot, you might want to consider recalibrating. If the relative distance stays constant, or only changes slightly, you can go back into the calibration screen and change the X and Y Offset, to make sure the token is exactly underneath the base.
 
 # Foundry Module
+To use Material Plane, you will need to install and configure the module.
 
 ## Installation
+There are 3 ways to install Material Plane. I suggest you use the first method. The second method doesn't really offer any advantages. The third method is mainly useful if you want to install an older version.
+
+* <b>Add-on Modules menu</b>: Return to the Foundry setup page, go into the 'Add-on Modules' menu, click 'Install Module', search for 'Material Plane' and the top-right, and press 'Install'
+* <b>Add-on Modules menu - manifest</b>: Return to the Foundry setup page, go into the 'Add-on Modules' menu, click 'Install Module', at the bottom, in the 'Manifest URL' field, fill in `https://raw.githubusercontent.com/CDeenen/MaterialPlane_Foundry/master/module.json`, and press 'Install'
+* <b>Manual</b>: Grab the latest release from <a href="https://github.com/CDeenen/MaterialPlane_Foundry/releases">here</a>, unzip 'MaterialPlane.zip', and move it into your Foundry modules folder
+
+After installing the module, you need to enable it. Launch your world, in the 'Game Settings' sidebar tab, click 'Manage Modules', and enable 'Material Plane'.
 
 ## Module Settings
+In the module settings, you can configure some module-specific settings. You can enter the module settings by clicking 'Configure Settings' in the 'Game Settings' sidebar tab, then click 'Module Settings' in the top right, and look for 'Material Plane'.
+
+## Calibration Menu
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="300">
+
+* <b>Enable Module</b>: Can be used to disable the module for the local client (not functional atm)
+* <b>Movement Method</b>: Sets the token movement and vision method. 'Default' is the default Foundry behavior, where vision is updated after a token is dropped. 'Live' updates the vision while a token is moved (similar to the 'Token Drag Vision' setting in the core settings). 'Step-by-Step' updates the token location and vision whenever a token is dragged onto a new grid space. Information on how these movements affect performance can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance#movement-method">here</a>
+* <b>Deselect Token After Drop</b>: When a token is moved, Foundry will automatically select it. When you finish moving the token, it will automatically deselect it if this setting is enabled, otherwise it will stay selected
+* <b>Draw Movement Marker</b>: Draws a square on the canvas while a token is being moved to indicate where the token will land when it is dropped. Valid grid spaces result in a green marker, invalid grid spaces (for example, due to wall collision) result in a red marker
+* <b>Non-Owned Movement</b>: Allows Material Plane to move NPC tokens. Vision will not be shared with the players. This must be enabled if you want to use Material Plane for NPCs.
+* <b>Hide Display Elements</b>: Enabling this will hide all the display elements in Foundry on the TV client. Pressing 'Ctrl' will unhide them
+* <b>Pen Menu Size</b>: Sets the size of the pen menu. Unit is relative to the grid size
+* <b>Target Name</b>: The name of the Foundry user that the TV client logs into. Material Plane is only active for that user
+* <b>Sensor Module IP Address</b>: The IP address and port of the sensor. By default this is 'materialsensor.local:30000'. If you've changed either the sensor name or the websocket port (in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab"webserver</a>), you will need to change this accordingly ('[name].local:[websocket port]')
+* <b>Use Material Server</b>: You can use <a href="https://github.com/CDeenen/MaterialServer">Material Server</a> (v1.0.3+) as a proxy in case your Foundry server is secured, or if you want to connect the sensor through USB
+* <b>Material Server IP Address</b>: The IP Address and port of Material Server. By default this is 'localhost:3001', but can be configured. More info <a href="https://github.com/CDeenen/MaterialServer#connecting-to-foundry">here</a>
+
+<BR CLEAR="right" />
+
+## IR Base Setup
 
 # Usage
 
