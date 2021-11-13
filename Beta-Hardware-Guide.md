@@ -478,7 +478,7 @@ After installing the module, you need to enable it. Launch your world, in the 'G
 ## Module Settings
 In the module settings, you can configure some module-specific settings. You can enter the module settings by clicking 'Configure Settings' in the 'Game Settings' sidebar tab, then click 'Module Settings' in the top right, and look for 'Material Plane'.
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="500">
 
 * <b>Enable Module</b>: Can be used to disable the module for the local client (not functional atm)
 * <b>Movement Method</b>: Sets the token movement and vision method. 'Default' is the default Foundry behavior, where vision is updated after a token is dropped. 'Live' updates the vision while a token is moved (similar to the 'Token Drag Vision' setting in the core settings). 'Step-by-Step' updates the token location and vision whenever a token is dragged onto a new grid space. Information on how these movements affect performance can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance#movement-method">here</a>
