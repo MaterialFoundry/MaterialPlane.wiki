@@ -61,8 +61,8 @@ The top of the base has 2 LEDs, a red indicator LED and an IR LED. Only the IR L
 The side near the LEDs has the power switch. With the LED side facing up, and the switch side facing you, the base powers on by sliding the switch to the left.<br>
 On the bottom of the base are 3 contacts. 2 of these are used for charging the base, while the third is used for programming the firmware. They interface with spring terminals on the dock.
 <BR CLEAR="right" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" width=50%>
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" width=50%>
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" height="350">
 <BR CLEAR="right" />
 
 ## Pen
