@@ -422,6 +422,31 @@ There are 2 settings that influence this, 'Frame Period' and 'Average Count'.
 Having a high update frequency will reduce any lag between base movement and token movement, but can be quite a burden on your computer. Try setting it as high as possible first (so set the frame period and average count low), and see how it performs, especially in a scene with many walls or lights. If you notice performance issues, try increasing the average count first. For more info on improving the performance, check <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">this</a> page.
 
 ## Sensor Calibration
+The sensing area of the sensor is bigger than your TV, and your TV is probably not perfectly aligned to the sensor (causing perspective, where the far side of the TV appears smaller than the near side). To fix this, the sensor needs to know the location of a detected base relative to the TV. This is done through something called a <a href="https://en.wikipedia.org/wiki/Homography">homography transorm</a>, for which the sensor needs to know where the 4 corners of your TV are. To do this, you need to perform a calibration procedure. This procedure is necessary whenever you move either the sensor, or the TV.<br>
+<br>
+There are 2 calibration methods:
+* <b>Single point calibration</b>: You calibrate each corner of your TV one at a time
+* <b>Multi point calibration</b>: You calibrate all corners at the same time
+
+The latter is much faster, and can provide more reliable calibration, but requires you to mount extra IR LEDs around your TV.
+
+Calibration has to be done from the Calibration screen in Foundry **[include hyperlink]**, which can be accessed from the 'Game Settings' sidebar tab in Foundry, from both the GM or TV client.
+
+### Single Point Calibration
+To perform single-point calibration, go into the 'Calibration' section in the calibration screen.<br>
+Make sure 'Offset Enabled' is off, set 'Calibration Method' to 'Single Point', and press 'Calibrate'.<br>
+If the TV client is connected, an overlay will be displayed, with 4 arrows pointing to each corner. A calibration popup will show for both the GM and TV client.<br>
+To perform the calibration, move a base to a corner of the TV, making sure that the table in the calibration popup is updated. Position the base so that the center of the base is on the corner of the TV, then either place the base down so the IR LED switches off, or place a finger on top of the IR LED (the right one on the base) so the sensor can no longer see it. You should see that below the table, a 5 second countdown will start. After this countdown, the sensor will lock in that calibration point. Before the countdown is finished, you can move the base, and reset the countdown. You can also press 'Next' if you don't want to wait for the countdown.<br>
+After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.<br>
+
+### Multi Point Calibration
+
+This is currently not functional. This will be fixed in a later update, at which time I will update these instructions.
+
+### Post-Calibration Configuration
+With the sensor calibrated, take a look at the 'Coordinates' section, and while moving a base around, observe if the red dot moves towards the edge of the box when you move the base to a corner. If you notice that the red dot doesn't move in the same direction as the base, head over to the 'Transform' section and enable mirroring or rotation ('Rotate' switches X and Y around).<br>
+<br>
+At this point, you can close the calibration screen, and try to move a token around. When you move a base around, you should see a red dot appear in Foundry, move that dot onto a token to 'grab' it. Check if the relative location of the token stays constant when you move the base around. If the distance between token and base increases or decreases a lot, you might want to consider recalibrating. If the relative distance stays constant, or only changes slightly, you can go back into the calibration screen and change the X and Y Offset, to make sure the token is exactly underneath the base.
 
 # Foundry Module
 
