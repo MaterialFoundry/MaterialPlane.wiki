@@ -332,19 +332,35 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 
 ### IR Tracker Tab
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" HSPACE="5" align="right" width="400">
-
 In the IR tracker tab, you can configure the settings of the IR tracking sensor. This screen is also accessible from within Foundry, by pressing the 'Calibrate' button in the 'Game Settings' sidebar tab.<br>
 This section only describes what can be accessed in this tab, not how to calibrate the sensor [insert hyperlink] or how to configure the sensor [insert hyperlink] for the best results.<br>
 The screen is divided into multiple drop-down sections. With the exception of the 'Coordinates' section, an explanation of every setting can be found when clicking the relevant section name.
 
 #### Coordinates
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" HSPACE="5" align="left" width="400">
-
 The coordinates section displays a rectangle that shows what the sensor sees. So you now move a base in front of the sensor, you’ll see a red point appear, and in the table below if some information about the detected point. If you’re not seeing anything, try restarting the sensor, or go into ‘Exposure’ and press ‘Auto Expose’. Make sure that the base is in line of sight of the sensor.
 
 <BR CLEAR="left" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" HSPACE="5" align="left" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" HSPACE="5" align="center" width="400">
+<BR CLEAR="left" />
 
+## Sensor Mounting
 
-<BR CLEAR="right" />
+## Optimal Sensor Configuration
+
+## Sensor Calibration
+
+# Module Settings
+
+# In Use
+
+## Moving Minis
+
+## Linking Bases to Tokens or Actors
+
+## Using the Pen
+
+# Troubleshooting Guide
+
+# FAQ
