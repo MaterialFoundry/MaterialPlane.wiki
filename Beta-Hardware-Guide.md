@@ -444,14 +444,13 @@ Calibration has to be done from the Calibration screen in Foundry **[include hyp
 
 ### Single Point Calibration
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationProcess.jpg" align="right" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationProcess.jpg" align="right" width="300">
 
 To perform single-point calibration, go into the 'Calibration' section in the calibration screen.<br>
 Make sure 'Offset Enabled' is off, set 'Calibration Method' to 'Single Point', and press 'Calibrate'.<br>
 If the TV client is connected, an overlay will be displayed, with 4 arrows pointing to each corner. A calibration popup will show for both the GM and TV client.<br>
 To perform the calibration, move a base to a corner of the TV, making sure that the table in the calibration popup is updated. Position the base so that the center of the base is on the corner of the TV, then either place the base down so the IR LED switches off, or place a finger on top of the IR LED (the right one on the base) so the sensor can no longer see it. You should see that below the table, a 5 second countdown will start. After this countdown, the sensor will lock in that calibration point. Before the countdown is finished, you can move the base, and reset the countdown. You can also press 'Next' if you don't want to wait for the countdown.<br>
-After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.<br>
-
+After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.
 
 <BR CLEAR="right" />
 
@@ -479,8 +478,6 @@ After installing the module, you need to enable it. Launch your world, in the 'G
 ## Module Settings
 In the module settings, you can configure some module-specific settings. You can enter the module settings by clicking 'Configure Settings' in the 'Game Settings' sidebar tab, then click 'Module Settings' in the top right, and look for 'Material Plane'.
 
-## Calibration Menu
-
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="300">
 
 * <b>Enable Module</b>: Can be used to disable the module for the local client (not functional atm)
@@ -497,7 +494,15 @@ In the module settings, you can configure some module-specific settings. You can
 
 <BR CLEAR="right" />
 
+## Calibration Menu
+The calibration menu is identical to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a> on the webserver, except that the calibration menu also has a button to perform a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">calibration procedure</a>.<br>
+<br>
+You can access the calibration menu from the 'Game Settings' sidebar tab.
+
 ## IR Base Setup
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" height="500">
+
+<BR CLEAR="right" />
 
 # Usage
 
