@@ -34,6 +34,9 @@ This is a guide for setting up and using the Material Plane beta hardware.
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-positioning">Sensor Positioning</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Optimal Sensor Configuration</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#single-point-calibration">Single Point Calibration</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#multi-point-calibration">Multi Point Calibration</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#post-calibration-configuration">Post-Calibration Configuration</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
