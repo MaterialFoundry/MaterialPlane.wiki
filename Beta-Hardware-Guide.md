@@ -61,8 +61,8 @@ The top of the base has 2 LEDs, a red indicator LED and an IR LED. Only the IR L
 The side near the LEDs has the power switch. With the LED side facing up, and the switch side facing you, the base powers on by sliding the switch to the left.<br>
 On the bottom of the base are 3 contacts. 2 of these are used for charging the base, while the third is used for programming the firmware. They interface with spring terminals on the dock.
 <BR CLEAR="right" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" HSPACE="1" height="350">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" HSPACE="1" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" width="50%">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" width="50%">
 <BR CLEAR="right" />
 
 ## Pen
@@ -139,8 +139,8 @@ The dock is able to charge up to 4 bases simultaneously. Each charging point has
 To charge a base, place the base down into one of the charging slots, with the LEDs on the base facing to the top. This way, the spring terminals on the dock align with the connections on the bottom of the base. You'll notice that the base is magnetically attracted to the dock, keeping the base in place, even when you hold the dock upside-down. Accidentally placing the base in a wrong orientation will not damage the hardware.<br>
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charging.jpg" align="left" HSPACE="1" height="300">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_ChargeContacts.jpg" HSPACE="1" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charging.jpg" align="left" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_ChargeContacts.jpg" height="300">
 <BR CLEAR="left" />
 
 Each charging slot has its own indicator LED, which can be viewed from the top or side of the dock, and will display 3 colors:
@@ -159,8 +159,8 @@ Each expansion has 4 spring terminals in groups of 2 at the bottom, while the do
 Charging the bases in the expansion is the same as on the dock.
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp.jpg" align="left" HSPACE="1" height="250">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp2.jpg" HSPACE="1" height="250">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp.jpg" align="left" height="250">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp2.jpg" height="250">
 <BR CLEAR="left" />
 
 ## Charging the Pen
@@ -168,8 +168,8 @@ The pen has a charging location on the right side of the dock. You'll notice tha
 <b>There is a possibility to connect the pen wrong, doing this might damage the pen, the dock, or both. The correct placement should be obvious, but please pay attention.</b><br>
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_Charging.jpg" align="left" HSPACE="5" height="350">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_ChargePort.jpg" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_Charging.jpg" align="left" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_ChargePort.jpg" height="350">
 <BR CLEAR="left" />
 
 Similar to the base charging slots, there is an indicator LED, which can be viewed from the top of the dock, and will display 3 colors:
@@ -201,8 +201,8 @@ The top of the sensor charging dock expansion has 2 spring terminals that mate w
 Due to a mistake in the hardware, on the dock expansion the sensor will not display its charging state when the sensor is switched off. Leaving the sensor on while charge will not damage it, so if you want charging feedback, you'll have to leave the sensor on. It will still charge the sensor (assuming all the pins are properly lined up).
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp.jpg" align="left" HSPACE="1" height="250">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp2.jpg" HSPACE="1" height="250">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp.jpg" align="left" height="250">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp2.jpg" height="250">
 <BR CLEAR="left" />
 
 # Updating the Firmware
@@ -361,8 +361,8 @@ The screen is divided into multiple drop-down sections. With the exception of th
 The coordinates section displays a rectangle that shows what the sensor sees. So you now move a base in front of the sensor, you’ll see a red point appear, and in the table below if some information about the detected point. If you’re not seeing anything, try restarting the sensor, or go into ‘Exposure’ and press ‘Auto Expose’. Make sure that the base is in line of sight of the sensor.
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" HSPACE="1" align="left" width="400">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" HSPACE="1" align="center" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" align="left" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" align="center" width="400">
 <BR CLEAR="left" />
 
 ## Sensor Mounting
