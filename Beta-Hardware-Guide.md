@@ -61,8 +61,8 @@ The top of the base has 2 LEDs, a red indicator LED and an IR LED. Only the IR L
 The side near the LEDs has the power switch. With the LED side facing up, and the switch side facing you, the base powers on by sliding the switch to the left.<br>
 On the bottom of the base are 3 contacts. 2 of these are used for charging the base, while the third is used for programming the firmware. They interface with spring terminals on the dock.
 <BR CLEAR="right" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" HSPACE="5" height="350">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" HSPACE="1" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" HSPACE="1" height="350">
 <BR CLEAR="right" />
 
 ## Pen
@@ -139,8 +139,8 @@ The dock is able to charge up to 4 bases simultaneously. Each charging point has
 To charge a base, place the base down into one of the charging slots, with the LEDs on the base facing to the top. This way, the spring terminals on the dock align with the connections on the bottom of the base. You'll notice that the base is magnetically attracted to the dock, keeping the base in place, even when you hold the dock upside-down. Accidentally placing the base in a wrong orientation will not damage the hardware.<br>
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charging.jpg" align="left" HSPACE="5" height="300">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_ChargeContacts.jpg" HSPACE="5" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charging.jpg" align="left" HSPACE="1" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_ChargeContacts.jpg" HSPACE="1" height="300">
 <BR CLEAR="left" />
 
 Each charging slot has its own indicator LED, which can be viewed from the top or side of the dock, and will display 3 colors:
@@ -159,8 +159,8 @@ Each expansion has 4 spring terminals in groups of 2 at the bottom, while the do
 Charging the bases in the expansion is the same as on the dock.
 
 <BR CLEAR="left" />
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp.jpg" align="left" HSPACE="5" height="300">
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp2.jpg" HSPACE="5" height="300">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp.jpg" align="left" HSPACE="1" height="250">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp2.jpg" HSPACE="1" height="250">
 <BR CLEAR="left" />
 
 ## Charging the Pen
