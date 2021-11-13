@@ -367,7 +367,11 @@ The coordinates section displays a rectangle that shows what the sensor sees. So
 
 ## Sensor Positioning
 The <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-mount">hardware overview</a> section described the sensor mount, and that it can be mounted using a microphone stand, or to the ceiling.<br>
-There are a few consideration that you have to make when decided where exactly the sensor is positioned above the TV.
+There are a few consideration that you have to make when decided where exactly the sensor is positioned above the TV.<br>
+<br>
+In this section, I will discuss moving the sensor or base in certain directions. These directions are from the point of view of someone sitting on the side of the table that gives a 'correct' view of the TV (so not upside down, or from the side). Moving forward means moving away from the user, towards what would normally be the top bezel of the TV. The bases have their LEDs on the side of the top bezel.<br>
+
+**[this section will get images for clarification]**
 
 ### Distance
 To get the most accurate positioning, you want to mount the sensor as close to the TV as possible. The sensor has a detection area, and any part of that area that is not used, is a loss in accuracy due to a reduced effective sensing resolution. You also don't want the sensor at the exact distance that the TV covers the whole sensing area, because any slight variation when you place the sensor in its mount, or any bump to the TV could result in misalignment.<br>
@@ -375,16 +379,47 @@ I'd try to leave around 5cm/2" around each side of the TV. If you're using separ
 This, of course, assumes that you have any control over the distance. If you mount the sensor to the ceiling, this will be more difficult. I'd suggest giving it a try at that distance, if you feel like the sensor needs to be closer, you can either make your own longer mount, or buy a microphone ceiling mount.<br>
 If the sensor is not able to sense the whole TV, and you cannot raise the sensor any further, you could install a lens in the sensor to widen the field of view **[insert hyperlink]**.<br>
 <br>
-Please note that a longer distance between TV and sensor will not only result in a loss of resolution, but can also make it more difficult for the sensor the detect the LEDs. The first signs that this might be the case, is that the sensor can no longer determine the ID of the base or pen (you can check this in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or calibration screen **[insert hyperlink]**).
+Please note that a longer distance between TV and sensor will not only result in a loss of resolution, but can also make it more difficult for the sensor the detect the LEDs. The first signs that this might be the case, is that the sensor can no longer determine the ID of the base or pen (you can check this in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or calibration screen **[insert hyperlink]**).<br>
+It is useful to first mount the sensor non-permanently, so you can play around with different positions and orientations.
 
 ### Sensor Angle
-For the sensor to detect bases or the pen, it needs line of sight to the IR led on the base/pen. There are 3 things that can prevent this line of sight:
+For the sensor to detect bases or the pen, it needs line of sight to the IR led on the base/pen, and the IR LED needs to be bright enough. 
+There are 4 things that can prevent this line of sight or reduce the apparent brightness of the IR LED:
 
-* <b>The mini</b>: Depending on the shape of the mini, parts of the mini could result in a loss of line of sight when held at certain angles. This could be shields, weapons, wings, etc. This can be reduced by 
+1. <b>The mini</b>: Depending on the shape of the mini, parts of the mini could result in a loss of line of sight when held at certain angles. This could be shields, weapons, wings, etc. This can be reduced by properly <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#mounting-minis">mounting the mini</a>, or by moving the sensor forward or to the right (note that the IR LED that's used for tracking is on the top right side of the base).
+2. <b>A hand</b>: When you pick up a mini, your hand might break the line of sight. This needs to be taken into account when <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"moving the mini</a>, since the base needs to be tilted to enable it, this is issue automatically reduced, and can be further reduced by moving the sensor forward.
+3. <b>Base/Pen angle</b>: While the IR LEDs used in the base and pen have a wide emission angle, at some point the apparent brightness (from the sensor's point of view) is reduced too much, which will prevent the sensor from properly detecting the base or pen. For this reason, it is important that the base is not tilted too much, as discussed in the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"moving minis</a>. For best performance, you'd want to move the sensor backwards (and to the left).
+4. <b>Position of the base</b>: The effect of the position of the base on the TV is related to all of the above points. For bases closer to the top bezel of the TV, a hand or the mini might obstruct the line of sight easier, while the angle of the base will produce a better apparent brightness than a mini near the bottom bezel.
+
+As can be seen in the list, points 1 and 2 favor a sensor more forward, while point 3 favors a more backward sensor location. In my experience, a sensor approximately above the top bezel is a good trade-off.
 
 ### Sensor Orientation
+There are 2 acceptable sensor orientations. Either closer to the top bezel of the TV, or closer to the right bezel of the TV. This is because the IR LED is on the top right side of the base. The main factor determining which orientation is best for you, is how your players and the GM will be sitting around the TV.<br>
+Because of the way you have to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"move minis</a>, there are positions on the table from which it is more difficult, because in those positions, you ideally want to angle the mini away from you for improved detection. I suggest that the GM sits on that side of the table.<br>
+For a setup where the sensor is located closer to the top bezel, the top bezel side of the TV is the most difficult to work with. In that case, the GM should probably sit on that side.<br>
+For many groups, this would not work, because they want the players along the long sides of the TV to give them easier access to the whole TV. What you can do, is mount the sensor closer to the right side of the TV, and then have the GM sit on that side.<br>
 
 ## Optimal Sensor Configuration
+To find the optimal sensor configuration, you'll want to have the sensor mounted in or near its final mounting position.<br>
+This configuration is performed either from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or the calibration screen **[insert hyperlink]**).<br>
+<br>
+You will want the 'Coordinates' section open, so you can see if any bases are detected and what their apparent brightness is. The box at the top shows you the detection area, where any detected IR spot will be displayed as a red dot. The table under that gives information on the first 4 IR spots, while the bottom table gives the ID and command that the base is sending.<br>
+<br>
+The first thing you want to do is to place a mini near the center of your TV, in such a way that it stays active (place something under it to keep it at an angle). You can then press the 'Auto Exposure' button, and the sensor will try to find reasonable settings so the base is visible. If this doesn't work, in the 'Exposure' section, set 'Frame Period' to 50ms, 'Gain' to 1, and increase the exposure until you start to see a dot in the 'Coordinates' section. If 'Exposure' is set to the max, and you don't see anything, slowly increase the 'Gain'. If multiple spots appear (possibly random noise), take a note of the maximum brightness (in the 'Coordinates' section), then go into the 'Noise Filter' section and set 'Minimum Brightness' to a value slightly higher than the maximum brightness (this filters out any IR spots with brightness lower than 'Minimum Brightness'). If this doesn't work, repeat the procedure with a different base, or try restarting the sensor.<br>
+<br>
+Now that we have the sensor detecting the base in the center, we want to add a second base in the corner of the TV that's furthest away from the sensor (probably the bottom left or right), also making sure that the base stays active. If the second base is not detected, increase 'Exposure' or 'Gain' ('Exposure' first, then 'Gain') until it is. If it can't detect the second base, decrease 'Minimum Brightness' under 'Noise Filter'.<br>
+We now want to configure the sensor so it can detect both bases optimally, which means increasing 'Exposure' and 'Gain' so the maximum brightness of both points is close to 255 (setting it too high might prevent the sensor from detecting the base, though). This probably means that the base in the center is close to 255, while the base in the corner is a lot lower.<br>
+To prevent noise from being detected (from either other IR sources, or reflections of the sun or light bulbs), you can increase 'Minimum Brightness' under 'Noise Filter'. It needs to be lower than the dimmest point it has to detect, which is probably the base in the corner.<br>
+<br>
+Now play around with a base a bit. Move it around as if you were to move a mini, and observe whether it is detected correctly. If not, play around with the settings until you get the results you want. Don't worry yet if the sensor seems to respond slow, we'll address that next.<br>
+<br>
+Hopefully the sensor is able to correctly detect bases now. We now want to address the update frequency of the sensor.<br>
+There are 2 settings that influence this, 'Frame Period' and 'Average Count'. 
+
+* <b>Frame Period</b>: The frame period is the update period of the sensor (in ms). A higher setting results in a slower update frequency (frequency in Hz = 1000/[Frame Period]). The frame period needs to be higher than 'Exposure' + 2.7, besides that, it has no influence on detection accuracy or brightness.<br>
+* <b>Average Count</b>: The average count is the number of readings the sensor makes and averages, before sending it to Foundry. So if it is set at 5, it will measure the IR points 5 times, take the average value, and then send it. This results in a higher accuracy, but reduces the update frequency (which is 1000/([Average Count]*[Frame Period])).
+
+Having a high update frequency will reduce any lag between base movement and token movement, but can be quite a burden on your computer. Try setting it as high as possible first (so set the frame period and average count low), and see how it performs, especially in a scene with many walls or lights. If you notice performance issues, try increasing the average count first. For more info on improving the performance, check <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">this</a> page.
 
 ## Sensor Calibration
 
