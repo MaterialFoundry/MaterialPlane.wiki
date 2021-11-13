@@ -22,18 +22,71 @@ This guide will go through all the required steps for setting up and using the b
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
 
 # Hardware Overview
+This section gives an overview of the hardware in the Material Plane beta kit.
 
 ## Base
+If a mini is placed on a base, the base allows that mini to be tracked. This works because there is an IR LED in the base, which lights up when the base is tilted. This IR light is then picked up by the sensor, who sends the coordinates to Foundry.<br>
+The top of the base has 2 LEDs, a red indicator LED and an IR LED. Only the IR LED is used for the tracking, the indicator LED is only there to tell the user that the base is active. The IR LED is visible in the image below, however, in real life it is not visible.<br>
+The side near the LEDs has the power switch. With the LED side facing up, and the switch side facing you, the base powers on by sliding the switch to the left.<br>
+On the bottom of the base are 3 contacts. 2 of these are used for charging the base, while the third is used for programming the firmware. They interface with spring terminals on the dock.
+<BR CLEAR="right" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Top.jpg" align="left" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Front.jpg" align="center" HSPACE="5" height="350">
+<BR CLEAR="right" />
 
 ## Pen
 
+<BR CLEAR="right" />
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen.jpg" align="left" HSPACE="5" width="300">
+The pen is a multi-purpose tool, that allows the user to interact with Foundry without using a keyboard and mouse. Similar to the bases, the location of the pen is picked up by the sensor, because the pen has an IR LED. Pen rotation can also be detected through the use of a secondary LED. The exact functions of each of the 3 buttons will be discussed later **[insert hyperlink]**.<br>
+During normal operation, the side with the bolts should be held up, where the side with the sharpened tip is the front. On the top side (with the bolts), there are 2 IR LEDs, one on either end of the pen, and a red indicator LED. The indicator LED is only there to indicate that the pen is active.<br>
+On the left (bolt side up) there are 2 push buttons, and on the right there is 1 push button and the power switch. The pen is switched on when the power switch is switched towards the front of the pen.<br>
+On the bottom of the pen are 3 contacts. 2 of these are used for charging the pen, while the third is used for programming the firmware. They interface with spring terminals on the dock.<br>
+
+<BR CLEAR="left" />
+
 ## Sensor
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%20Mounted.jpg" align="left" HSPACE="5" width="500">
+
+The sensor detects the location of bases and the pen, does some calculations to ensure the coordinates are correct, and sends that data to Foundry.<br>
+The components that do the actual sensor are located behind a black piece of acrylic ('front glass') that is transparent to IR light.<br>
+The left side (if the front glass is pointing towards you) has a power switch, USB-C port for charging, programming and communication, and 2 LEDs that can either be red or green.<br>
+The sensor is on if the power switch is moved towards the back (away from the USB-C port), or if the sensor is connected through USB.<br>
+The left LED is a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">battery charge indicator</a>, while the right LED indicates that a connection is established to a client [insert hyperlink].
+
+<BR CLEAR="left" />
 
 ## Dock
 
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Dock_Top.jpg" align="left" HSPACE="5" width="500">
+
+The dock is used to charge and program the bases and pen. The dock can hold and charge 4 bases, through the spring terminals located in each charging slot. On the right side there's an extrusion that connects to the pen. Each charging slot and the pen slot has an indicator LED that indicates the charging state of the base. More info on that in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">charging section</a>.<br>
+The left of the dock has a USB-C connector for power and programming.<br>
+There are 4 contacts, in pairs of 2, that are used to connect dock expansions.
+
+<BR CLEAR="left" />
+
 ## Dock Expansions
 
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Dock_Expansions.jpg" align="left" HSPACE="5" width="500">
+
+Dock expansions stack on top of the dock, and can be used to charge more bases, or charge the sensor. More info on that in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">charging section</a>.
+
+<BR CLEAR="left" />
+
 ## Sensor Mount
+
+The sensor mount is used to mount the sensor to a microphone stand, the ceiling, or another surface.<br>
+The sensor sticks to the mount using magnets, allowing the user to easily remove the sensor for charging or programming.<br>
+The mount has 2 rotation options, that can be loosened or tightened using screws.<br>
+The mount can be threaded onto a microphone stand with 3/8" 16tpi BSW thread, or a 4mm wide screw can be used for mounting on a ceiling or other surface.<br>
+For a more permanent mount, you can screw a M3x6mm screw through the sensor mount into the sensor.
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%20Mount.jpg" align="left" HSPACE="5" width="1000">
+
+<BR CLEAR="left" />
 
 # Charging the Hardware
 You will need to charge at least the bases and sensor, and potentially also the pen. If you have the sensor charging dock expansion, you can charge everything from the dock, otherwise you'll need to charge the sensor separately.<br>
@@ -50,9 +103,15 @@ The dock requires 5V (which is de default for USB), and can charge at any curren
 Using a power supply that has a current rating higher than that is fine, it will not hurt the hardware.
 
 ## Charging Bases
+
 The dock is able to charge up to 4 bases simultaneously. Each charging point has 2 or 3 spring terminals that mate with 3 connections at the bottom of the base, the outer 2 contacts are used for charging, while the center contact is used for programming (only available on the top-left charging port).<br>
 To charge a base, place the base down into one of the charging slots, with the LEDs on the base facing to the top. This way, the spring terminals on the dock align with the connections on the bottom of the base. You'll notice that the base is magnetically attracted to the dock, keeping the base in place, even when you hold the dock upside-down. Accidentally placing the base in a wrong orientation will not damage the hardware.<br>
-<br>
+
+<BR CLEAR="left" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charging.jpg" align="left" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_ChargeContacts.jpg" HSPACE="5" height="350">
+<BR CLEAR="left" />
+
 Each charging slot has its own indicator LED, which can be viewed from the top or side of the dock, and will display 3 colors:
 
 * Orange: No base connected
@@ -67,6 +126,11 @@ There is no way to know the battery level of the bases (except when full), there
 If you have a base charging dock expansion, you can expand the number of bases that you can charge by 4. You can stack multiple base charging dock expansions to further increase the charging capacity.<br>
 Each expansion has 4 spring terminals in groups of 2 at the bottom, while the dock (and other expansions) has corresponding contacts at the top. To connect the expansion, place it on top of the dock in such a way that the spring terminals align with the contacts. There are 2 orientations that will work (rotated by 180 degrees), the other orientations will not damage the hardware, but will not allow the expansion to function. If the pins align, and you've powered the dock, you'll notice that the LEDs on the expansion will light up. If they don't, please try wiggling around the expansion, as the pins might be slightly misaligned.<br>
 Charging the bases in the expansion is the same as on the dock.
+
+<BR CLEAR="left" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp.jpg" align="left" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Base_Charge_Exp2.jpg" HSPACE="5" height="350">
+<BR CLEAR="left" />
 
 ## Charging the Pen
 The pen has a charging location on the right side of the dock. You'll notice that there is a slight extrusion with 3 spring terminals, that mate with contacts on the bottom of the pen (the side without screws). To charge the pen, place it so the contacts align. If done properly, the pen should be centered on the right side of the base, with 2 push buttons visible on the top of the base (the bottom has a push button and slide switch). Magnets should hold the pen in place.<br>
