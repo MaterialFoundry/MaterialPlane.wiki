@@ -31,6 +31,22 @@ This guide will go through all the required steps for setting up and using the b
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#status-tab">Status Tab</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">Network Tab</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-mounting">Sensor Mounting</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Optimal Sensor Configuration</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#linking-bases-to-tokens-or-actors">Linking Bases to Tokens or Actors</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">Using the Pen</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#troubleshooting-guide">Troubleshooting Guide</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#faq">FAQ</a>
 
 # Hardware Overview
 This section gives an overview of the hardware in the Material Plane beta kit.
