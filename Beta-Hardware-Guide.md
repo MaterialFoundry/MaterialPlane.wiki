@@ -1,7 +1,7 @@
 # This is still a work in progress!
 
 # Introduction
-This guide will go through all the required steps for setting up and using the beta Material Plane hardware. 
+This is a guide for setting up and using the Material Plane beta hardware.
 
 # Contents
 
