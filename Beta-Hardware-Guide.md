@@ -4,6 +4,7 @@
 This guide will go through all the required steps for setting up and using the beta Material Plane hardware. 
 
 # Contents
+
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Hardware Overview</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Base</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Pen</a>
@@ -11,15 +12,25 @@ This guide will go through all the required steps for setting up and using the b
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock Expansions</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Sensor Mount</a>
+
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
+
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-firmware">Updating the Firmware</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-setup">Initial Setup</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-base-or-pen-firmware">Updating the Base or Pen Firmware</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration">Sensor Configuration</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup-fallback-method">Initial Sensor Setup Fallback Method</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-webserver">Sensor Webserver</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#status-tab">Status Tab</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">Network Tab</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a>
 
 # Hardware Overview
 This section gives an overview of the hardware in the Material Plane beta kit.
@@ -322,3 +333,18 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 ### IR Tracker Tab
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" HSPACE="5" align="right" width="400">
+
+In the IR tracker tab, you can configure the settings of the IR tracking sensor. This screen is also accessible from within Foundry, by pressing the 'Calibrate' button in the 'Game Settings' sidebar tab.<br>
+This section only describes what can be accessed in this tab, not how to calibrate the sensor [insert hyperlink] or how to configure the sensor [insert hyperlink] for the best results.<br>
+The screen is divided into multiple drop-down sections. With the exception of the 'Coordinates' section, an explanation of every setting can be found when clicking the relevant section name.
+
+#### Coordinates
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" HSPACE="5" align="left" width="400">
+
+The coordinates section displays a rectangle that shows what the sensor sees. So you now move a base in front of the sensor, you’ll see a red point appear, and in the table below if some information about the detected point. If you’re not seeing anything, try restarting the sensor, or go into ‘Exposure’ and press ‘Auto Expose’. Make sure that the base is in line of sight of the sensor.
+
+<BR CLEAR="left" />
+
+
+<BR CLEAR="right" />
