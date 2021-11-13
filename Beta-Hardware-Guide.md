@@ -500,7 +500,7 @@ The calibration menu is identical to the <a href="https://github.com/CDeenen/Mat
 You can access the calibration menu from the 'Game Settings' sidebar tab.
 
 ## IR Base Setup
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" height="500">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" width="500">
 
 <BR CLEAR="right" />
 
