@@ -135,7 +135,12 @@ Charging the bases in the expansion is the same as on the dock.
 ## Charging the Pen
 The pen has a charging location on the right side of the dock. You'll notice that there is a slight extrusion with 3 spring terminals, that mate with contacts on the bottom of the pen (the side without screws). To charge the pen, place it so the contacts align. If done properly, the pen should be centered on the right side of the base, with 2 push buttons visible on the top of the base (the bottom has a push button and slide switch). Magnets should hold the pen in place.<br>
 <b>There is a possibility to connect the pen wrong, doing this might damage the pen, the dock, or both. The correct placement should be obvious, but please pay attention.</b><br>
-<br>
+
+<BR CLEAR="left" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_Charging.jpg" align="left" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_ChargePort.jpg" HSPACE="5" height="350">
+<BR CLEAR="left" />
+
 Similar to the base charging slots, there is an indicator LED, which can be viewed from the top of the dock, and will display 3 colors:
 
 * Orange: No base connected
@@ -163,6 +168,11 @@ The top of the sensor charging dock expansion has 2 spring terminals that mate w
 <b>There is a small possibility to connect the sensor wrong, doing this might damage the sensor, the dock, or both. The correct placement should be obvious, but please pay attention.</b><br>
 
 Due to a mistake in the hardware, on the dock expansion the sensor will not display its charging state when the sensor is switched off. Leaving the sensor on while charge will not damage it, so if you want charging feedback, you'll have to leave the sensor on. It will still charge the sensor (assuming all the pins are properly lined up).
+
+<BR CLEAR="left" />
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp.jpg" align="left" HSPACE="5" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Sensor%2BExp2.jpg" HSPACE="5" height="350">
+<BR CLEAR="left" />
 
 # Updating the Firmware
 The bases, pen and sensor all use firmware that might need to be updated. Please follow the instruction below to do this.
@@ -217,11 +227,26 @@ If you run into any issues during this process, please refer to the <a href="htt
 2. Connect to this network (you might lose your connection to the internet)
 3. Using an internet browser, browse to http://materialsensor.local/. Make sure it starts with 'http' and not with 'https'
 4. You will be greeted by a screen with the text 'Establishing websocket connection with the sensor.' Please wait a few seconds
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Init-EstablishWS.png" HSPACE="5" align="center" height="350">
+<BR CLEAR="left" />
+
 5. Once the websocket connection is established, the main screen will open
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Status.jpg" HSPACE="5" align="center" height="400">
+<BR CLEAR="left" />
+
 6. Click the 'Network' tab, and under 'Access Points', click 'Scan'
 7. Wait a few seconds while the sensor scans for nearby WiFi networks. Once it's done, the detected access points will be displayed
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Init-ConnAP.png" HSPACE="5" align="center" width="350">
+<BR CLEAR="left" />
+
 8. Click on your network, fill in the password and press 'connect'. The sensor will now attempt to connect to your network
 9. If all went well, after a few seconds the 'Network Status' fields should update with the SSID of your network, and the IP address of the sensor
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Init-NStatus.png" HSPACE="5" align="center" width="350">
+<BR CLEAR="left" />
 
 ### Initial Sensor Setup Fallback Method
 1. Open the Arduino Software
@@ -237,6 +262,9 @@ The sensor webserver can be accessed through http://materialsensor.local/ when t
 The webserver can be used to configure all the sensor settings, and it can be used to check the status of various things, such as the battery or the WiFi connection. There are 3 tabs: 'Status', 'Network' and 'IR Tracker'.
 
 ### Status Tab
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Status.jpg" HSPACE="5" align="right" width="400">
+
 The first tab gives some information on the status of the sensor and the battery. Under the 'Status' section, you can double check that you've configured the firmware for the correct hardware (Beta), and what version of the firmware and webserver the sensor is running.
 
 <b>Status</b>
@@ -256,7 +284,12 @@ The first tab gives some information on the status of the sensor and the battery
 * <b>Reset Settings to Default Values</b>: Resets all the sensor settings (including WiFi configuration) to their defaults
 * <b>Restart Sensor</b>: Restarts the sensor
 
+<BR CLEAR="right" />
+
 ### Network Tab
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Network.jpg" HSPACE="5" align="right" width="400">
+
 The next tab is the ‘Network’ tab, which will be used to connect to your WiFi router and configure some network related settings.<br>
 At the top you’ll find some Status information. Connecting to a WiFi network is discussed in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>.<br>
 
@@ -284,3 +317,8 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 * <b>Port</b>: Displays and configures the websocket port. Should only be changed if you know what you're doing. Changing it will require you to change the 'Sensor Module IP Address' in the module settings
 * <b>Connected Clients</b>: Displays how many clients are connected to the websocket server and their IP addresses
 
+<BR CLEAR="right" />
+
+### IR Tracker Tab
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-IRtracker.jpg" HSPACE="5" align="right" width="400">
