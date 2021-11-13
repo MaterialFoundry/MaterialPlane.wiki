@@ -31,7 +31,7 @@ This is a guide for setting up and using the Material Plane beta hardware.
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#status-tab">Status Tab</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">Network Tab</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-mounting">Sensor Mounting</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-positioning">Sensor Positioning</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Optimal Sensor Configuration</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
 
@@ -365,7 +365,24 @@ The coordinates section displays a rectangle that shows what the sensor sees. So
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" align="center" width="400">
 <BR CLEAR="left" />
 
-## Sensor Mounting
+## Sensor Positioning
+The <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-mount">hardware overview</a> section described the sensor mount, and that it can be mounted using a microphone stand, or to the ceiling.<br>
+There are a few consideration that you have to make when decided where exactly the sensor is positioned above the TV.
+
+### Distance
+To get the most accurate positioning, you want to mount the sensor as close to the TV as possible. The sensor has a detection area, and any part of that area that is not used, is a loss in accuracy due to a reduced effective sensing resolution. You also don't want the sensor at the exact distance that the TV covers the whole sensing area, because any slight variation when you place the sensor in its mount, or any bump to the TV could result in misalignment.<br>
+I'd try to leave around 5cm/2" around each side of the TV. If you're using separate LEDs for 4-point calibration **[insert hyperlink]**, leave that amount of distance around those LEDs.<br>
+This, of course, assumes that you have any control over the distance. If you mount the sensor to the ceiling, this will be more difficult. I'd suggest giving it a try at that distance, if you feel like the sensor needs to be closer, you can either make your own longer mount, or buy a microphone ceiling mount.<br>
+If the sensor is not able to sense the whole TV, and you cannot raise the sensor any further, you could install a lens in the sensor to widen the field of view **[insert hyperlink]**.<br>
+<br>
+Please note that a longer distance between TV and sensor will not only result in a loss of resolution, but can also make it more difficult for the sensor the detect the LEDs. The first signs that this might be the case, is that the sensor can no longer determine the ID of the base or pen (you can check this in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or calibration screen **[insert hyperlink]**).
+
+### Sensor Angle
+For the sensor to detect bases or the pen, it needs line of sight to the IR led on the base/pen. There are 3 things that can prevent this line of sight:
+
+* <b>The mini</b>: Depending on the shape of the mini, parts of the mini could result in a loss of line of sight when held at certain angles. This could be shields, weapons, wings, etc. This can be reduced by 
+
+### Sensor Orientation
 
 ## Optimal Sensor Configuration
 
@@ -379,9 +396,13 @@ The coordinates section displays a rectangle that shows what the sensor sees. So
 
 # Usage
 
-## Moving Minis
+## Using Bases
 
-## Linking Bases to Tokens or Actors
+### Mounting Minis
+
+### Moving Minis
+
+### Linking Bases to Tokens or Actors
 
 ## Using the Pen
 
