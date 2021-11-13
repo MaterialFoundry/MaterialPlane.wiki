@@ -44,6 +44,10 @@ This guide will go through all the required steps for setting up and using the b
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#linking-bases-to-tokens-or-actors">Linking Bases to Tokens or Actors</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">Using the Pen</a>
 
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#alternative-connection-methods">Alternative Connection Methods</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">Connecting Through Material Server</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-usb">Connecting Through USB</a>
+
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#troubleshooting-guide">Troubleshooting Guide</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#faq">FAQ</a>
@@ -367,15 +371,25 @@ The coordinates section displays a rectangle that shows what the sensor sees. So
 
 ## Sensor Calibration
 
-# Module Settings
+# Foundry Module
 
-# In Use
+## Installation
+
+## Module Settings
+
+# Usage
 
 ## Moving Minis
 
 ## Linking Bases to Tokens or Actors
 
 ## Using the Pen
+
+# Alternative Connection Methods
+
+## Connecting Through Material Server
+
+## Connecting Through USB
 
 # Troubleshooting Guide
 
