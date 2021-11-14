@@ -4,7 +4,7 @@
 
 ### BOM
 1x Base<br>
-1x 3mm IR LED<br>
+1x 3mm IR LED (940nm)<br>
 1x CR2032 battery<br>
 1x Microswitch<br>
 1x Felt that's big enough to cover the bottom of the base<br>
