@@ -1,7 +1,21 @@
 # This is still a work in progress!
 
 # Introduction
-This is a guide for setting up and using the Material Plane beta hardware.
+This is a guide for setting up and using the Material Plane beta hardware.<br>
+<br>
+If you notice any mistakes, find dead or incorrect hyperlinks, miss information, or have other comments about this guide, please let me know!
+
+## Getting Started
+While I suggest you read this whole guide, if you want to get started quickly, follow these steps:
+
+1. <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charge the hardware</a>
+2. <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-firmware">Update the firmware</a> (if necessary)
+3. Perform the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">initial sensor setup</a>
+4. Figure out the optimal <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-positioning">sensor positioning</a>, and mount the sensor
+5. <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Configure the sensor for optimal results</a>
+6. <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Install the Foundry module</a>
+7. <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Calibrate the sensor</a>
+8. Learn how to use the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-bases">bases</a> and <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">pen</a>
 
 # Contents
 
@@ -55,7 +69,7 @@ This is a guide for setting up and using the Material Plane beta hardware.
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">Connecting Through Material Server</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-usb">Connecting Through USB</a>
 
-* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#misc">Alternative Connection Methods</a>
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#misc">Misc</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-a-lens">Using a Lens</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#troubleshooting-guide">Troubleshooting Guide</a>
