@@ -567,7 +567,7 @@ The fighter on the left has a big axe that extends quite far. If positioned as s
 The monster in the middle has an oversized base. If aligned to the center of the base, the IR LED is completely covered by the mini's base. Move the mini a bit back to prevent this.<br>
 The archer on the right has a square base, which partially covers the IR LED. Depending on the size of the mini's base, you can either move the mini back, or rotate it.
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMount.jpg" align="left" height="750">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMount.jpg" align="left">
 <BR CLEAR="left" />
 
 ### Moving Minis
@@ -577,7 +577,7 @@ To move tokens in Foundry, the base needs to be active. Activating the base is a
 The base will activate a an angle of a few degrees in any direction (this angle can be configured in the firmware). When it is active, this is indicated by the red LED. While moving, you will have to keep the base at an angle bigger than this, but not too big. If the angle is too big, the sensor will have difficulty detecting the base, due to the emission angle of the IR LED.<br>
 In general, the ideal angle is somewhere between 5 and 35 degrees. Don't worry too much about these numbers, play around with it, and you'll soon enough get a feel for the correct angle.<br>
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtAngle.jpg" align="left" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtAngle.jpg" align="left">
 <BR CLEAR="left" />
 Left: Base not angled, so it's not active. Center: Base angled far enough so the base is active, but not too far. Right: Base angled too far, making it difficult for the sensor to detect the IR LED.
 
@@ -587,7 +587,7 @@ In the top-left situation, the hand completely blocks the line-of-sight between 
 In the top-middle situation, the hand is angled too far forward, breaking line-of-sight. This is easily fixed by angling the hand backwards, as shown in the bottom-center image.<br>
 In the top-right situation, the mini is angled to the side, in such a way that part of the mini (in this case the bow) partially obscures the IR LED. Angling sideways in this direction is often not a great idea, angling sideways in the other direction, as shown in the bottom-right image is fine.
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="700">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left">
 <BR CLEAR="left" />
 
 #### Moving Unlinked Tokens
