@@ -568,10 +568,10 @@ The archer on the right has a square base, which partially covers the IR LED. De
 ### Moving Minis
 To move tokens in Foundry, the base needs to be active. Activating the base is as simple as tilting it slightly. Similar to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#placement-guidelines">mini placement guidelines</a>, the most important thing to remember is that there needs to be line-of-sight between the IR LED and the sensor.
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtAngle.jpg" align="left" height="750">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtAngle.jpg" align="left" height="350">
 <BR CLEAR="left" />
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="750">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="700">
 <BR CLEAR="left" />
 
 ### Linking Bases to Tokens or Actors
