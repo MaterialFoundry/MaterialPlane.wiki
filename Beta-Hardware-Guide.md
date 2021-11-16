@@ -553,17 +553,26 @@ This is a permanent solution that is generally not advisable. If you ever want t
 It is the most secure bond, but it is unnecessarily secure.<br>
 <br>
 <b>Place the mini on the base without any glue</b><br>
-You don't have to use magnets, glue or tape. If you want, you can just place the mini on top of the base. However, moving minis around is going to be more difficult. You'll have to move them by grabbing the base, instead of the mini. This means that if there isn't a lot of space (for example, when the mini is surrounded by other minis), you'll have a hard time grabbing that mini without disturbing the others. There's also a greater chance that you obscure the IR LED with your hand (see the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">moving minis</a>).
+You don't have to use magnets, glue or tape. If you want, you can just place the mini on top of the base. However, moving minis around is going to be more difficult. You'll have to move them by grabbing the base, instead of the mini. This means that if there isn't a lot of space (for example, when the mini is surrounded by other minis), you'll have a hard time grabbing that mini without disturbing the others. There's also a greater chance that you obscure the IR LED with your hand (see the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">moving minis</a>) or with the mini (see the next section).
 
-#### Alignment Guidelines
-
+#### Placement Guidelines
+When mounting a mini, you have to remember 1 important thing: there needs to be line-of-sight between the IR LED and the sensor. There are multiple ways in which the placement of the mini can affect this. Take a look at the image below.<br>
+<br>
+The fighter on the left has a big axe that extends quite far. If positioned as shown in the top, the axe head will easily obscure the IR LED when held at certain angles. In this case, rotating the mini is all that is needed to prevent this.<br>
+The monster in the middle has an oversized base. If aligned to the center of the base, the IR LED is completely covered by the mini's base. Move the mini a bit back to prevent this.<br>
+The archer on the right has a square base, which partially covers the IR LED. Depending on the size of the mini's base, you can either move the mini back, or rotate it.
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMount.jpg" align="left" height="750">
 <BR CLEAR="left" />
 
 ### Moving Minis
+To move tokens in Foundry, the base needs to be active. Activating the base is as simple as tilting it slightly. Similar to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#placement-guidelines">mini placement guidelines</a>, the most important thing to remember is that there needs to be line-of-sight between the IR LED and the sensor.
 
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtAngle.jpg" align="left" height="750">
+<BR CLEAR="left" />
 
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="750">
+<BR CLEAR="left" />
 
 ### Linking Bases to Tokens or Actors
 
