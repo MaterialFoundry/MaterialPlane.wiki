@@ -41,7 +41,7 @@ This is a guide for setting up and using the Material Plane beta hardware.
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration">Sensor Configuration</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">Sensor Configuration Screen</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
@@ -414,7 +414,7 @@ For many groups, this would not work, because they want the players along the lo
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Coordinates.jpg" align="right" width="400">
 
 To find the optimal sensor configuration, you'll want to have the sensor mounted in or near its final mounting position.<br>
-This configuration is performed either from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or the calibration screen **[insert hyperlink]**).<br>
+This configuration is performed either from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">sensor configuration screen</a>).<br>
 <br>
 You will want the 'Coordinates' section open, so you can see if any bases are detected and what their apparent brightness is. The box at the top shows you the detection area, where any detected IR spot will be displayed as a red dot. The table under that gives information on the first 4 IR spots, while the bottom table gives the ID and command that the base is sending.<br>
 <br>
@@ -445,7 +445,7 @@ There are 2 calibration methods:
 
 The latter is much faster, and can provide more reliable calibration, but requires you to mount extra IR LEDs around your TV.
 
-Calibration has to be done from the Calibration screen in Foundry **[include hyperlink]**, which can be accessed from the 'Game Settings' sidebar tab in Foundry, from both the GM or TV client.
+Calibration has to be done from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">sensor configuration screen</a> in Foundry, which can be accessed from the 'Game Settings' sidebar tab in Foundry, from both the GM or TV client.
 
 ### Single Point Calibration
 
@@ -499,10 +499,10 @@ In the module settings, you can configure some module-specific settings. You can
 
 <BR CLEAR="right" />
 
-## Calibration Menu
-The calibration menu is identical to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a> on the webserver, except that the calibration menu also has a button to perform a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">calibration procedure</a>.<br>
+## Sensor Configuration Screen
+The sensor configuration screen is identical to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a> on the webserver, except that the sensor configuration also has a button to perform a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">calibration procedure</a>.<br>
 <br>
-You can access the calibration menu from the 'Game Settings' sidebar tab.
+You can access the screen from the 'Game Settings' sidebar tab.
 
 ## IR Base Setup
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" width="500">
