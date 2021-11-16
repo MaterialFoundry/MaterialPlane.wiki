@@ -585,7 +585,19 @@ In the top-right situation, the mini is angled to the side, in such a way that p
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="700">
 <BR CLEAR="left" />
 
+### Moving Unlinked Tokens
+Unless set up otherwise (see below), a base is not linked to a token or actor. This means that it can be used to move any (player) token.<br>
+When you move an unlined base around, a red dot appears on the screen directly under the base, this dot acts as a sort of cursor. If you move this cursor close to a token, that token will be selected, and you can then move that token. That token will keep moving along with that base until you drop it (place the base down, deactivating it).
+
 ### Linking Bases to Tokens or Actors
+Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor.<br>
+This will prevent you from accidentally grabbing the wrong token, and if you accidentally drop a token during movement, a linked token will automatically continue movement once the sensor detects the base again.<br>
+While not required, it is advisable to do this for all player tokens.<br>
+Bases can be linked to tokens and actors in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>.
+
+### Moving Multiple Tokens
+
+### Relevant Module Settings
 
 ## Using the Pen
 
