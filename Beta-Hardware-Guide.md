@@ -501,16 +501,69 @@ You can access the calibration menu from the 'Game Settings' sidebar tab.
 
 ## IR Base Setup
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" width="500">
+Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor. This can be configured in the IR base setup screen that can be found in the 'Actors Directory' sidebar tab in Foundry.<br>
+In the top right, you'll find the data of the most recent base and selected token. Activating a different base, or selecting a different token will update this data.<br>
+At the bottom, you can perform the linking.<br>
+You can link a base to a specific token on a specific scene, or to a specific actor (which will be active for all scenes).<br>
+By pressing the '+' button, you can add a new rule. Each rule has the following settings:
 
+* <b>Base Id</b>: The Id of the base that you want to link<br>
+* <b>Token Name</b>: The name of the token that you want to link (only required if 'Link Actor' is not enabled)<br>
+* <b>Token Scene</b>: The scene that you want this link to be active in (only required if 'Link Actor' is not enabled)<br>
+* <b>Actor Name</b>: The name of the actor that you want to link (only required if 'Link Actor' is enabled)<br>
+* <b>Link Actor</b>: Enabling this will link the actor, instead of the token. This makes the rule active for all scenes<br>
+* <b>Id</b>: Pressing this button will take the most recently detected base Id, and fill this in<br>
+* <b>Data</b>: Pressing this button will take the token data of the most recent selected token, and fill this in<br>
+* <b>Delete</b>: Delete the rule<br>
+
+Basic linking will follow these steps:
+1. Activate the desired base
+2. Select the desired token
+3. Press the '+' button to add a new rule
+4. Press the 'Id" and 'Data' button to fill in the base Id and token data
+5. (Optional) enable 'Link Actor'
+
+You can also manually enter all the data.
 <BR CLEAR="right" />
 
 # Usage
 
+
 ## Using Bases
 
 ### Mounting Minis
+You probably are going to use the bases with minis on top. This section will discuss some mounting methods, and guidelines on how to align a mini on top of a base.
+
+#### Mounting Methods
+You have multiple options for mounting minis to a base. Since the base has a 10x10mm square magnet embedded in its top, you can use a magnet to hold the mini in place, but there are other options.
+
+<b>Gluing a magnet to the bottom of the mini</b><br>
+This is the preferred option. You can easily take the mini off the base, while the magnet is strong enough to hold everything together during play. You can use either a square (10x10x1mm or similar) or a circular magnet (10mmx1 dia or similar). The advantage of a square magnet is that you can be sure that the mini is correctly aligned, since rotation of the mini on the base is hindered (it can still rotate, but only onto 4 directions). Circular magnets allow more rotational freedom, but this can cause the mini or base to unintentionally rotate.<br>
+When mounting a mini using magnets, first place the magnet on the base, then figure out how to align the mini, then place a drop of glue (super glue tends to work great) on top of the magnet, and hold down the mini until the glue is dry.<br>
+<br>
+<b>Gluing a ferromagnetic piece of metal to the bottom of the mini</b><br> 
+This is similar to using magnets, but the force between the piece of metal and the magnet is a lot lower. It can be cheaper than magnets, some coins, like a €0.05 coin, work.<br>
+For best results, follow the mounting steps in the previous paragraph<br>
+<br>
+<b>Use double sided tape to hold the mini in place</b><br>
+Using double sided tape can hold the mini down. Depending on how strong the tape is, this is either permanent or semi-permanent. Using weaker tape will allow you to easily switch minis without having to glue anything to the mini, at a risk that the base detaches and falls.<br>
+<br>
+<b>Gluing the mini directly to the base</b><br>
+This is a permanent solution that is generally not advisable. If you ever want to use a different mini, it will be hard to remove without destroying either the base or the mini, and you will not be able to charge the base when you use dock expansions.<br>
+It is the most secure bond, but it is unnecessarily secure.<br>
+<br>
+<b>Place the mini on the base without any glue</b><br>
+You don't have to use magnets, glue or tape. If you want, you can just place the mini on top of the base. However, moving minis around is going to be more difficult. You'll have to move them by grabbing the base, instead of the mini. This means that if there isn't a lot of space (for example, when the mini is surrounded by other minis), you'll have a hard time grabbing that mini without disturbing the others. There's also a greater chance that you obscure the IR LED with your hand (see the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">moving minis</a>).
+
+#### Alignment Guidelines
+
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMount.jpg" align="left" height="750">
+<BR CLEAR="left" />
 
 ### Moving Minis
+
+
 
 ### Linking Bases to Tokens or Actors
 
