@@ -41,7 +41,7 @@ This is a guide for setting up and using the Material Plane beta hardware.
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#calilbration-menu">Calibration Menu</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration">Sensor Configuration</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
@@ -54,6 +54,9 @@ This is a guide for setting up and using the Material Plane beta hardware.
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#alternative-connection-methods">Alternative Connection Methods</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">Connecting Through Material Server</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-usb">Connecting Through USB</a>
+
+* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#misc">Alternative Connection Methods</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-a-lens">Using a Lens</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#troubleshooting-guide">Troubleshooting Guide</a>
 
@@ -77,7 +80,7 @@ On the bottom of the base are 3 contacts. 2 of these are used for charging the b
 <BR CLEAR="right" />
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen.jpg" align="left" HSPACE="5" width="300">
-The pen is a multi-purpose tool, that allows the user to interact with Foundry without using a keyboard and mouse. Similar to the bases, the location of the pen is picked up by the sensor, because the pen has an IR LED. Pen rotation can also be detected through the use of a secondary LED. The exact functions of each of the 3 buttons will be discussed later **[insert hyperlink]**.<br>
+The pen is a multi-purpose tool, that allows the user to interact with Foundry without using a keyboard and mouse. Similar to the bases, the location of the pen is picked up by the sensor, because the pen has an IR LED. Pen rotation can also be detected through the use of a secondary LED. The exact functions of each of the 3 buttons will be discussed <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">later</a>.<br>
 During normal operation, the side with the bolts should be held up, where the side with the sharpened tip is the front. On the top side (with the bolts), there are 2 IR LEDs, one on either end of the pen, and a red indicator LED. The indicator LED is only there to indicate that the pen is active.<br>
 On the left (bolt side up) there are 2 push buttons, and on the right there is 1 push button and the power switch. The pen is switched on when the power switch is switched towards the front of the pen.<br>
 On the bottom of the pen are 3 contacts. 2 of these are used for charging the pen, while the third is used for programming the firmware. They interface with spring terminals on the dock.<br>
@@ -92,7 +95,7 @@ The sensor detects the location of bases and the pen, does some calculations to 
 The components that do the actual sensor are located behind a black piece of acrylic ('front glass') that is transparent to IR light.<br>
 The left side (if the front glass is pointing towards you) has a power switch, USB-C port for charging, programming and communication, and 2 LEDs that can either be red or green.<br>
 The sensor is on if the power switch is moved towards the back (away from the USB-C port), or if the sensor is connected through USB.<br>
-The left LED is a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">battery charge indicator</a>, while the right LED indicates that a connection is established to a client [insert hyperlink].
+The left LED is a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">battery charge indicator</a>, while the right LED indicates that a <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">connection is established to a client</a>.
 
 <BR CLEAR="left" />
 
@@ -359,8 +362,8 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 
 ### IR Tracker Tab
 
-In the IR tracker tab, you can configure the settings of the IR tracking sensor. This screen is also accessible from within Foundry, by pressing the 'Calibrate' button in the 'Game Settings' sidebar tab.<br>
-This section only describes what can be accessed in this tab, not how to calibrate the sensor [insert hyperlink] or how to configure the sensor [insert hyperlink] for the best results.<br>
+In the IR tracker tab, you can configure the settings of the IR tracking sensor. This screen is also accessible from within Foundry, by pressing the 'Sensor Configuration' button in the 'Game Settings' sidebar tab.<br>
+This section only describes this tab, not how to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">calibrate the sensor</a> or how to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">configure the sensor</a> for the best results.<br>
 The screen is divided into multiple drop-down sections. With the exception of the 'Coordinates' section, an explanation of every setting can be found when clicking the relevant section name.
 
 #### Coordinates
@@ -382,11 +385,11 @@ In this section, I will discuss moving the sensor or base in certain directions.
 
 ### Distance
 To get the most accurate positioning, you want to mount the sensor as close to the TV as possible. The sensor has a detection area, and any part of that area that is not used, is a loss in accuracy due to a reduced effective sensing resolution. You also don't want the sensor at the exact distance that the TV covers the whole sensing area, because any slight variation when you place the sensor in its mount, or any bump to the TV could result in misalignment.<br>
-I'd try to leave around 5cm/2" around each side of the TV. If you're using separate LEDs for 4-point calibration **[insert hyperlink]**, leave that amount of distance around those LEDs.<br>
+I'd try to leave around 5cm/2" around each side of the TV. If you're using separate LEDs for <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#multi-point-calibration">multi point calibration</a>, leave that amount of distance around those LEDs.<br>
 This, of course, assumes that you have any control over the distance. If you mount the sensor to the ceiling, this will be more difficult. I'd suggest giving it a try at that distance, if you feel like the sensor needs to be closer, you can either make your own longer mount, or buy a microphone ceiling mount.<br>
-If the sensor is not able to sense the whole TV, and you cannot raise the sensor any further, you could install a lens in the sensor to widen the field of view **[insert hyperlink]**.<br>
+If the sensor is not able to sense the whole TV, and you cannot raise the sensor any further, you could <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-a-lens">install</a> a lens in the sensor to widen the field of view.<br>
 <br>
-Please note that a longer distance between TV and sensor will not only result in a loss of resolution, but can also make it more difficult for the sensor the detect the LEDs. The first signs that this might be the case, is that the sensor can no longer determine the ID of the base or pen (you can check this in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or calibration screen **[insert hyperlink]**).<br>
+Please note that a longer distance between TV and sensor will not only result in a loss of resolution, but can also make it more difficult for the sensor the detect the LEDs. The first signs that this might be the case, is that the sensor can no longer determine the ID of the base or pen (you can check this in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR tracker tab</a> or <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration">sensor configuration screen</a>).<br>
 It is useful to first mount the sensor non-permanently, so you can play around with different positions and orientations.
 
 ### Sensor Angle
@@ -394,15 +397,15 @@ For the sensor to detect bases or the pen, it needs line of sight to the IR led 
 There are 4 things that can prevent this line of sight or reduce the apparent brightness of the IR LED:
 
 1. <b>The mini</b>: Depending on the shape of the mini, parts of the mini could result in a loss of line of sight when held at certain angles. This could be shields, weapons, wings, etc. This can be reduced by properly <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#mounting-minis">mounting the mini</a>, or by moving the sensor forward or to the right (note that the IR LED that's used for tracking is on the top right side of the base).
-2. <b>A hand</b>: When you pick up a mini, your hand might break the line of sight. This needs to be taken into account when <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"moving the mini</a>, since the base needs to be tilted to enable it, this is issue automatically reduced, and can be further reduced by moving the sensor forward.
-3. <b>Base/Pen angle</b>: While the IR LEDs used in the base and pen have a wide emission angle, at some point the apparent brightness (from the sensor's point of view) is reduced too much, which will prevent the sensor from properly detecting the base or pen. For this reason, it is important that the base is not tilted too much, as discussed in the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"moving minis</a>. For best performance, you'd want to move the sensor backwards (and to the left).
+2. <b>A hand</b>: When you pick up a mini, your hand might break the line of sight. This needs to be taken into account when <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">moving the mini</a>, since the base needs to be tilted to enable it, this is issue automatically reduced, and can be further reduced by moving the sensor forward.
+3. <b>Base/Pen angle</b>: While the IR LEDs used in the base and pen have a wide emission angle, at some point the apparent brightness (from the sensor's point of view) is reduced too much, which will prevent the sensor from properly detecting the base or pen. For this reason, it is important that the base is not tilted too much, as discussed in the section on <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">moving minis</a>. For best performance, you'd want to move the sensor backwards (and to the left).
 4. <b>Position of the base</b>: The effect of the position of the base on the TV is related to all of the above points. For bases closer to the top bezel of the TV, a hand or the mini might obstruct the line of sight easier, while the angle of the base will produce a better apparent brightness than a mini near the bottom bezel.
 
 As can be seen in the list, points 1 and 2 favor a sensor more forward, while point 3 favors a more backward sensor location. In my experience, a sensor approximately above the top bezel is a good trade-off.
 
 ### Sensor Orientation
 There are 2 acceptable sensor orientations. Either closer to the top bezel of the TV, or closer to the right bezel of the TV. This is because the IR LED is on the top right side of the base. The main factor determining which orientation is best for you, is how your players and the GM will be sitting around the TV.<br>
-Because of the way you have to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis"move minis</a>, there are positions on the table from which it is more difficult, because in those positions, you ideally want to angle the mini away from you for improved detection. I suggest that the GM sits on that side of the table.<br>
+Because of the way you have to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">move minis</a>, there are positions on the table from which it is more difficult, because in those positions, you ideally want to angle the mini away from you for improved detection. I suggest that the GM sits on that side of the table.<br>
 For a setup where the sensor is located closer to the top bezel, the top bezel side of the TV is the most difficult to work with. In that case, the GM should probably sit on that side.<br>
 For many groups, this would not work, because they want the players along the long sides of the TV to give them easier access to the whole TV. What you can do, is mount the sensor closer to the right side of the TV, and then have the GM sit on that side.<br>
 
@@ -490,7 +493,7 @@ In the module settings, you can configure some module-specific settings. You can
 * <b>Hide Display Elements</b>: Enabling this will hide all the display elements in Foundry on the TV client. Pressing 'Ctrl' will unhide them
 * <b>Pen Menu Size</b>: Sets the size of the pen menu. Unit is relative to the grid size
 * <b>Target Name</b>: The name of the Foundry user that the TV client logs into. Material Plane is only active for that user
-* <b>Sensor Module IP Address</b>: The IP address and port of the sensor. By default this is 'materialsensor.local:30000'. If you've changed either the sensor name or the websocket port (in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab"webserver</a>), you will need to change this accordingly ('[name].local:[websocket port]')
+* <b>Sensor Module IP Address</b>: The IP address and port of the sensor. By default this is 'materialsensor.local:30000'. If you've changed either the sensor name or the websocket port (in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">webserver</a>), you will need to change this accordingly ('[name].local:[websocket port]')
 * <b>Use Material Server</b>: You can use <a href="https://github.com/CDeenen/MaterialServer">Material Server</a> (v1.0.3+) as a proxy in case your Foundry server is secured, or if you want to connect the sensor through USB
 * <b>Material Server IP Address</b>: The IP Address and port of Material Server. By default this is 'localhost:3001', but can be configured. More info <a href="https://github.com/CDeenen/MaterialServer#connecting-to-foundry">here</a>
 
@@ -617,6 +620,10 @@ The following <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardwa
 ## Connecting Through Material Server
 
 ## Connecting Through USB
+
+# Misc
+
+## Using a Lens
 
 # Troubleshooting Guide
 
