@@ -45,7 +45,9 @@ This is a guide for setting up and using the Material Plane beta hardware.
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
+>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-bases">Using Bases</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#mounting-minis">Mounting Minis</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#linking-bases-to-tokens-or-actors">Linking Bases to Tokens or Actors</a>
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">Using the Pen</a>
 
