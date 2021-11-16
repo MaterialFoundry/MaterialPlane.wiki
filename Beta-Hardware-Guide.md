@@ -568,7 +568,7 @@ The archer on the right has a square base, which partially covers the IR LED. De
 ### Moving Minis
 To move tokens in Foundry, the base needs to be active. Activating the base is as simple as tilting it slightly. Similar to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#placement-guidelines">mini placement guidelines</a>, the most important thing to remember is that there needs to be line-of-sight between the IR LED and the sensor.<br>
 
-#### Angle
+#### Base Angle
 The base will activate a an angle of a few degrees in any direction (this angle can be configured in the firmware). When it is active, this is indicated by the red LED. While moving, you will have to keep the base at an angle bigger than this, but not too big. If the angle is too big, the sensor will have difficulty detecting the base, due to the emission angle of the IR LED.<br>
 In general, the ideal angle is somewhere between 5 and 35 degrees. Don't worry too much about these numbers, play around with it, and you'll soon enough get a feel for the correct angle.<br>
 
@@ -585,19 +585,28 @@ In the top-right situation, the mini is angled to the side, in such a way that p
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/BaseMvmtObsc.jpg" align="left" height="700">
 <BR CLEAR="left" />
 
-### Moving Unlinked Tokens
+#### Moving Unlinked Tokens
 Unless set up otherwise (see below), a base is not linked to a token or actor. This means that it can be used to move any (player) token.<br>
 When you move an unlined base around, a red dot appears on the screen directly under the base, this dot acts as a sort of cursor. If you move this cursor close to a token, that token will be selected, and you can then move that token. That token will keep moving along with that base until you drop it (place the base down, deactivating it).
 
-### Linking Bases to Tokens or Actors
-Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor.<br>
-This will prevent you from accidentally grabbing the wrong token, and if you accidentally drop a token during movement, a linked token will automatically continue movement once the sensor detects the base again.<br>
+#### Moving Linked Tokens
+A base can be linked to a token or an actor. A linked base ensures that only a specific token or actor can be controlled with that base. When a token is linked, this is only the case on a specific scene (on other scenes it acts as an unlinked base). If, instead, an actor is linked, it applies on all scenes. Activating a linked base will select the linked token, and move it under the base if there is no wall blocking it.<br>
+Linking a base will prevent you from accidentally grabbing the wrong token, and if you accidentally drop a token during movement, a linked token will automatically continue movement once the sensor detects the base again.<br>
 While not required, it is advisable to do this for all player tokens.<br>
 Bases can be linked to tokens and actors in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>.
 
-### Moving Multiple Tokens
+#### Moving Multiple Tokens
+The sensor is capable of detecting up to 16 bases at the same time, this means that, theoretically, it is possible to move 16 minis at the same time. This will, however, cause performance issues, because Foundry will have to update the lighting many minis.<br>
+Due to the way the hardware functions, when you have enabled multiple bases, the sensor is no longer able to properly identify the ID of any of them. This means that when you are moving multiple minis, the base will act as an unlinked base.<br>
+If possible, you should avoid moving multiple minis at the same time. If you do, try to keep the number of minis to a minimum. If you are noticing a performance loss, you could take a look at <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">this</a> page.
 
-### Relevant Module Settings
+#### Relevant Module Settings
+The following <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> are relevant to token movement:
+
+* <b>Movement Method</b>: Sets the token movement and vision method. 'Default' is the default Foundry behavior, where vision is updated after a token is dropped. 'Live' updates the vision while a token is moved (similar to the 'Token Drag Vision' setting in the core settings). 'Step-by-Step' updates the token location and vision whenever a token is dragged onto a new grid space. Information on how these movements affect performance can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance#movement-method">here</a>
+* <b>Deselect Token After Drop</b>: When a token is moved, Foundry will automatically select it. When you finish moving the token, it will automatically deselect it if this setting is enabled, otherwise it will stay selected
+* <b>Draw Movement Marker</b>: Draws a square on the canvas while a token is being moved to indicate where the token will land when it is dropped. Valid grid spaces result in a green marker, invalid grid spaces (for example, due to wall collision) result in a red marker
+* <b>Non-Owned Movement</b>: Allows Material Plane to move NPC tokens. Vision will not be shared with the players. This must be enabled if you want to use Material Plane for NPCs.
 
 ## Using the Pen
 
