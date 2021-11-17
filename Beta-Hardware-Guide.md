@@ -755,8 +755,10 @@ In the command prompt/Material Server window you'll notice that it prints the li
 ## Using the Sensor as WiFi Access Point
 <b>While this is technically possible, at this point in time I cannot promise that performance will be good.</b>
 
-When the sensor is not connected to any access point, it will start its own access point. The main purpose for this is to make the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">initial setup</a> easier, however, you could make use of this as a normal WiFi access point (without internet).<br>
-Multiple computers could connect to that access point, and a Foundry server can be run from one of those computers and the other computers can then connect to it.
+When the sensor is not connected to any access point, of when you have <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">configured</a> it to do so, the sensor will start its own access point. The main purpose for this is to make the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">initial setup</a> easier, however, you could make use of this as a normal WiFi access point (without internet).<br>
+Multiple computers could connect to that access point, and a Foundry server can be run from one of those computers and the other computers can then connect to it.<br>
+<br>
+If you do this, you will have to set the 'Sensor Module IP Address' in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> to `192.168.4.1:3000`.
 
 # Misc
 
