@@ -685,7 +685,7 @@ The table below gives an overview of what the various switches do in each mode:
 | Mode             | Sub-Mode                        | Front-Right Switch               | Front-Left Switch   | Center-Left Switch     |
 | ---------------- | ------------------------------- | -------------------------------- | ------------------- | ---------------------- |
 | General Control  | -                               | Simulates left-mouse click       | -                   | -                      |
-| Token Control    | -                               | Select & move token              | Deselect all tokens | -                      |
+| Token Control    | -                               | Select & move token              | Deselect token      | Select, move & rotate token |
 | Measurement Tool | -                               | Draw new measurement segment     | Undo last segment   | -                      |
 | Targeting        | -                               | (Un)target token                 | -                   | -                      |
 | Drawing Control  | Select/Edit                     | Select drawing                   | Move drawing        | Move & rotate drawing  |
