@@ -628,6 +628,58 @@ The following <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardwa
 * <b>Non-Owned Movement</b>: Allows Material Plane to move NPC tokens. Vision will not be shared with the players. This must be enabled if you want to use Material Plane for NPCs.
 
 ## Using the Pen
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/PenSwitches.jpg" align="right" height="500">
+
+The pen is a multi-purpose tool, that can be used similar to a mouse.<br>
+The top side of the pen can be identified by the screws and LED holes, as shown in the image, where the front of the pen is the side with sharpened tip (top in the image). When the pen is switched on (by sliding the power switch towards the front), and held top side up, the pen is active. In this state, its front IR LED is on, drawing a cursor in Foundry. You can easily deactivate the pen (putting it in stand-by mode) by placing it top side down. You can identify an active pen by the red indicator LED.<br>
+The pen has 3 push switches, labeled front-right, front-left and center-left. These switches have context specific functions, as discussed below.<br>
+<br>
+In this section, right-clicking refers to pressing the front-right switch, left-clicking refers to pressing the front-left switch, and center-clicking refers to pressing the center-left switch.<br>
+<br>
+<b>Please note that you cannot move a base, and use the pen at the same time. Having the pen active, while moving bases can give undesired results. Always deactivate the pen when not in use.</b>
+<BR CLEAR="right" />
+
+### Holding the Pen
+When using the pen, you need to make sure you hold it correctly. Similar to the bases, you need to ensure line-of-sight between the IR LEDs and the sensor. Only when the center-left switch is pressed, will the rear IR LED be active, so during normal use, you can cover that LED.<br>
+You can hold the pen either by placing your hand over the pen (left image) or similar to a normal pen (center image). I personally prefer the former, because it allows you to keep the pen close to the TV, without angling the pen too much (as shown in the right image). Angling the pen too much will prevent the sensor from sensing the IR LED properly.<br>
+Holding it similar to a normal pen does make it easier to press the center-left switch, without having to reposition the pen, see below.
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_Holding.jpg" align="left" height="350">
+<BR CLEAR="left" />
+
+When pressing the center-left switch, both IR LEDs will be enabled. This allows the sensor to detect the rotation of the pen. Because both IR LEDs need to be detected by the sensor, you need to make sure that you do not cover the IR LEDs with your hand, see the image below.
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Pen_CenterSw.jpg" align="left" height="350">
+<BR CLEAR="left" />
+
+### Pen Menu
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/PenMenu.png" align="right" height="350">
+
+Using the pen menu, you can set the function of the pen. You can open or close the menu by pressing both the front right and left switches at the same time. The menu will be placed centered on the pen's cursor. You can move the menu around by placing the cursor in the center of the menu, and dragging it by holding the front-right switch.<br>
+<br>
+The pen mode can be selected by right-clicking one of the sections that surround the center icon. When you do that, the mode's icon will be displayed next to the pen's cursor, so you know what mode the pen is in, even when you close the menu.<br>
+<br>
+The pen has the following modes:
+
+* <b>General Control</b>: Performs functions similar to the mouse. Can be used for example to open/close doors, navigate menus, and click control buttons
+* <b>Token Control</b>: Move tokens
+* <b>Measurement Tool</b>: Perform measurements
+* <b>Targeting</b>: Target/untarget Tokens
+* <b>Drawing Control</b>: Place drawings, move drawings around, and delete drawings
+* <b>Template Control</b>: Place templates, move templates around, and delete templates
+
+Both the drawing and template modes will expand the menu with a second ring of controls. These are mostly self explanatory (see the images below).<br>
+A note on the color selection in the drawing mode: All the colors in the top-left quadrant are to set the infill color, while the colors in the bottom-left quadrant set the stroke color. A small bucket (infill) or brush (stroke) icon indicate the currently selected colors.
+
+<BR CLEAR="right" />
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/PenMenu_Drawing.png" align="left" height="350">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/PenMenu_Template.png" align="center" height="350">
+
+<BR CLEAR="left" />
+
+### Pen Functions
 
 # Alternative Connection Methods
 
