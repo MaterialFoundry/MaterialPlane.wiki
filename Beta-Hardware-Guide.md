@@ -499,7 +499,7 @@ In the module settings, you can configure some module-specific settings. You can
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="500">
 
-* <b>Enable Module</b>: Can be used to disable the module for the local client (not functional atm)
+* <b>Enable Module</b>: Can be used to prevent the current client from trying to connect to the sensor
 * <b>Movement Method</b>: Sets the token movement and vision method. 'Default' is the default Foundry behavior, where vision is updated after a token is dropped. 'Live' updates the vision while a token is moved (similar to the 'Token Drag Vision' setting in the core settings). 'Step-by-Step' updates the token location and vision whenever a token is dragged onto a new grid space. Information on how these movements affect performance can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance#movement-method">here</a>
 * <b>Deselect Token After Drop</b>: When a token is moved, Foundry will automatically select it. When you finish moving the token, it will automatically deselect it if this setting is enabled, otherwise it will stay selected
 * <b>Draw Movement Marker</b>: Draws a square on the canvas while a token is being moved to indicate where the token will land when it is dropped. Valid grid spaces result in a green marker, invalid grid spaces (for example, due to wall collision) result in a red marker
@@ -702,8 +702,61 @@ After selecting a drawing, you can change the infill or stroke color by right-cl
 # Alternative Connection Methods
 
 ## Connecting Through Material Server
+<b>The current release of Material Server is not functional with Material Plane. Contact me for a pre-release version.</b><br>
+<br>
+<b>Please note that Material Server will get an update with GUI soon, which will make setup easier</b><br>
+<br>
+Most users will not need to use Material Server, however, using Material Server can be useful in the following situations:
 
-## Connecting Through USB
+* <b>Your Foundry server is secure (uses SSL)</b>: For security reasons, a secure Foundry server will not allow you to connect to the sensor. Material Server can act as a proxy, bypassing this restriction
+* <b>You want to connect to the sensor through USB</b>: If, for whatever reason, you can't or don't want to connect to the sensor through WiFi, you can use Material Server to connect to the sensor through USB
+
+You will have to run Material Server on each computer that runs a Foundry instance that connects to the sensor. This is the GM and target (TV) instance. Note that the GM does not have to connect to the sensor for Material Plane to function, but if it does, it will allow the GM to configure the sensor.<br>
+If you use Material Server, and both the GM and target (TV) client are running on the same computer, you cannot have both the GM and target client connecting to the sensor. You have to disable 'Enable Module' in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a>.<br>
+<br>
+You can get Material Server from the <a href="https://github.com/CDeenen/MaterialServer/releases/latest">Material Server Github repository</a>.<br>
+Documentation on how to install and run it can be found in the <a href="https://github.com/CDeenen/MaterialServer/blob/master/README.md">readme</a>.
+
+### WiFi Connection
+Configuring Material Plane to use Material Server is quite easy. You have to go into the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> and check the 'Use Material Server' checkbox. In 99% of cases, you will not have to change the 'Material Server IP Address'. Make sure 'Sensor Module IP Address' is set correctly. All other settings can be left unchanged.<br>
+<br>
+When Material Plane successfully connects to Material Server, a notification will appear in Foundry: `Material Plane: Connected to Material Server: [address]:[port]`<br>
+If the connection to the sensor is successful, another notification will appear: `Material Plane: Connected to Material Sensor through Material Server: [address]:[port]`<br>
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_Notification.jpg" align="left" >
+<BR CLEAR="left" />
+
+Similarly, in the Material Server window, `Foundry VTT - MP connected` will be printed if the module successfully connected to Material Server. Material Server will then start a websocket client to connect to the sensor: `Starting Material Plane websocket client on [address]:[port]`, and if that connection is successful, it will print `Material Plane Sensor: Websocket connected`.
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn.jpg" align="left" >
+<BR CLEAR="left" />
+
+### USB Connection
+It is possible to connect to the sensor through the USB port, bypassing WiFi.<br>
+You have to go into the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> and check the 'Use Material Server' checkbox. In 99% of cases, you will not have to change the 'Material Server IP Address'. All other settings can be left unchanged.<br>
+<br>
+When starting Material Server, you will have to pass the COM port as an argument. Finding the correct COM port is possible, for example, using the Arduino application. Start the application with the USB cable disconnected, press 'Tools' and take note of what ports are currently available (if any). Then connect the USB cable, press 'Tools' again, and see which port just appeared. Take note of it (for example: COM15).<br>
+The argument you need to pass to Material Server will be the COM port, so `COM##`, where ## is the number.<br>
+Instructions on how to pass an argument, take a look at <a href="https://github.com/CDeenen/MaterialServer/blob/master/README.md#changing-the-port-and-enabling-debugging">these</a> instructions.<br>
+<br>
+For example, on Windows, you could open the command prompt, drag 'MaterialServer-win.exe' onto the command prompt, type a 'space' and then type the argument: `[path-to-material-server]\MaterialServer-win.exe COM15`. After pressing 'enter', Material Server will start.<br>
+
+When Material Plane successfully connects to Material Server, a notification will appear in Foundry: `Material Plane: Connected to Material Server: [address]:[port]`<br>
+If the connection to the sensor is successful, another notification will appear: `Material Plane: Connected to Material Sensor through Material Server: COM##`<br>
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_USB_Notification.jpg" align="left" >
+<BR CLEAR="left" />
+
+In the command prompt/Material Server window you'll notice that it prints the line `Enabling serial communication on COM port ##`. If the connection is successful, it will print `Material Sensor serial port open`, and if Material Server is successfully connected to Foundry, it will print `Foundry VTT - MP connected`.
+
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_USB.jpg" align="left" >
+<BR CLEAR="left" />
+
+## Using the Sensor as WiFi Access Point
+<b>While this is technically possible, at this point in time I cannot promise that performance will be good.</b>
+
+When the sensor is not connected to any access point, it will start its own access point. The main purpose for this is to make the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">initial setup</a> easier, however, you could make use of this as a normal WiFi access point (without internet).<br>
+Multiple computers could connect to that access point, and a Foundry server can be run from one of those computers and the other computers can then connect to it.
 
 # Misc
 
