@@ -32,7 +32,7 @@ Using a 2000mAh, the low battery warning switched on after around 21 hours, with
 
 ## BOM
 <ul>
-<li><a href="https://github.com/CDeenen/MaterialPlane_Hardware">3D printed parts</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D printed parts</a></li>
 <li>1x DFRobot SEN0158</li>
 <li>1x TinyPICO</li>
 <li>2x 5mm Red/Green common cathode LED</li>
@@ -82,7 +82,7 @@ Resistors: Normal wired 1/4W resistors, can be found at any electronic component
 
 
 ## Build Instructions
-Files for 3D printing can be found <a href="https://github.com/CDeenen/MaterialPlane_Hardware">here</a>.
+Files for 3D printing can be found <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">here</a>.
 
 <b>1.</b> Clean the enclosure, and make sure all components fit. Especially the IR sensor and the TinyPICO might be a tight fit (see the images below for the proper placement and positioning). If necessary, cut away small parts of the enclosure with a sharp knife, to make room for the components. You might have to drill out the LED holes with a 5mm drill, if they do not fit.<br>
 
