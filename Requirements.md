@@ -46,4 +46,4 @@ In the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D
 In that same section, you can also find 3D models of the mini bases.<br>
 
 ### IR Bases
-To detect the position of the minis, bases with IR LEDs are used. Building instructions can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">here</a>, while the 3D models can be found in the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a>. Due to the small tolerances, you will need a resin 3D printer or a FDM 3D printer with very small nozzle to make the bases.
+To detect the position of the minis, bases with IR LEDs are used. Building instructions can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Base-Build-Instructions">here</a>, while the 3D models can be found in the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a>. Due to the small tolerances, you will need a resin 3D printer or a FDM 3D printer with very small nozzle to make the bases.
