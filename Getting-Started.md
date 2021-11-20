@@ -1,8 +1,8 @@
 Please make sure you've done the following:<br>
 <ul>
-<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Built a sensor unit</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Module-Build-Instructions">Built a sensor unit</a></li>
 <li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Installed the Arduino code</a></li>
-<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">Made one or more IR bases</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Base-Build-Instructions">Made one or more IR bases</a></li>
 <li>Installed the Foundry module</li>
 <li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Set up the module settings</a></li>
 <li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Set up the IR sensor settings in the calibration menu, and calibrated the sensor</a></li>
