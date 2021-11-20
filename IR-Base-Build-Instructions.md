@@ -3,7 +3,7 @@
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/MiniWithBase.jpg" width="500">
 
 ### BOM
-1x Base<br>
+1x <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models/IR%20Bases/25mm">Base enclosure</a><br>
 1x 3mm IR LED (940nm)<br>
 1x CR2032 battery<br>
 1x Microswitch<br>
