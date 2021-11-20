@@ -42,8 +42,8 @@ If you're not planning to use the enclosure, you can choose between many differe
 
 ### Mount
 You'll need some way to mount the IR sensor above the TV. You could attach it to the ceiling, or use a microphone stand.<br>
-In the <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models">3D models section</a> you can find 3D models for both an enclosure (encloses the sensor and ESP32) and a simple sensor-only mount. Both made for use with a microphone stand.<br>
+In the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a> you can find 3D models for both an enclosure (encloses the sensor and ESP32) and a simple sensor-only mount. Both made for use with a microphone stand.<br>
 In that same section, you can also find 3D models of the mini bases.<br>
 
 ### IR Bases
-To detect the position of the minis, bases with IR LEDs are used. Building instructions can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">here</a>, while the 3D models can be found in the <a href="https://github.com/CDeenen/MaterialPlane/tree/master/3D%20Models">3D models section</a>. Due to the small tolerances, you will need a resin 3D printer or a FDM 3D printer with very small nozzle to make the bases.
+To detect the position of the minis, bases with IR LEDs are used. Building instructions can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">here</a>, while the 3D models can be found in the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a>. Due to the small tolerances, you will need a resin 3D printer or a FDM 3D printer with very small nozzle to make the bases.
