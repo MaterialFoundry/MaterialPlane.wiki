@@ -16,9 +16,9 @@ You can use any TV, monitor or projector for this.
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Requirements">Requirements</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Getting-Started">Getting Started</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Module Settings</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Sensor Module Installation Instructions</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Module-Build-Instructions">Sensor Module Build Instructions</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/IR-Base-Build-Instructions">IR Base Build Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Sensor Installation Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Build-Instructions">DIY Sensor Build Instructions</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Base-Build-Instructions">DIY Base Build Instructions</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Sensor Calibration</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">Improving Performance</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
