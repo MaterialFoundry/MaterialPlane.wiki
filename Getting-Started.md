@@ -1,6 +1,6 @@
 Please make sure you've done the following:<br>
 <ul>
-<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Module-Build-Instructions">Built a sensor unit</a></li>
+<li><a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Build-Instructions">Built a sensor unit</a></li>
 <li><a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Installed the Arduino code</a></li>
 <li><a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Base-Build-Instructions">Made one or more IR bases</a></li>
 <li>Installed the Foundry module</li>
