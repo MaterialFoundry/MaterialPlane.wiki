@@ -260,7 +260,8 @@ The base or pen that you want to update needs to be switched on. For the base, w
 10. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
 11. The firmware will now compile and be uploaded. If all went well, near the bottom it should say `Done uploading.`
 
-If a COM port isn't detected when connecting the dock, make sure your cable isn't faulty, and try reinstalling the <a href="https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them">USB drivers</a>.<br>
+If a COM port isn't detected when connecting the dock, make sure your cable or USB port isn't faulty. Please try another cable or USB port.<br>
+You could also try reinstalling the <a href="https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them">USB drivers</a>.<br>
 <br>
 If you get the error `pymcuprog.pymcuprog_errors.PymcuprogError: UPDI initialisation failed`, this usually means that the dock couldn't connect properly to the base or pen. Please check/try the following:
 
