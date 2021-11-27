@@ -53,6 +53,6 @@ The sensor should now be connected to your access point, so you can connect your
 <li>Send the `GET STATUS` command (type it into the textbox in the top, and press enter or press 'Send'</li>
 <li>You should now see a list of settings. Make sure that 'Hardware Version' is correct</li>
 <li>We now want to connect the sensor to your WiFi. You can get a list of WiFi stations it can see by sending the `SCAN WIFI` command</li>
-<li>To connect to your WiFi station, send the following command: `SET WIFI SSID "[SSID NAME]" "[PASSWORD]"`. The sensor should then attempt to connect to the internet. If it's successful, it'll print the IP address of the sensor, write this down, since you'll need it to connect the sensor to Foundry</li>
+<li>To connect to your WiFi station, send the following command: `SET WIFI SSID "[SSID NAME]" "[PASSWORD]"` (do not include the square brackets). The sensor should then attempt to connect to the internet. If it's successful, it'll print the IP address of the sensor, write this down, since you'll need it to connect the sensor to Foundry</li>
 <li>Send the `GET STATUS` command again and test if 'Connected' is set to 'True'. You can use this command, or `GET WIFI IP` to get your IP address, in case you need it at a later stage</li>
 </ol>
