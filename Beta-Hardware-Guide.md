@@ -50,6 +50,7 @@ While I suggest you read this whole guide, if you want to get started quickly, f
 >* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#single-point-calibration">Single Point Calibration</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#multi-point-calibration">Multi Point Calibration</a>
+>>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#offset-calibration">Offset Calibration</a>
 >>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#post-calibration-configuration">Post-Calibration Configuration</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
@@ -520,7 +521,7 @@ In the module settings, you can configure some module-specific settings. You can
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="500">
 
-* <b>Enable Module</b>: Can be used to prevent the current client from trying to connect to the sensor
+* <b>Download Utility</b>: Opens the Download Utility where you can check for updates for the sensor, bases, pen and module and download them
 * <b>Movement Method</b>: Sets the token movement and vision method. 'Default' is the default Foundry behavior, where vision is updated after a token is dropped. 'Live' updates the vision while a token is moved (similar to the 'Token Drag Vision' setting in the core settings). 'Step-by-Step' updates the token location and vision whenever a token is dragged onto a new grid space. Information on how these movements affect performance can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance#movement-method">here</a>
 * <b>Deselect Token After Drop</b>: When a token is moved, Foundry will automatically select it. When you finish moving the token, it will automatically deselect it if this setting is enabled, otherwise it will stay selected
 * <b>Draw Movement Marker</b>: Draws a square on the canvas while a token is being moved to indicate where the token will land when it is dropped. Valid grid spaces result in a green marker, invalid grid spaces (for example, due to wall collision) result in a red marker
@@ -528,6 +529,7 @@ In the module settings, you can configure some module-specific settings. You can
 * <b>Hide Display Elements</b>: Enabling this will hide all the display elements in Foundry on the TV client. Pressing 'Ctrl' will unhide them
 * <b>Pen Menu Size</b>: Sets the size of the pen menu. Unit is relative to the grid size
 * <b>Target Name</b>: The name of the Foundry user that the TV client logs into. Material Plane is only active for that user
+* <b>Connect to the Sensor</b>: Can be used to prevent the current client from trying to connect to the sensor
 * <b>Sensor Module IP Address</b>: The IP address and port of the sensor. By default this is 'materialsensor.local:30000'. If you've changed either the sensor name or the websocket port (in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">webserver</a>), you will need to change this accordingly ('[name].local:[websocket port]')
 * <b>Use Material Server</b>: You can use <a href="https://github.com/CDeenen/MaterialServer">Material Server</a> (v1.0.3+) as a proxy in case your Foundry server is secured, or if you want to connect the sensor through USB
 * <b>Material Server IP Address</b>: The IP Address and port of Material Server. By default this is 'localhost:3001', but can be configured. More info <a href="https://github.com/CDeenen/MaterialServer#connecting-to-foundry">here</a>
@@ -541,7 +543,7 @@ You can access the screen from the 'Game Settings' sidebar tab.
 
 ## IR Base Setup
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/BaseSetup.png" align="right" width="500">
-Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor. This can be configured in the IR base setup screen that can be found in the 'Actors Directory' sidebar tab in Foundry.<br>
+Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor. This can be configured in the IR base setup screen that can be found in the 'Game Settings' sidebar tab in Foundry.<br>
 In the top right, you'll find the data of the most recent base and selected token. Activating a different base, or selecting a different token will update this data.<br>
 At the bottom, you can perform the linking.<br>
 You can link a base to a specific token on a specific scene, or to a specific actor (which will be active for all scenes).<br>
@@ -564,6 +566,34 @@ Basic linking will follow these steps:
 5. (Optional) enable 'Link Actor'
 
 You can also manually enter all the data.
+<BR CLEAR="right" />
+
+## IR Remote Setup
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/RemoteSetup.png" align="right" width="500">
+The Material Plane sensor is able to read IR codes sent by remote controls. In the 'IR Remote Setup' you can configure these codes to trigger macros. You could gather some old unused remotes and give them to your player so they have a way to interact with Foundry. For example, you could press the up button on a remote to trigger a macro that pans the canvas up, or you could use the 1 button to trigger an attack macro.<br>
+<br>
+IR remote controls use various protocols to communicate with their target devices. The sensor is able to read the following protocols:
+* NEC
+* Samsung
+* LG
+* LG32
+Many other manufacturers also use these same protocols, so there is a good chance that your remote controls work.<br>
+Please note that you are not able to send multiple IR codes at the same time, and you are not able to move bases or use the pen at the same time as a remote control.<br>
+<br>
+You can configure this in the IR remote setup screen that can be found in the 'Game Settings' sidebar tab in Foundry.<br>
+In the top right, you'll find the data of the most recently sent IR code. Sending a new code will update this data.<br>
+At the bottom, you can configure the codes.<br>
+By pressing the '+' button, you can add a new rule. Each rule has the following settings:
+
+* <b>Name</b>: Name or description of the rule<br>
+* <b>Protocol</b>: The IR protocol of the code<br>
+* <b>Code</b>: The IR code<br>
+* <b>Macro</b>: The macro to execute<br>
+* <b>Argument</b>: You can fill in arguments that work with [the Furnace](https://github.com/League-of-Foundry-Developers/fvtt-module-furnace) or [Advanced Macros](https://github.com/League-of-Foundry-Developers/fvtt-advanced-macros). Read the documentation on those modules for more information on how to use macro arguments<br>
+* <b>Delay</b>: Remote controls can often send out codes in quick succession. You probably don't want the macro to trigger every time, so you can configure a delay. This delay is the minimum time (in ms) that has to pass between each macro execution. So if it's set to 1000ms, the macro will trigger at most once per second<br>
+* <b>Copy</b>: Pressing this button will take the most recent protocol and code data, and fill this in<br>
+* <b>Delete</b>: Delete the rule<br>
+
 <BR CLEAR="right" />
 
 # Usage
