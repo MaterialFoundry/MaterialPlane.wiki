@@ -135,7 +135,7 @@ Dock expansions stack on top of the dock, and can be used to charge more bases, 
 
 The sensor mount is used to mount the sensor to a microphone stand, the ceiling, or another surface.<br>
 The sensor sticks to the mount using magnets, allowing the user to easily remove the sensor for charging or programming.<br>
-The mount has 2 rotation options, that can be loosened or tightened using screws.<br>
+The mount has 2 rotation options, that can be loosened or tightened using screws. Please take care when tightening these screws. The small screw can easily strip, while the bigger screw can cause the body to crack. I have been able to screw them tight enough that they don't allow movement, but please increase the tension in small increments.<br>
 The mount can be threaded onto a microphone stand with 3/8" 16tpi BSW thread, or a 4mm wide screw can be used for mounting on a ceiling or other surface.<br>
 For a more permanent mount, you can screw a M3x6mm screw through the sensor mount into the sensor.
 
@@ -464,31 +464,39 @@ Having a high update frequency will reduce any lag between base movement and tok
 <BR CLEAR="right" />
 
 ## Sensor Calibration
-The sensing area of the sensor is bigger than your TV, and your TV is probably not perfectly aligned to the sensor (causing perspective, where the far side of the TV appears smaller than the near side). To fix this, the sensor needs to know the location of a detected base relative to the TV. This is done through something called a <a href="https://en.wikipedia.org/wiki/Homography">homography transorm</a>, for which the sensor needs to know where the 4 corners of your TV are. To do this, you need to perform a calibration procedure. This procedure is necessary whenever you move either the sensor, or the TV.<br>
+The sensing area of the sensor is bigger than your TV, and your TV is probably not perfectly aligned to the sensor (causing perspective, where the far side of the TV appears smaller than the near side). To fix this, the sensor needs to know the location of a detected base relative to the TV. This is done through something called a <a href="https://en.wikipedia.org/wiki/Homography">homography transform</a>, for which the sensor needs to know where the 4 corners of your TV are. To do this, you need to perform a calibration procedure. This procedure is necessary whenever you move either the sensor, or the TV.<br>
 <br>
-There are 2 calibration methods:
-* <b>Single point calibration</b>: You calibrate each corner of your TV one at a time
-* <b>Multi point calibration</b>: You calibrate all corners at the same time
+There are 3 calibration methods:
+* <b>Single-point calibration</b>: You calibrate each corner of your TV one at a time
+* <b>Multi-point calibration</b>: You calibrate all corners at the same time
+* <b>Offset calibration</b>: Configures an offset to allow the calibration points to be somewhere else than the corner of your TV
 
-The latter is much faster, and can provide more reliable calibration, but requires you to mount extra IR LEDs around your TV.
+The easiest method is 'single-point calibration'. With this method you use 1 base to calibrate one corner at a time. 'Multi-point calibration' is a more advanced method that can be used to calibrate the entire TV in one go. It can be used with extra IR LEDs that are mounted near the TV, or by using 4 bases. In either case there are 4 individual IR points that the sensor can detect to perform the calibration. If 'offset calibration' is not used, these 4 points need to be on the corners of the TV (the centers of the bases should align with the corners). This is usually not ideal, so with 'offset calibration' you can configure an offset between the IR points and the corner of the TV. This allows you to mount 4 LEDs in arbitrary places, or it allows you to use the bezel of your TV to accurately align 4 bases.
 
 Calibration has to be done from the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">sensor configuration screen</a> in Foundry, which can be accessed from the 'Game Settings' sidebar tab in Foundry, from both the GM or TV client.
 
-### Single Point Calibration
+### Single-Point Calibration
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationProcess.jpg" align="right" width="300">
 
 To perform single-point calibration, go into the 'Calibration' section in the calibration screen.<br>
-Make sure 'Offset Enabled' is off, set 'Calibration Method' to 'Single Point', and press 'Calibrate'.<br>
+Make sure 'Calibration Offset' is disabled, set 'Calibration Method' to 'Single Point', and press 'Calibrate'.<br>
 If the TV client is connected, an overlay will be displayed, with 4 arrows pointing to each corner. A calibration popup will show for both the GM and TV client.<br>
 To perform the calibration, move a base to a corner of the TV, making sure that the table in the calibration popup is updated. Position the base so that the center of the base is on the corner of the TV, then either place the base down so the IR LED switches off, or place a finger on top of the IR LED (the right one on the base) so the sensor can no longer see it. You should see that below the table, a 5 second countdown will start. After this countdown, the sensor will lock in that calibration point. Before the countdown is finished, you can move the base, and reset the countdown. You can also press 'Next' if you don't want to wait for the countdown.<br>
-After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.
+After the point is locked down, you can move to the next corner. You can do the corners in any order. After all 4 corners have been lock in, the calibration is done. The popup will automatically close after 5 seconds, or you can close in manually.<br>
+At any time before the last point has been locked in, you can exit the screen to cancel the calibration.
 
 <BR CLEAR="right" />
 
-### Multi Point Calibration
+### Multi-Point Calibration
+Multi-point calibration allows you to quickly calibrate all corners of the TV. You will need either 4 bases or 4 IR LEDs mounted near the corners of the TV. If you want to use bases, I suggest turning them upside down and then switching them on, which puts them in 'constant on' mode (the red LED will start blinking). In this mode they will constantly emit IR light so you can position them. Don't forget to switch them off again when you're done, because this will drain their batteries fast.<br>
+With the 4 IR sources on, go into the 'Sensor Configuration'. First, make sure 'Calibration Enabled' is unticked, and check the 'Coordinates' section to make sure all 4 IR points are sensed by the sensor. Then, you can set the 'Calibration Method' to 'Multi-Point' and press 'Calibrate'.<br>
+If all went well, the coordinates of the 4 IR points should be visible in the table, then press 'Calibrate' and you're done.
 
-This is currently not functional. This will be fixed in a later update, at which time I will update these instructions.
+### Offset Calibration
+Offset calibration can be used to configure an offset between the corners of your TV and the calibration points. First calibrate the TV using either single-point calibration or multi-point calibration. For this procedure you can choose your own calibration points. For example, you could use the bezel of the TV, which will give you very accurate calibration points.<br>
+After that, set the 'Calibration Method' to 'Offset' and press 'Calibrate'. Now follow the steps for the single-point calibration procedure. During the offset calibration, you have to align the center of the base exactly with the corners of the TV.<br>
+Once that has been configured, you can easily recalibrate your sensor using your new calibration points. 
 
 ### Post-Calibration Configuration
 With the sensor calibrated, take a look at the 'Coordinates' section, and while moving a base around, observe if the red dot moves towards the edge of the box when you move the base to a corner. If you notice that the red dot doesn't move in the same direction as the base, head over to the 'Transform' section and enable mirroring or rotation ('Rotate' switches X and Y around).<br>
