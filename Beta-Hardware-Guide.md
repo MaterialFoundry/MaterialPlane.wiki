@@ -256,7 +256,7 @@ The base or pen that you want to update needs to be switched on. For the base, w
 5. Click 'Tools' -> 'Clock ...' -> '5MHz internal'
 6. Make sure the dock is not connected and click 'Tools' and see which ports are available under 'Port' (if any)
 7. Connect the dock and click 'Tools' -> 'Port: xxx' and select the port that has just appeared
-8. Click 'Tools' -> 'Programmer' -> 'SerialUPDI with 4.7k resistor or diode (230400 baud)'
+8. Click 'Tools' -> 'Programmer' -> 'SerialUPDI - 230400 baud, 2.7V+ ...'
 9. Make sure the pen or base is switched on and you don't have both a base on the top-left charging location and a pen connected to its charging spot
 10. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
 11. The firmware will now compile and be uploaded. If all went well, near the bottom it should say `Done uploading.`
