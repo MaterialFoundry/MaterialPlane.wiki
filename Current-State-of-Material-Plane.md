@@ -1,14 +1,13 @@
 Currently new hardware for Material Plane is being developed. The plan is to release this as pre-built kits using Kickstarter.<br>
 This page will give a quick overview of the current state.
 
-# Current State as of November 2021
-I have gone through multiple prototypes, getting closer to a final version.<br>
-Right, beta kits are being sent out to a select group of people on the Material Foundry Discord server. After they've had the chance to test the hardware, the next step will be taken.<br>
-Currently, the global silicon shortage is giving a lot of trouble, but if everything is going well I hope to launch a Kickstarter in a few months.<br>
-<br>
-You can find a quick demonstration of the current hardware [here](https://www.youtube.com/watch?v=K3RhkTjiXv4).
+# Current State as of April 2022
+There have been a handful of beta kits distributed to some users of the [Material Foundry Discord server](https://discord.gg/3hd4G6TkmA). They have already given me some valuable information for future improvements.<br>
+Unfortunately, progress is currently very slow, because real life is getting in the way. Due to time constraints I have been forced to delay my plans to bring this hardware to the market. It is currently not clear for how long. If you want to know more, I've posted about it in more detail in [this post on Discord](https://discord.com/channels/771462671929311273/771503785679650846/969281782417592380).
 
-![](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Img/Beta%20Hardware/SensorBaseAndDock.jpg)
+A demonstration of the current hardware can be found [here](https://www.youtube.com/watch?v=K3RhkTjiXv4) and [here](https://www.youtube.com/watch?v=hNYFYm6KqTQ).
+
+Below you can find a description of the various parts of the beta hardware.
 
 ### Sensor Module
 The new sensor module uses a better tracking sensor. It has a higher resolution, it has much more configuration options to filter out noise and find the perfect brightness setting, it can track up to 16 points instead of 4 (although your computer will probably not be able to handle moving that many tokens at the same time).<br>
@@ -27,8 +26,7 @@ The bases have magnets in them in order to mount minis. If you glue a small magn
 ![bases](https://raw.githubusercontent.com/CDeenen/MaterialPlane/master/Img/Beta%20Hardware/Base.jpg)
 
 ### IR Pen
-The IR pen is a multi-functional tool that can be used to perform various functions, such as opening doors, placing templates, measuring distances, etc.<br>
-You can find a demonstration of the pen [here](https://youtu.be/va-0eVUv_Zc).
+The IR pen is a multi-functional tool that can be used to perform various functions, such as opening doors, placing templates, measuring distances, etc.
 <br>
 
 ### Charging Dock
