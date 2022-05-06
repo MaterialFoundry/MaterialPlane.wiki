@@ -1,5 +1,13 @@
 There are a few options when it comes down to the tracking of physical miniatures. On this page I will give an overview of these options, and a comparison between them.
 
+## Contents
+* [Options](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#options)
+>* [Material Plane Sensor](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#material-plane-sensor)
+>* [IR Touch Screen](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#ir-touch-screen)
+>* [Capacitive Touch Screen](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#capacitive-touch-screen)
+>* [Dedicated Gaming Displays](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#dedicated-gaming-displays)
+* [Comparison](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison#comparison)
+
 ## Options
 ### Material Plane Sensor
 The first option would be to use a Material Plane sensor. The setup consists of 2 parts:
@@ -14,6 +22,7 @@ Other forms of interaction (besides moving minis) is not possible for the DIY se
 Because the sensor is mounted above the TV, contact with the TV while moving minis is not required, unlike other setups. This means that minis can be raised up into the air in order for them to be moved over other minis.
 
 ### IR Touch Screen
+<b>Material Plane support for IR touch screens is currently experimental. It is not yet clear how well it actually works, so it is currently not advisable to purchase one specifically for this purpose.</b><br>
 An IR touch screen uses IR LEDs on 2 sides of the screen, and sensors on the other 2 sides. By placing a finger (or mini) on top of the screen, a shadow is cast on the sensors, because the IR light cannot pass through your finger. This is then converted to a position, which is interpreted as a touch by the computer.<br>
 These touch screens can generally detect up to 10 touch points, however, these are not completely independent. Because the touch points cast a shadow, blind spots (where no touch is detected) are possible, and touches on one side of the display can influence the detected position of other touch points.<br>
 Because the IR LEDs and sensors are slightly above the TV, it might be necessary to place the minis on a small platform to ensure that they are detected by the sensors.<br>
@@ -21,6 +30,7 @@ A non-touch display can quite easily be converted to an IR touch display through
 Other forms of interaction (besides moving minis) is possible, but is limited by the algoritm that distinguishes minis from other touches.
 
 ### Capacitive Touch Screen
+<b>Material Plane support for capacitive touch screens is currently experimental. It is not yet clear how well it actually works, so it is currently not advisable to purchase one specifically for this purpose.</b><br>
 A capacitive touch screen uses capacitive sensing to detect touches. I will not go into detail on how this works, for more information, take a look on [Wikipedia](https://en.wikipedia.org/wiki/Capacitive_sensing). The most important things are that capacitive touch screens only detect certain objects, such as fingers, while other objects are not detectable. This requires some modification to each mini that has to be detected, to basically create electrical contact between the screen and a hand through the mini. This could be done by, for example, applying copper tape to the bottom of the mini, with a piece of that tape extending up, so that it can be touched when the mini is moved.<br>
 Unlike an IR touch screen, the touch points of a capacitive touch screen are independent. The number of detectable touch points is generally 10, but this can be higher or lower, depending on the display. Depending on how the minis are detected, this limit might not be important. In the above case (using copper tape), the mini is only detected when the mini is touched, therefore you could add as many minis as you like, as long as you only touch up to 10 at the same time.<br>
 Big displays with built-in capacitive touch screens are hard to find and expensive. Capacitive touch can be added to existing non-touch displays (search for 'touch foil'), but these are more difficult to find than IR touch frames.<br>
@@ -28,7 +38,8 @@ Other forms of interaction (besides moving minis) is possible, but is limited by
 
 ### Dedicated Gaming Displays
 Recently some dedicated gaming displays have appeared. One example is the [Last Gameboard](https://lastgameboard.com/), which was successfully funded through KickStarter and can currently be pre-ordered. Not a lot of details are known. The display is 16" x 16" (they claim you can add multiple of these together to form a bigger display), it uses some form of smart base tags (that can track, identify the mini, and store data), it costs $799 (not available yet until late 2022).<br>
-Because there is so little known about it, the Last Gameboard has not been included in the comparison below.
+Because there is so little known about it, the Last Gameboard has not been included in the comparison below.<br>
+There is no Material Plane support for the Last Gameboard, but compatibility with Foundry VTT has been announced.
 
 ## Comparison
 | |DIY MP|Beta MP|IR Touch|Capacitive Touch|
@@ -44,6 +55,7 @@ Because there is so little known about it, the Last Gameboard has not been inclu
 |Portability|Can be easily transported somewhere else, to be used on a different display|Can be easily transported somewhere else, to be used on a different display|Requires the display (or touch frame) to be transported|Requires the display to be transported|
 |Availablility|Must be built by yourself, some parts can be difficult to get|Unavailable until the official release|Touch frames are easy to find online|TVs with built-in capacitive touch are expensive and difficult to find, touch foil is difficult to find (price unknown)|
 |Price (excluding display)|$50 - $100|Not yet known|$150 - $300|Unknown, but probably high|
+|Current state|Functional|Hardware in development|Experimental|Experimental|
 
 <sup>1</sup> This is a theoretical limit, issues might occur before them due to the shadow effect, as described above<br>
 <sup>2</sup> Depends on how the minis are detected, see above<br>
