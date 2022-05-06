@@ -7,7 +7,10 @@ Material Plane is a <a href="https://foundryvtt.com/">Foundry VTT</a> module tha
 <br>
 The system consists of an IR sensor, and IR enabled mini bases. These bases contain IR LEDs that are tracked by the sensor. The sensor then relays this information to foundry over WiFi, where the information is interpreted as token movement.<br>
 <br>
-You can use any TV, monitor or projector for this.
+You can use any TV, monitor or projector for this.<br>
+<br>
+Besides using the Material Plane hardware, there is currently experimental support for other touch screen devices, such as IR touch frames. Info on how to get this working can be found on the Material Foundry <a href="https://discord.gg/3hd4G6TkmA">Discord</a> server.<br>
+For a comparison of various mini tracking devices, take a look [here](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison).
 
 [![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Img/Other/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
 
