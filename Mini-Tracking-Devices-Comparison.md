@@ -26,6 +26,10 @@ Unlike an IR touch screen, the touch points of a capacitive touch screen are ind
 Big displays with built-in capacitive touch screens are hard to find and expensive. Capacitive touch can be added to existing non-touch displays (search for 'touch foil'), but these are more difficult to find than IR touch frames.<br>
 Other forms of interaction (besides moving minis) is possible, but is limited by the algoritm that distinguishes minis from other touches.<br>
 
+### Dedicated Gaming Displays
+Recently some dedicated gaming displays have appeared. One example is the [Last Gameboard](https://lastgameboard.com/), which was successfully funded through KickStarter and can currently be pre-ordered. Not a lot of details are known. The display is 16" x 16" (they claim you can add multiple of these together to form a bigger display), it uses some form of smart base tags (that can track, identify the mini, and store data), it costs $799 (not available yet until late 2022).<br>
+Because there is so little known about it, the Last Gameboard has not been included in the comparison below.
+
 ## Comparison
 | |DIY MP|Beta MP|IR Touch|Capacitive Touch|
 |-|-|-|-|-|
