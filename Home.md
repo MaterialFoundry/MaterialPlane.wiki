@@ -15,20 +15,13 @@ There is currently experimental support for touch screen devices. Either capacit
 For a comparison of various mini tracking options, take a look [here](https://github.com/CDeenen/MaterialPlane/wiki/Mini-Tracking-Devices-Comparison).
 
 [![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Img/Other/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
-
-# Material Plane Sensor Instructions
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Theory-of-Operation">Theory of Operation</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Requirements">Requirements</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Getting-Started">Getting Started</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Settings">Module Settings</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions">Sensor Installation Instructions</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Build-Instructions">DIY Sensor Build Instructions</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Base-Build-Instructions">DIY Base Build Instructions</a><br>
-<a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">Sensor Calibration</a><br>
+# Instructions
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Hardware-Guide">DIY Material Plane Sensor Instructions</a>
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide">Beta Material Plane Sensor Instructions</a>
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Support">Touch Screen Instructions</a>
+## Other resources
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">Improving Performance</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
-
-# <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Support">Touch Screen Instructions</a>
 
 # Software Versions & Module Incompatibilities
 <b>Foundry VTT:</b> 0.8.6-9<br>
