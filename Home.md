@@ -16,9 +16,9 @@ For a comparison of various mini tracking options, take a look [here](https://gi
 
 [![Youtube Video](https://github.com/CDeenen/MaterialPlane/blob/master/Img/Other/YoutubeVid.png)](https://youtu.be/y_IouB-SDnk "FoundryVTT IR Mini Control")
 # Instructions
-### <a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Hardware-Guide">DIY Material Plane Sensor Instructions</a>
-### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide">Beta Material Plane Sensor Instructions</a>
-### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Support">Touch Screen Instructions</a>
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Hardware-Guide">DIY hardware guide</a><br>
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide">Beta hardware guide</a><br>
+### <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Guide">Touch screen guide</a><br>
 ## Other resources
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">Improving Performance</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
