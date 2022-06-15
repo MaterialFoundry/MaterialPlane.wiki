@@ -39,3 +39,11 @@ There are some limitations related to using a touch screen:
 * There is a limited amount of touch points, usually 10. This does not limit the amount of minis you can have on the TV, but it does limit the amount of minis you can move at the same time. Since it's not common to move that many minis at the same time, this probably isn't a big problem.
 
 # Module Configuration
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Config_General_Touch.jpg?raw=true" align="right" width="500">
+The configuration for Material Plane is done through the configuration menu. This menu can be accessed in the 'Game Settings' sidebar tab.<br>
+The first thing you should do, is set 'Device' to 'Touch Screen'. This will configure the configuration menu to only display settings relevant to touch screens.<br>
+<br>
+There are 2 tabs:
+* <b>General:</b> General settings for the module<br>
+* <b>Touch:</b> Settings related to the touch screen<br>
+<BR CLEAR="right" />
