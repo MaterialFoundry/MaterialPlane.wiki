@@ -20,58 +20,58 @@ While I suggest you read this whole guide, if you want to get started quickly, f
 # Contents
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Hardware Overview</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Base</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Pen</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Sensor</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Dock Expansions</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#hardware-overview">Sensor Mount</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#base">Base</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#pen">Pen</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor">Sensor</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#dock">Dock</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#dock-expansions">Dock Expansions</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-mount">Sensor Mount</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-hardware">Charging the Hardware</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#powering-the-dock">Powering the Dock</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-bases">Charging bases</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-pen">Charging the Pen</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#charging-the-sensor">Charging the Sensor</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-firmware">Updating the Firmware</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-setup">Initial Setup</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-base-or-pen-firmware">Updating the Base or Pen Firmware</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-setup">Initial Setup</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-base-or-pen-firmware">Updating the Base or Pen Firmware</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#updating-the-sensor-firmware">Updating the Sensor Firmware</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration">Sensor Configuration</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup-fallback-method">Initial Sensor Setup Fallback Method</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-webserver">Sensor Webserver</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#status-tab">Status Tab</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">Network Tab</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-positioning">Sensor Positioning</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Optimal Sensor Configuration</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#single-point-calibration">Single Point Calibration</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#multi-point-calibration">Multi Point Calibration</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#offset-calibration">Offset Calibration</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#post-calibration-configuration">Post-Calibration Configuration</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup-fallback-method">Initial Sensor Setup Fallback Method</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-webserver">Sensor Webserver</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#status-tab">Status Tab</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#network-tab">Network Tab</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-tracker-tab">IR Tracker Tab</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-positioning">Sensor Positioning</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">Optimal Sensor Configuration</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">Sensor Calibration</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#single-point-calibration">Single Point Calibration</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#multi-point-calibration">Multi Point Calibration</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#offset-calibration">Offset Calibration</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#post-calibration-configuration">Post-Calibration Configuration</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#foundry-module">Foundry Module</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">Sensor Configuration Screen</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#installation">Installation</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">Module Settings</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-configuration-screen">Sensor Configuration Screen</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-base-setup">IR Base Setup</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#ir-remote-setup">IR Remote Setup</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#usage">Usage</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-bases">Using Bases</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#mounting-minis">Mounting Minis</a>
->>* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#linking-bases-to-tokens-or-actors">Linking Bases to Tokens or Actors</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">Using the Pen</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-bases">Using Bases</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#mounting-minis">Mounting Minis</a>
+    * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#moving-minis">Moving Minis</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#linking-bases-to-tokens-or-actors">Linking Bases to Tokens or Actors</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-the-pen">Using the Pen</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#alternative-connection-methods">Alternative Connection Methods</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">Connecting Through Material Server</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-usb">Connecting Through USB</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">Connecting Through Material Server</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#misc">Misc</a>
->* <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-a-lens">Using a Lens</a>
+  * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#using-a-lens">Using a Lens</a>
 
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#troubleshooting-guide">Troubleshooting Guide</a>
 
@@ -289,6 +289,8 @@ You can update the sensor by connecting it to your computer through the USB-C po
 # Sensor Configuration
 
 ## Initial Sensor Setup
+<b>Note: It is possible to connect to the sensor through USB instead of WiFi. Info on how to configure that can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">here</a></b><br>
+<br>
 For this guide, I will assume that you use the sensor in a standard configuration. This means that it is connected to your local WiFi network, your Foundry server is run locally and unsecured (no SSL), and the sensor connects to Foundry directly (without Material Server, and over WiFi). Guides for setup variations will follow at a later time.<br>
 If you run into any issues during this process, please refer to the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#firmware-v201-fallback-method">fallback method</a>.<br>
 <br>
@@ -753,55 +755,17 @@ After selecting a drawing, you can change the infill or stroke color by right-cl
 # Alternative Connection Methods
 
 ## Connecting Through Material Server
-<b>The current release of Material Server is not functional with Material Plane. Contact me for a pre-release version.</b><br>
-<br>
-<b>Please note that Material Server will get an update with GUI soon, which will make setup easier</b><br>
-<br>
 Most users will not need to use Material Server, however, using Material Server can be useful in the following situations:
 
 * <b>Your Foundry server is secure (uses SSL)</b>: For security reasons, a secure Foundry server will not allow you to connect to the sensor. Material Server can act as a proxy, bypassing this restriction
 * <b>You want to connect to the sensor through USB</b>: If, for whatever reason, you can't or don't want to connect to the sensor through WiFi, you can use Material Server to connect to the sensor through USB
 
-You will have to run Material Server on each computer that runs a Foundry instance that connects to the sensor. This is the GM and target (TV) instance. Note that the GM does not have to connect to the sensor for Material Plane to function, but if it does, it will allow the GM to configure the sensor.<br>
-If you use Material Server, and both the GM and target (TV) client are running on the same computer, you cannot have both the GM and target client connecting to the sensor. You have to disable 'Enable Module' in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a>.<br>
+You will have to run Material Server on each computer that runs a Foundry client that connects to the sensor. This is the GM and target (TV) client. Note that the GM does not have to connect to the sensor for Material Plane to function, but if it does, it will allow the GM to configure the sensor.<br>
+If you use Material Server, and you don't want to connect the GM client to the sensor, you can disable 'Enable Module' in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a>.<br>
 <br>
 You can get Material Server from the <a href="https://github.com/CDeenen/MaterialServer/releases/latest">Material Server Github repository</a>.<br>
-Documentation on how to install and run it can be found in the <a href="https://github.com/CDeenen/MaterialServer/blob/master/README.md">readme</a>.
-
-### WiFi Connection
-Configuring Material Plane to use Material Server is quite easy. You have to go into the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> and check the 'Use Material Server' checkbox. In 99% of cases, you will not have to change the 'Material Server IP Address'. Make sure 'Sensor Module IP Address' is set correctly. All other settings can be left unchanged.<br>
-<br>
-When Material Plane successfully connects to Material Server, a notification will appear in Foundry: `Material Plane: Connected to Material Server: [address]:[port]`<br>
-If the connection to the sensor is successful, another notification will appear: `Material Plane: Connected to Material Sensor through Material Server: [address]:[port]`<br>
-
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_Notification.jpg" align="left" >
-<BR CLEAR="left" />
-
-Similarly, in the Material Server window, `Foundry VTT - MP connected` will be printed if the module successfully connected to Material Server. Material Server will then start a websocket client to connect to the sensor: `Starting Material Plane websocket client on [address]:[port]`, and if that connection is successful, it will print `Material Plane Sensor: Websocket connected`.
-
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn.jpg" align="left" >
-<BR CLEAR="left" />
-
-### USB Connection
-It is possible to connect to the sensor through the USB port, bypassing WiFi.<br>
-You have to go into the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">module settings</a> and check the 'Use Material Server' checkbox. In 99% of cases, you will not have to change the 'Material Server IP Address'. All other settings can be left unchanged.<br>
-<br>
-When starting Material Server, you will have to pass the COM port as an argument. Finding the correct COM port is possible, for example, using the Arduino application. Start the application with the USB cable disconnected, press 'Tools' and take note of what ports are currently available (if any). Then connect the USB cable, press 'Tools' again, and see which port just appeared. Take note of it (for example: COM15).<br>
-The argument you need to pass to Material Server will be the COM port, so `COM##`, where ## is the number.<br>
-Instructions on how to pass an argument, take a look at <a href="https://github.com/CDeenen/MaterialServer/blob/master/README.md#changing-the-port-and-enabling-debugging">these</a> instructions.<br>
-<br>
-For example, on Windows, you could open the command prompt, drag 'MaterialServer-win.exe' onto the command prompt, type a 'space' and then type the argument: `[path-to-material-server]\MaterialServer-win.exe COM15`. After pressing 'enter', Material Server will start.<br>
-
-When Material Plane successfully connects to Material Server, a notification will appear in Foundry: `Material Plane: Connected to Material Server: [address]:[port]`<br>
-If the connection to the sensor is successful, another notification will appear: `Material Plane: Connected to Material Sensor through Material Server: COM##`<br>
-
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_USB_Notification.jpg" align="left" >
-<BR CLEAR="left" />
-
-In the command prompt/Material Server window you'll notice that it prints the line `Enabling serial communication on COM port ##`. If the connection is successful, it will print `Material Sensor serial port open`, and if Material Server is successfully connected to Foundry, it will print `Foundry VTT - MP connected`.
-
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/MS_Conn_USB.jpg" align="left" >
-<BR CLEAR="left" />
+Documentation on how to install and run it can be found in the <a href="https://github.com/CDeenen/MaterialServer/wiki">Material Server wiki</a>.<br>
+Documentation on how to use Material Server with Material Plane can be found <a href="https://github.com/CDeenen/MaterialServer/wiki/Material-Plane">here</a>
 
 ## Using the Sensor as WiFi Access Point
 <b>While this is technically possible, at this point in time I cannot promise that performance will be good.</b>
