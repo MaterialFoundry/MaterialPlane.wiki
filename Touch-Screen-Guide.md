@@ -39,11 +39,49 @@ There are some limitations related to using a touch screen:
 * There is a limited amount of touch points, usually 10. This does not limit the amount of minis you can have on the TV, but it does limit the amount of minis you can move at the same time. Since it's not common to move that many minis at the same time, this probably isn't a big problem.
 
 # Module Configuration
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Config_General_Touch.jpg?raw=true" align="right" width="500">
+
 The configuration for Material Plane is done through the configuration menu. This menu can be accessed in the 'Game Settings' sidebar tab.<br>
-The first thing you should do, is set 'Device' to 'Touch Screen'. This will configure the configuration menu to only display settings relevant to touch screens.<br>
+The first thing you should do, is set 'Device' to 'Touch Screen' in the 'General' tab. This will configure the configuration menu to only display settings relevant to touch screens.<br>
 <br>
 There are 2 tabs:
 * <b>General:</b> General settings for the module<br>
 * <b>Touch:</b> Settings related to the touch screen<br>
+
+## General Settings
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Config_General_Touch.jpg?raw=true" align="right" width="500">
+
+The general settings cover settings that are relevant for all Material Plane users. It configures how the module behaves.<br>
+In these settings, terms like 'dropping the mini' are used. What's meant with this, is that when movement is no longer detected, the token stops being controlled/active.
+
+* <b>Target User:</b> Here you configure which user has the TV connected to it. This user will be used by all the players and will handle all the interactions with the touch screen. Changing this setting will refresh the browser after closing the configuration menu
+* <b>Device:</b> Configure what device is used to track minis. Since you're in the 'Touch Screen Guide', you should set this to 'Touch Screen' (or 'IR Touch Frame'). Changing this setting will refresh the browser after closing the configuration menu
+* <b>Movement Method:</b> With this setting you can configure how movement and vision is updated. There are 3 settings:
+* * <b>Default:</b> This is similar to the default Foundry behavior. Moving a mini will move the corresponding token, but vision is only updated after the token is dropped. This option is the least performance intensive
+* * <b>Step-By-Step:</b> When a mini is moved to the next grid space, the corresponding token's position and is immediately updated to that position. This means that the token will move in steps, where each new grid space forms a step
+* * <b>Live:</b> When is mini is moved, the corresponding token's vision is updated live. This is the most resource intensive option, but is much more fluid and realistic than the others
+* <b>Deselect Token After Drop:</b> When a mini is moved, its corresponding token is automatically selected. With this option disabled, the token will stay selected until deselected through other means. This means that multiple tokens can be selected, so their vision is shared. With this option enabled, the token will be deselected once the mini is dropped. This means that when moving a mini, only the vision of that token is displayed
+* <b>Draw Movement Marker:</b> Enabling this will draw a green or red square on the grid space where the token would land if it is dropped. A green square means that the token is allowed to be moved there, while a red square means it isn't allowed to, probably due to a wall collision
+* <b>Non-Owned Movement:</b> With this setting disabled, only tokens that are owned by the target user can be controlled. With this setting enabled, all tokens can be controlled. This can be useful if NPC minis are used, and are being tracked with Material Plane. Non-owned tokens are allowed to pass through walls, and their vision is not shared
+* <b>Token Collision Prevention:</b> (Experimental) When enabled, Material Plane will try to prevent token collisions. If one token ends up in an occupied grid space, an invisible straight line between the starting and ending position of the movement is drawn. Instead of moving onto the occupied space, the token will be placed on the nearest allowable space along the line
+* <b>Hide Display Elements:</b> Hides all the display (UI) elements for the target player (if the target player is not a GM). This will give a cleaner look, and the elements are mostly unused anyway when using Material Plane. The elements can be toggled on or of using the 'Ctrl' button. Changing this setting will refresh the browser after closing the configuration menu
+* <b>Block Interactions:</b> Blocks all canvas interactions if the configuration menu is open. This means that tokens cannot be moved if this setting is enabled. This can be useful during configuration, so you don't accidentally move tokens. This setting resets to enabled after a refresh
+
 <BR CLEAR="right" />
+
+## Touch Settings
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Config_Touch.jpg?raw=true" align="right" width="500">
+
+The touch settings cover settings that configure how touches are handled.<br>
+
+* <b>Tap Mode:</b> 
+* * <b>Disable:</b> 
+* * <b>Tap Timeout:</b> 
+* * <b>Raise Mini:</b> 
+* <b>Token Drop Timeout:</b> 
+* <b>Tap Timeout:</b> 
+
+<BR CLEAR="right" />
+
+# Mini Movement
+
+# Tapping
