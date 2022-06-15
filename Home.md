@@ -22,6 +22,8 @@ For a comparison of various mini tracking options, take a look [here](https://gi
 ## Other resources
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Improving-Performance">Improving Performance</a><br>
 <a href="https://github.com/CDeenen/MaterialPlane/wiki/Useful-Other-Modules">Useful Other Modules</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane_Hardware">Firmware and 3D models</a><br>
+<a href="https://github.com/CDeenen/MaterialPlane_Foundry">Foundry module repository</a>
 
 # Software Versions & Module Incompatibilities
 <b>Foundry VTT:</b> 0.8.6-9<br>
