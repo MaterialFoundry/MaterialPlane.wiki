@@ -56,9 +56,9 @@ In these settings, terms like 'dropping the mini' are used. What's meant with th
 * <b>Target User:</b> Here you configure which user has the TV connected to it. This user will be used by all the players and will handle all the interactions with the touch screen. Changing this setting will refresh the browser after closing the configuration menu
 * <b>Device:</b> Configure what device is used to track minis. Since you're in the 'Touch Screen Guide', you should set this to 'Touch Screen' (or 'IR Touch Frame'). Changing this setting will refresh the browser after closing the configuration menu
 * <b>Movement Method:</b> With this setting you can configure how movement and vision is updated. There are 3 settings:
-* * <b>Default:</b> This is similar to the default Foundry behavior. Moving a mini will move the corresponding token, but vision is only updated after the token is dropped. This option is the least performance intensive
-* * <b>Step-By-Step:</b> When a mini is moved to the next grid space, the corresponding token's position and is immediately updated to that position. This means that the token will move in steps, where each new grid space forms a step
-* * <b>Live:</b> When is mini is moved, the corresponding token's vision is updated live. This is the most resource intensive option, but is much more fluid and realistic than the others
+  * <b>Default:</b> This is similar to the default Foundry behavior. Moving a mini will move the corresponding token, but vision is only updated after the token is dropped. This option is the least performance intensive
+  * <b>Step-By-Step:</b> When a mini is moved to the next grid space, the corresponding token's position and is immediately updated to that position. This means that the token will move in steps, where each new grid space forms a step
+  * <b>Live:</b> When is mini is moved, the corresponding token's vision is updated live. This is the most resource intensive option, but is much more fluid and realistic than the others
 * <b>Deselect Token After Drop:</b> When a mini is moved, its corresponding token is automatically selected. With this option disabled, the token will stay selected until deselected through other means. This means that multiple tokens can be selected, so their vision is shared. With this option enabled, the token will be deselected once the mini is dropped. This means that when moving a mini, only the vision of that token is displayed
 * <b>Draw Movement Marker:</b> Enabling this will draw a green or red square on the grid space where the token would land if it is dropped. A green square means that the token is allowed to be moved there, while a red square means it isn't allowed to, probably due to a wall collision
 * <b>Non-Owned Movement:</b> With this setting disabled, only tokens that are owned by the target user can be controlled. With this setting enabled, all tokens can be controlled. This can be useful if NPC minis are used, and are being tracked with Material Plane. Non-owned tokens are allowed to pass through walls, and their vision is not shared
@@ -73,15 +73,18 @@ In these settings, terms like 'dropping the mini' are used. What's meant with th
 
 The touch settings cover settings that configure how touches are handled.<br>
 
-* <b>Tap Mode:</b> 
-* * <b>Disable:</b> 
-* * <b>Tap Timeout:</b> 
-* * <b>Raise Mini:</b> 
-* <b>Token Drop Timeout:</b> 
-* <b>Tap Timeout:</b> 
+* <b>Tap Mode:</b> You can tap the screen in order to interact with some canvas elements, such as opening doors. Here you can configure how taps are detected. More info on tapping <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Guide#tapping">here</a>
+* <b>Token Drop Timeout:</b> Every time that a token is moved, a timer starts (or is reset). Once that timer has reached this value in milliseconds, it will drop the token. So if configured to 500ms and a mini hasn't been moved for 500ms, that mini will be dropped
+* <b>Tap Timeout:</b> Sets the timeout to detect a tap, move info <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Guide#tapping">here</a>
 
 <BR CLEAR="right" />
 
 # Mini Movement
 
 # Tapping
+Besides moving minis, the touch frame or touch screen can be used to interact with other objects on the canvas. Some display elements (such as the control buttons) can be accessed, and you can open or close a door by tapping the door icon.<br>
+In order for this to work, the tap mode and tap timeout must be configured in 
+
+  * <b>Disable:</b> Disabled tapping functionality
+  * <b>Tap Timeout:</b> 
+  * <b>Raise Mini:</b>
