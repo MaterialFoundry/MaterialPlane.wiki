@@ -33,6 +33,9 @@ The first tab gives some information on the status of the sensor and the battery
 * <b>USB Connected</b>: Indicates whether the USB cable is connected
 * <b>Voltage</b>: Gives the battery voltage
 * <b>Percentage</b>: Gives the approximate battery life in percent
+
+<b>Update</b><br>
+* <b>Update</b>: Here you can perform Over The Air updates. More info [here](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Firmware-Update#over-the-air-updates).
 <br>
 
 * <b>Reset Settings to Default Values</b>: Resets all the sensor settings (including WiFi configuration) to their defaults
