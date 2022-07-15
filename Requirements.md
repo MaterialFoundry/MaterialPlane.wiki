@@ -42,7 +42,7 @@ If you're not planning to use the enclosure, you can choose between many differe
 
 ### Mount
 You'll need some way to mount the IR sensor above the TV. You could attach it to the ceiling, or use a microphone stand.<br>
-In the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a> you can find 3D models for both an enclosure (encloses the sensor and ESP32) and a simple sensor-only mount. Both made for use with a microphone stand.<br>
+In the <a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D models section</a> you can find 3D models for both an enclosure (encloses the sensor and ESP32) and a simple sensor-only mount. Both made for use with a microphone stand with 3/8" 16tpi BSW thread.<br>
 In that same section, you can also find 3D models of the mini bases.<br>
 
 ### IR Bases
