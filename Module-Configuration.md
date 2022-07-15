@@ -54,6 +54,9 @@ More info on using Material Server with Material Plane can be found <a href="htt
 The sensor tab is used to configure the sensor. These settings can also be configured through the [sensor webserver](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver).<br>
 This tab is divided into 2 sections: The configuration section on the left, and the data display section on the right.
 
+### Configuration
+Here you can configure all settings related to detecting bases. The screen is divided into multiple drop-down sections, an explanation of every setting can be found when clicking the relevant section name.
+
 ### Data Display
 The data display section displays data of any detected bases (or other IR sources).<br>
 <br>
