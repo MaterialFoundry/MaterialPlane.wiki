@@ -34,7 +34,7 @@ In these settings, terms like 'dropping the mini' are used. What's meant with th
 
 ## Connection
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Connection.png?raw=true" align="right" width="500">
-<b>DIY and Beta sensor only.</b><br>
+<b>Beta & DIY sensor only.</b><br>
 The connection tab covers settings for configuring Material Plane to connect to the sensor.<br>
 If any of these settings are changed, the browser will refresh after closing the configuration.<br>
 <br>
@@ -50,7 +50,7 @@ More info on using Material Server with Material Plane can be found <a href="htt
 
 ## Sensor
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Sensor.png?raw=true" align="right" width="500">
-
+<b>Beta & DIY sensor only.</b><br>
 The sensor tab is used to configure the sensor. These settings can also be configured through the [sensor webserver](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver).<br>
 This tab is divided into 2 sections: The configuration section on the left, and the data display section on the right.
 
@@ -76,23 +76,117 @@ Below that, the detected base ID and command are displayed (Beta sensor only).
 
 ## Base Setup
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Base.png?raw=true" align="right" width="500">
+<b>Beta sensor only.</b><br>
+Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to assign a base to a token or actor.<br>
+<br>
+In the top right, you'll find the data of the most recent base and selected token. Activating a different base, or selecting a different token will update this data.<br>
+At the bottom, you can perform the assigning.<br>
+<br>
+You can assign a base to a specific token on a specific scene, or to a specific actor (which will be active for all scenes).<br>
+You can assign a base to multiple tokens or actors. If a scene contains multiple tokens or actors that are assigned to it, it will only control the first.<br>
+If an assigned base is used, but the token or actor it is assigned to is not on the scene, the base will act like a normal unassigned base (allows control of any token).<br>
+<br>
+By pressing the '+' button, you can add a new rule. Each rule has the following settings:
+
+* <b>Base Id</b>: The Id of the base that you want to link<br>
+* <b>Token Name</b>: The name of the token that you want to link (only required if 'Link Actor' is not enabled)<br>
+* <b>Token Scene</b>: The scene that you want this link to be active in (only required if 'Link Actor' is not enabled)<br>
+* <b>Actor Name</b>: The name of the actor that you want to link (only required if 'Link Actor' is enabled)<br>
+* <b>Link Actor</b>: Enabling this will link the actor, instead of the token. This makes the rule active for all scenes<br>
+* <b>Id</b>: Pressing this button will take the most recently detected base Id, and fill this in<br>
+* <b>Data</b>: Pressing this button will take the token data of the most recent selected token, and fill this in<br>
+* <b>Delete</b>: Delete the rule<br>
+
+Basic linking will follow these steps:
+1. Activate the desired base
+2. Select the desired token
+3. Press the '+' button to add a new rule
+4. Press the 'Id" and 'Data' button to fill in the base Id and token data
+5. (Optional) enable 'Link Actor'
+
+You can also manually enter all the data.
+
+### Example Configurations
+In the top line of the image you can see that the base with ID `20267` is used to control a token named `Akra` (with actor name `Akra (Dragonborn Cleric)`). Since 'link' is deselected, only this specific token on the specific scene (`Village`) will be controlled. On other scenes, this base is unlinked. If desired, you can use the same base for different tokens on different scenes. This is most useful for NPC minis, since they are often onlly used on one scene, allowing you to use the same base for different NPCs.
+
+On the bottom line, a linked base is displayed. In this case, the base with ID `21059` will control any token of actor `Krusk (Half-Orc Paladin)` on any scene. Since PCs are usually used on many different scenes, this allows you to only configure that base once.
 
 
 <BR CLEAR="right" />
 
 ## Remote Control
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Remote.png?raw=true" align="right" width="500">
+<b>Beta sensor only.</b><br>
+
+The Material Plane sensor is able to read IR codes sent by remote controls. In this tab you can configure these codes to trigger macros. You could gather some old unused remotes and give them to your player so they have a way to interact with Foundry. For example, you could press the up button on a remote to trigger a macro that pans the canvas up, or you could use the 1 button to trigger an attack macro.<br>
+<br>
+IR remote controls use various protocols to communicate with their target devices. The sensor is able to read the following protocols:
+
+* NEC
+* Samsung
+* LG
+* LG32
+
+Many other manufacturers also use these same protocols, so there is a good chance that your remote controls work.<br>
+Please note that you are not able to send multiple IR codes at the same time, and you are not able to move bases or use the pen at the same time as a remote control.<br>
+<br>
+In the top right, you'll find the data of the most recently sent IR code. Sending a new code (by pressing a button on a remote control) will update this data.<br>
+At the bottom, you can configure the codes.<br>
+By pressing the '+' button, you can add a new rule. Each rule has the following settings:
+
+* <b>Name</b>: Name or description of the rule<br>
+* <b>Protocol</b>: The IR protocol of the code<br>
+* <b>Code</b>: The IR code<br>
+* <b>Macro</b>: The macro to execute<br>
+* <b>Argument</b>: You can fill in arguments that work with [the Furnace](https://github.com/League-of-Foundry-Developers/fvtt-module-furnace) or [Advanced Macros](https://github.com/League-of-Foundry-Developers/fvtt-advanced-macros). Read the documentation on those modules for more information on how to use macro arguments<br>
+* <b>Delay</b>: Remote controls can often send out codes in quick succession. You probably don't want the macro to trigger every time, so you can configure a delay. This delay is the minimum time (in ms) that has to pass between each macro execution. So if it's set to 1000ms, the macro will trigger at most once per second<br>
+* <b>Copy</b>: Pressing this button will take the most recent protocol and code data, and fill this in<br>
+* <b>Delete</b>: Delete the rule<br>
+
+### Example Configurations
+<b>Moving a token</b><br>
+Consider the top 4 rules in the image. These are each assigned to their own button on a single remote control (in this case the up, down, right and left buttons) that transmits codes using the `NEC` protocol. All of these rules call a macro called `MoveToken`, which will move the currently selected token 1 grid space in a specified direction each time the macro is called. The arguments determine the direction the token moves in (in this case, the first argument is the x-direction, and the second is the y-direction). So `0 1` will move the token 0 spaces in the x-direction, and 1 space in the y-direction.<br>
+The `MoveToken` macro is a script macro containing the following code: 
+```
+if (!token) return;                               // Do nothing if no token is selected
+const gridSize = canvas.scene.dimensions.size;    // Get the grid size of the current scene
+const x = token.x + args[0] * gridSize;           // Calculate the new x-coordinate
+const y = token.y - args[1] * gridSize;           // Calculate the new y-coordinate
+token.document.update({x, y});                    // Update the position of the token
+```
+If the button is held down, the remote control will send the code at a very high rate. Through experimentation I've found that setting a delay of `150` ms is ideal for this rule. This is slow enough that you can easily move a token a single grid space, while being fast enough that you can move the token quite fast when holding down the button.
+
+<b>Selecting a token</b><br>
+Consider the bottom 2 rules. Here, a remote control using the `NEC` protocol is used to select a specific token. When the specified button is pressed, the `SelectToken` macro is called, using the token name `Akra` or `Krusk` as argument. So the `Select Akra` rule will select a token named Akra.<br>
+The `SelectToken` macro is a script macro containing the following code:
+```
+const tokenToFind = canvas.tokens.placeables.find(t => t.name == args[0]);   // Find a token in the current scene with the specified name
+if (tokenToFind == undefined) return;                                        // If no token was found, do nothing
+tokenToFind.control({releaseOthers: true});                                  // Select the token, while releasing all other selected tokens
+```
+I've set the delay to `500` ms, so holding down the button too long doesn't cause the macro to be called that often.
 
 <BR CLEAR="right" />
 
 ## Downloads
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Downloads.png?raw=true" align="right" width="500">
+<b>Beta & DIY sensor only.</b><br>
+In the downloads tab, you can download firmware and Material Server, and you can check if you're currently using the latest module or firmware versions.<br>
+<br>
+
+* <b>Current:</b> The version that is currently installed (not available for the base and pen)
+* <b>Minimum:</b> The minimum version that is compatible with the currently installed module version
+* <b>Latest:</b> The latest version available for download
+* <b>Variant:</b> Variants that can be downloaded
+* <b>Download:</b> Button to download the latest version
+
+Pressing the 'Refresh' button at the bottom will search again for the latest versions.
 
 <BR CLEAR="right" />
 
 ## Touch
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/Configuration/Touch.png?raw=true" align="right" width="500">
-
+<b>Touch screen only.</b><br>
 The touch settings cover settings that configure how touches are handled.<br>
 
 * <b>Tap Mode:</b> You can tap the screen in order to interact with some canvas elements, such as opening doors. Here you can configure how taps are detected. More info on tapping <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Guide#tapping">here</a>
