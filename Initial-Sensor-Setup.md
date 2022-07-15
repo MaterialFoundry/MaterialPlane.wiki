@@ -28,7 +28,7 @@ If you run into any issues during this process, please refer to the <a href="htt
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Init-NStatus.png" HSPACE="5" align="center" width="350">
 <BR CLEAR="left" />
 
-### Initial Sensor Setup Fallback Method
+## Fallback Method
 1. Open the Arduino Software
 2. Set the correct port under 'Tools'
 3. Open the 'Serial Monitor' in the top-right
