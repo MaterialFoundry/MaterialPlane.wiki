@@ -1,7 +1,7 @@
 The Material Plane sensor hosts its own webserver through which you can configure the sensor.
 
 ## Accessing the Webserver
-The sensor webserver can be accessed through [http://materialsensor.local](http://materialsensor.local) (by default) when the sensor is either connected to the same WiFi network as your computer, or when your computer connects to the network created by the sensor (see <a href="https://github.com/CDeenen/MaterialPlane/wiki/Initial-Sensor-Setup">Initial Sensor Setup</a>)<br>
+The sensor webserver can be accessed through `http://[name].local` ([http://materialsensor.local](http://materialsensor.local) by default) when the sensor is either connected to the same WiFi network as your computer, or when your computer connects to the network created by the sensor (see <a href="https://github.com/CDeenen/MaterialPlane/wiki/Initial-Sensor-Setup">Initial Sensor Setup</a>). `name` refers to the sensor name, which can be configured in the [Network tab](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver/#network-tab).<br>
 Alternatively, if you know the IP address of the sensor, you can access the webserver through `http://[IP]`. For example, if the IP address is 192.168.1.168, this would be [http://192.168.1.168](http://192.168.1.168).<br>
 Connecting to the webserver through USB is not possible.<br>
 <br>
@@ -11,9 +11,9 @@ Connecting to the webserver through USB is not possible.<br>
 The webserver can be used to configure all the sensor settings, and it can be used to check the status of various things, such as the battery or the WiFi connection.<br>
 <br>
 There are 3 tabs:
-* <b>Status</b>: Gives an overview of the current status of the sensor
-* <b>Network</b>: Network configuration of the sensor
-* <b>IR Tracker</b>: IR tracking configuration
+* <b>[Status](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver/#status-tab)</b>: Gives an overview of the current status of the sensor
+* <b>[Network](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver/#network-tab)</b>: Network configuration of the sensor
+* <b>[IR Tracker](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Webserver/#ir-tracker-tab)</b>: IR tracking configuration
 
 ### Status Tab
 
@@ -22,11 +22,11 @@ There are 3 tabs:
 The first tab gives some information on the status of the sensor and the battery. Under the 'Status' section, you can double check that you've configured the firmware for the correct hardware (Beta), and what version of the firmware and webserver the sensor is running.
 
 <b>Status</b>
-* <b>Hardware Version</b>: Displays the hardware version as configured during a firmware upload (should be 'Beta)
+* <b>Hardware Version</b>: Displays the hardware version
 * <b>Firmware Version</b>: Displays the current firmware version
 * <b>Webserver Version</b>: Displays the current webserver version
 * <b>Debug Enable</b>: Can enable debugging over the USB port, should be off during normal operation
-* <b>Serial Output</b>: Enables the sensor to communicate over the USB port (instructions will follow later)
+* <b>Serial Output</b>: Enables the sensor to communicate over the USB port (more info [here](https://github.com/CDeenen/MaterialPlane/wiki/Altenative-Sensor-Connection-Methods))
 
 <b>Battery</b>
 * <b>Charging State</b>: Indicates the charging state of the battery
@@ -45,7 +45,7 @@ The first tab gives some information on the status of the sensor and the battery
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Network.jpg" HSPACE="5" align="right" width="400">
 
 The next tab is the ‘Network’ tab, which will be used to connect to your WiFi router and configure some network related settings.<br>
-At the top you’ll find some Status information. Connecting to a WiFi network is discussed in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#initial-sensor-setup">Initial Sensor Setup</a>.<br>
+At the top you’ll find some Status information. Connecting to a WiFi network is discussed in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Initial-Sensor-Setup">Initial Sensor Setup</a>.<br>
 
 <b>Network Status</b>
 * <b>Connection status</b>: This can be either 'Connected' or 'Disconnected', and indicates whether or not the sensor is connected to a WiFi network
@@ -75,6 +75,4 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 
 ### IR Tracker Tab
 
-In the IR tracker tab, you can configure the settings of the IR tracking sensor. This screen is also accessible from within Foundry, by pressing the 'Sensor Configuration' button in the 'Game Settings' sidebar tab.<br>
-This section only describes this tab, not how to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#sensor-calibration">calibrate the sensor</a> or how to <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#optimal-sensor-configuration">configure the sensor</a> for the best results.<br>
-The screen is divided into multiple drop-down sections. With the exception of the 'Coordinates' section, an explanation of every setting can be found when clicking the relevant section name.
+In the IR tracker tab, you can configure the settings of the IR tracking sensor. Everything in this tab is also accessible from the module configuration, more information [here](https://github.com/CDeenen/MaterialPlane/wiki/Module-Configuration#sensor).
