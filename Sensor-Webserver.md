@@ -17,7 +17,7 @@ There are 3 tabs:
 
 ### Status Tab
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Status.jpg" HSPACE="5" align="right" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Sensor/Webserver/Status.png?raw=true" HSPACE="5" align="right" width="400">
 
 The first tab gives some information on the status of the sensor and the battery. Under the 'Status' section, you can double check that you've configured the firmware for the correct hardware (Beta), and what version of the firmware and webserver the sensor is running.
 
@@ -42,7 +42,7 @@ The first tab gives some information on the status of the sensor and the battery
 
 ### Network Tab
 
-<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Beta%20Hardware/Guide/Webserver-Network.jpg" HSPACE="5" align="right" width="400">
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Sensor/Webserver/Network.jpg?raw=true" HSPACE="5" align="right" width="400">
 
 The next tab is the ‘Network’ tab, which will be used to connect to your WiFi router and configure some network related settings.<br>
 At the top you’ll find some Status information. Connecting to a WiFi network is discussed in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Initial-Sensor-Setup">Initial Sensor Setup</a>.<br>
@@ -74,5 +74,6 @@ When you have 2 or more sensors on the same network, you will have to assign eac
 <BR CLEAR="right" />
 
 ### IR Tracker Tab
+<img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Sensor/Webserver/IRtracker.jpg?raw=true" HSPACE="5" align="right" width="400">
 
 In the IR tracker tab, you can configure the settings of the IR tracking sensor. Everything in this tab is also accessible from the module configuration, more information [here](https://github.com/CDeenen/MaterialPlane/wiki/Module-Configuration#sensor).
