@@ -19,7 +19,7 @@ If for some reason something goes wrong, and the sensor becomes unresponsive, yo
 3. In the Arduino software, click 'Tools' -> 'Board: ...' -> 'ESP32 Arduino' -> 'ESP32 Dev Module'
 4. Make sure the seensor is not connected and click 'Tools' and see which ports are available under 'Port' (if any)
 5. Connect the sensor and click 'Tools' -> 'Port: xxx' and select the port that has just appeared
-6. Go into the 'userSettings.h' tab, and make sure that under 'HW_VERSION', `#define HW_BETA` is uncommented (remove '//', '#define' should be dark green)
+6. Go into the 'userSettings.h' tab, and make sure that under 'HW_VERSION', the correct hardware version is uncommented (remove '//', '#define' should be dark green).
 9. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
 10. The firmware will now compile and be uploaded. Please note that the compilation might take a while. If all went well, near the bottom it should say `Done uploading.`
 11. Click 'Tools -> 'ESP32 Sketch Data Upload', which will upload the webserver files. If all went well, near the bottom it should say `SPIFFS Image Uploaded`
