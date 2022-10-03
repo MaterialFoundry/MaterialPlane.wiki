@@ -47,7 +47,7 @@ There is no Material Plane support for the Last Gameboard, but compatibility wit
 |Max nr of minis on TV|Unlimited|Unlimited|10<sup>1</sup>|Unlimited<sup>2</sup>|
 |Max nr of simultaneously moved minis<sup>3</sup>|4|16|10<sup>1</sup>|10|
 |Other interaction methods<sup>4</sup>|No|Yes (through pen)|Yes (potentially limited)|Yes (potentially limited)|
-|Required hardware|Sensor + IR Bases|Sensor + IR Bases|Just the screen<sup>5</sup>|Just the screen<sup>6</sup>|
+|Required hardware|Sensor + IR Bases|Sensor + IR Bases|Screen and Touch Frame<sup>5</sup>|Just the screen<sup>6</sup>|
 |Detection limitations|Line of sight required<sup>7</sup>|Line of sight required<sup>7</sup>|Touch points are not independent, contact with TV must be maintained|Contact with TV must be maintained|
 |Display limitations|Can work on any display, but with size limitation<sup>8</sup>|Can work on any display, but with size limitation<sup>8</sup>|Requires either built-in touch, or a fitting touch frame|Requires either built-in touch, or a fitting touch foil|
 |Mini movement method|Button press on base|Holding the mini at an angle|Raise a mini and then place it down again before moving the mini|Touching the conductive part of the mini<sup>2</sup>|
