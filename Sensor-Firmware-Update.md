@@ -16,8 +16,8 @@ If for some reason something goes wrong, and the sensor becomes unresponsive, yo
 ### USB Updates
 1. Download the latest release from the Downloads tab in the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#module-settings">configuration menu</a> or from <a href="https://github.com/CDeenen/MaterialPlane_Hardware/releases?q=sensor&expanded=true">GitHub</a> (Sensor.zip under 'Assets')
 2. Extract the .zip file and open Sensor.ino in the Arduino software
-3. In the Arduino software, click 'Tools' -> 'Board: ...' -> 'ESP32 Arduino' -> 'ESP32 Dev Module'
-4. Make sure the seensor is not connected and click 'Tools' and see which ports are available under 'Port' (if any)
+3. In the Arduino software, select your board: click 'Tools' -> 'Board: ...' -> 'ESP32 Arduino' -> your board. For the beta hardware select 'ESP32 Dev Module'.
+4. Make sure the sensor is not connected and click 'Tools' and take note of which ports are available under 'Port' (if any)
 5. Connect the sensor and click 'Tools' -> 'Port: xxx' and select the port that has just appeared
 6. Go into the 'userSettings.h' tab, and make sure that under 'HW_VERSION', the correct hardware version is uncommented (remove '//', '#define' should be dark green).
 9. Click 'Upload' (arrow pointing to the right in the top-left of the Arduino software)
