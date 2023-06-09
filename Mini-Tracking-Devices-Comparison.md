@@ -50,7 +50,7 @@ There is no Material Plane support for the Last Gameboard, but compatibility wit
 |Required hardware|Sensor + IR Bases|Sensor + IR Bases|Screen and Touch Frame<sup>5</sup>|Just the screen<sup>6</sup>|
 |Detection limitations|Line of sight required<sup>7</sup>|Line of sight required<sup>7</sup>|Touch points are not independent, contact with TV must be maintained|Contact with TV must be maintained|
 |Display limitations|Can work on any display, but with size limitation<sup>8</sup>|Can work on any display, but with size limitation<sup>8</sup>|Requires either built-in touch, or a fitting touch frame|Requires either built-in touch, or a fitting touch foil|
-|Mini movement method|Button press on base|Holding the mini at an angle|Raise a mini and then place it down again before moving the mini|Touching the conductive part of the mini<sup>2</sup>|
+|Mini movement method|Button press on base|Touch sensors on left and right side of the base|Raise a mini and then place it down again before moving the mini|Touching the conductive part of the mini<sup>2</sup>|
 |Mini identification<sup>9</sup>|Location based|ID based|Location based|Location based|
 |Portability|Can be easily transported somewhere else, to be used on a different display|Can be easily transported somewhere else, to be used on a different display|Requires the display (or touch frame) to be transported|Requires the display to be transported|
 |Availablility|Must be built by yourself, some parts can be difficult to get|[Pre-order](https://www.materialfoundry.nl/)|Touch frames are easy to find online|TVs with built-in capacitive touch are expensive and difficult to find, touch foil is difficult to find (price unknown)|
