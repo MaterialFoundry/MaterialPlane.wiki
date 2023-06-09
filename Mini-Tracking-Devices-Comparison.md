@@ -14,11 +14,11 @@ The first option would be to use a Material Plane sensor. The setup consists of 
 1. The actual sensor, which is mounted above the TV, and basically functions like an IR camera
 2. Mini bases, which are placed underneath the mini and contain an IR LED which can be tracked by the sensor
 
-Currently, there are 2 variants, the DIY variant and the beta variant. The DIY variant has to be assembled by the user, while the beta variant comes pre-assembled, but is currently unavailable. A final production variant that is planned to be sold will be very similar to this beta variant.<br>
+There are 2 variants, the DIY variant and the production variant. The DIY variant has to be assembled by the user, while the production variant comes pre-assembled, but is currently only available as a [pre-order](https://www.materialfoundry.nl/).<br>
 The main differences between the two variants can be found in the comparison below.<br>
 The Material Plane sensor can be used on any display, for example a normal TV, or a projector.<br>
-Because the minis are only detected when they are moved, there is no limit the the amount of minis you can have on the table. There is, however, a limit to the amount of minis that can be moved at the same time: 4 for the DIY sensor and 16 for the beta sensor.<br>
-Other forms of interaction (besides moving minis) is not possible for the DIY sensor, while the beta sensor supports a special IR pen that can be used like a mouse to open doors, draw shapes, place templates, etc.<br>
+Because the minis are only detected when they are moved, there is no limit the the amount of minis you can have on the table. There is, however, a limit to the amount of minis that can be moved at the same time: 4 for the DIY sensor and 16 for the production sensor.<br>
+Other forms of interaction (besides moving minis) is not possible for the DIY sensor, while the production sensor supports a special IR pen that can be used like a mouse to open doors, draw shapes, place templates, etc.<br>
 Because the sensor is mounted above the TV, contact with the TV while moving minis is not required, unlike other setups. This means that minis can be raised up into the air in order for them to be moved over other minis.
 
 ### IR Touch Screen
@@ -42,7 +42,7 @@ Because there is so little known about it, the Last Gameboard has not been inclu
 There is no Material Plane support for the Last Gameboard, but compatibility with Foundry VTT has been announced.
 
 ## Comparison
-| |DIY MP|Beta MP|IR Touch|Capacitive Touch|
+| |DIY MP|Production MP|IR Touch|Capacitive Touch|
 |-|-|-|-|-|
 |Max nr of minis on TV|Unlimited|Unlimited|10<sup>1</sup>|Unlimited<sup>2</sup>|
 |Max nr of simultaneously moved minis<sup>3</sup>|4|16|10<sup>1</sup>|10|
@@ -53,9 +53,9 @@ There is no Material Plane support for the Last Gameboard, but compatibility wit
 |Mini movement method|Button press on base|Holding the mini at an angle|Raise a mini and then place it down again before moving the mini|Touching the conductive part of the mini<sup>2</sup>|
 |Mini identification<sup>9</sup>|Location based|ID based|Location based|Location based|
 |Portability|Can be easily transported somewhere else, to be used on a different display|Can be easily transported somewhere else, to be used on a different display|Requires the display (or touch frame) to be transported|Requires the display to be transported|
-|Availablility|Must be built by yourself, some parts can be difficult to get|Unavailable until the official release|Touch frames are easy to find online|TVs with built-in capacitive touch are expensive and difficult to find, touch foil is difficult to find (price unknown)|
-|Price (excluding display)|$50 - $100|Not yet known|$150 - $300|Unknown, but probably high|
-|Current state|Functional|Hardware in development|Experimental|Experimental|
+|Availablility|Must be built by yourself, some parts can be difficult to get|[Pre-order](https://www.materialfoundry.nl/)|Touch frames are easy to find online|TVs with built-in capacitive touch are expensive and difficult to find, touch foil is difficult to find (price unknown)|
+|Price (excluding display)|$50 - $100|$150-$300|$150 - $300|Unknown, but probably high|
+|Current state|Functional|Pre-order|Experimental|Experimental|
 
 <sup>1</sup> This is a theoretical limit, issues might occur before them due to the shadow effect, as described above<br>
 <sup>2</sup> Depends on how the minis are detected, see above<br>
