@@ -24,7 +24,7 @@ For a comparison of various mini tracking options, take a look [here](https://gi
 <a href="https://github.com/CDeenen/MaterialPlane_Foundry">Foundry module repository</a>
 
 # Software Versions & Module Incompatibilities
-<b>Foundry VTT:</b> 0.8.6-9<br>
+<b>Foundry VTT:</b> 10<br>
 <b>Module Incompatibilities:</b> When moving tokens, Foundry's click and drag system is bypassed. So modules that depend on that functionality might not work.<br>
 
 # Feedback
