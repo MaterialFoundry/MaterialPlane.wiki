@@ -1,7 +1,7 @@
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/FullSensor.jpg" width="500">
 
-A basic (ESP32 + IR sensor) sensor will work fine in practise, but you could add some extra's by using the full sensor.<br>
-Additional features: <br>
+There are 2 options for building a DIY sensor: a basic and a full sensor. A basic (ESP32 + IR sensor) sensor will work fine in practise, but you could add some extra's by using the full sensor.<br>
+Additional features of the full sensor: <br>
 <ul>
 <li>Battery powered</li>
 <li>Connection status led</li>
@@ -30,11 +30,28 @@ Using a 2000mAh, the low battery warning switched on after around 21 hours, with
 <b>Green</b> - Connected to at least 1 client<br>
 <b>Red</b> - No connection<br>
 
+# Basic Sensor
+## BOM
+<ul>
+<li>1x ESP32 (make sure it's a 'normal' ESP32, not the ESP32-S2, ESP32-S3, etc)</li>
+<li>1x <a href="https://github.com/CDeenen/MaterialPlane/wiki/DIY-Sensor-Build-Instructions#sourcing-parts">DFRobot SEN0158</a></li>
+</ul>
+
+## Assembly
+All you have to do for the basic sensor is connect the 4 wires of the DFRobot to the ESP32:<br>
+Red to 3.3V<br>
+Black to GND<br>
+Green to pin 22<br>
+Yellow to pin 21<br>
+<br>
+You can then <a href="https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#diy-sensor">install the firmware</a>, perform the <a href="https://github.com/CDeenen/MaterialPlane/wiki/Initial-Sensor-Setup">initial sensor setup</a>, <a href="https://github.com/CDeenen/MaterialPlane/wiki/Module-Configuration">configure the module</a> and <a href="https://github.com/CDeenen/MaterialPlane/wiki/Calibration">calibrate the sensor</a>.
+
+# Full Sensor
 ## BOM
 <ul>
 <li><a href="https://github.com/CDeenen/MaterialPlane_Hardware/tree/master/3D%20Models">3D printed parts</a></li>
 <li>1x DFRobot SEN0158</li>
-<li>1x TinyPICO</li>
+<li>1x TinyPICO (the original micro USB variant)</li>
 <li>2x 5mm Red/Green common cathode LED</li>
 <li>2x 180 ohm resistor</li>
 <li>1x 12K resistor</li>
