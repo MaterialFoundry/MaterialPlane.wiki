@@ -1,6 +1,8 @@
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/FullSensor.jpg" width="500">
 
-There are 2 options for building a DIY sensor: a basic and a full sensor. A basic (ESP32 + IR sensor) sensor will work fine in practise, but you could add some extra's by using the full sensor.<br>
+There are 2 options for building a DIY sensor: a basic and a full sensor.<br>
+<br>
+A basic (ESP32 + IR sensor) sensor will work fine in practise, but you could add some extra's by using the full sensor.<br>
 Additional features of the full sensor: <br>
 <ul>
 <li>Battery powered</li>
