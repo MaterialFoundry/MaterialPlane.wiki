@@ -53,7 +53,9 @@ You can perform the sensor configuration through the webserver (normally accessi
 <br>
 It is best if the sensor is mounted in (approximately) its final position above your display before continuing.
 
-## Brightness settings
+## Sensor Settings
+
+### Brightness settings
 There are 2 brightness settings ('Brightness' and 'Minimum Brightness') and an 'Auto Exposure' button.<br>
 You should try the auto exposure first:
 1. Grab a base or pen and activate it (by touching the side of a base or a pressing a button on the pen), make sure it stays activated during the auto exposure process. Make sure only one base or pen is visible to the sensor. 
@@ -72,13 +74,32 @@ If the auto exposure did not work:
 6. In tricky environments (for example with a lot of stray infrared light) you might have to find a balance between the 'Brightness' and 'Minimum Brightness' slider
 7. Move the base or pen across your display and make sure that the maximum brightness stays well above 'Minimum Brightness'
 
-## Update Rate
+### Update Rate
+The update rate controls how often the sensor sends out position data. Higher update rates will improve responsiveness, but might cause problems for slower systems, because line of sight and lighting calculations will have to be made more often. This can especially become evident when multiple bases are moved at the same time.<br>
+Set it as high as you system will allow.
 
-## Averaging
+### Averaging
+Averaging will smooth the position data of the bases. The average count equals how many readings are taken and averaged, where a higher value results in a very smooth but less responsive movement, while lower values result in more jittery but more responsive movement.<br>
+Try different values to find one that fits best for you.
 
-## Sensor Orientation
+## Transform
+The 'Transform' section of the 'Sensor' tab allows you to modify the position data.<br>
+
+### Mirroring & Rotation
+When you move a base horizontally, but the point in the configuration screen moves the other direction, enable 'Mirror X'.<br>
+When you move a base vertically, but the point moves the other direction, enable 'Mirror Y'.<br>
+When you move a base horizontally, but the point moves vertically, enable 'Rotation'.<br>
+
+### Offset & Scaling
+Offset and scaling can be used to fine tune the position data after calibration.<br>
+Using the 'Offset X' and 'Offset Y' sliders you can add a horizontal of vertical offset to the position data.<br>
+Using the 'Scale X' and 'Scale Y' sliders you can scale the position data, which in essence stretches the data out. 
+
+# Sensor Orientation
 You want to orient the sensor in such a way that your whole display is visible. You can do this by moving a base or pen to each corner and making sure the sensor can see detect it.<br>
-Make sure 'Calibration Enabled' is switched off in the 'Calibration' section. 
+Make sure 'Calibration Enabled' is switched off in the 'Calibration' section.<br>
+<br>
+For the best results, you want the sensor to see slightly more than the display. If, for example, the display covers only 50% of the sensing area, the effective resolution of the sensor drops by half. This means that the position data is less accurate and can reduce the smoothness of the positioning.
 
 <b>Tip</b>: You can keep the base activated without touching it: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.<br>
 If you do this with 4 bases and move them into each corner of your display, you can immediately check if the whole display is in view of the sensor.
