@@ -3,7 +3,7 @@
 # Connecting the Sensor to a WiFi Network
 For the sensor to function, it must be connected to a WiFi network. There are 2 ways to do this:
 
-## Using Material Companion
+#### Using Material Companion
 1. Download and install [Material Companion](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Installation)
 2. Run Material Companion and open the 'Material Plane' tab and the 'Sensor' sub-tab
 3. Connect the sensor to your computer, press the 'scan' button next to 'Sensor USB Port' and select the sensor com port (should be named something like 'COM## (Sensor)`
@@ -13,7 +13,7 @@ For the sensor to function, it must be connected to a WiFi network. There are 2 
 7. Select the access point you want the sensor to connect to, fill in the password and press 'Connect'
 8. The sensor will restart, so wait a few seconds. After that you can close the popup window and press 'Read' again to check if the sensor has succesfully connected to the network.
 
-## Using a Terminal Application
+#### Using a Terminal Application
 1. Download and/or open a terminal application/serial monitor, for example the one build into the [Arduino](arduino.cc) app or [YAT](https://sourceforge.net/projects/y-a-terminal/)
 2. Make sure you've selected the correct COM port, the baud rate is set to 115200, and the termination characters are set to NL & CR
 3. By default the sensor will send data over the serial port which should be displayed once the connection has been made, if not, send `STATUS` to make sure the connection is succesfull.
@@ -53,9 +53,9 @@ You can perform the sensor configuration through the webserver (normally accessi
 <br>
 It is best if the sensor is mounted in (approximately) its final position above your display before continuing.
 
-## Sensor Settings
+### Sensor Settings
 
-### Brightness settings
+#### Brightness settings
 There are 2 brightness settings ('Brightness' and 'Minimum Brightness') and an 'Auto Exposure' button.<br>
 You should try the auto exposure first:
 1. Grab a base or pen and activate it (by touching the side of a base or a pressing a button on the pen), make sure it stays activated during the auto exposure process. Make sure only one base or pen is visible to the sensor. 
@@ -74,28 +74,28 @@ If the auto exposure did not work:
 6. In tricky environments (for example with a lot of stray infrared light) you might have to find a balance between the 'Brightness' and 'Minimum Brightness' slider
 7. Move the base or pen across your display and make sure that the maximum brightness stays well above 'Minimum Brightness'
 
-### Update Rate
+#### Update Rate
 The update rate controls how often the sensor sends out position data. Higher update rates will improve responsiveness, but might cause problems for slower systems, because line of sight and lighting calculations will have to be made more often. This can especially become evident when multiple bases are moved at the same time.<br>
 Set it as high as you system will allow.
 
-### Averaging
+#### Averaging
 Averaging will smooth the position data of the bases. The average count equals how many readings are taken and averaged, where a higher value results in a very smooth but less responsive movement, while lower values result in more jittery but more responsive movement.<br>
 Try different values to find one that fits best for you.
 
-## Transform
+### Transform
 The 'Transform' section of the 'Sensor' tab allows you to modify the position data.<br>
 
-### Mirroring & Rotation
+#### Mirroring & Rotation
 When you move a base horizontally, but the point in the configuration screen moves the other direction, enable 'Mirror X'.<br>
 When you move a base vertically, but the point moves the other direction, enable 'Mirror Y'.<br>
 When you move a base horizontally, but the point moves vertically, enable 'Rotation'.<br>
 
-### Offset & Scaling
+#### Offset & Scaling
 Offset and scaling can be used to fine tune the position data after calibration.<br>
 Using the 'Offset X' and 'Offset Y' sliders you can add a horizontal of vertical offset to the position data.<br>
 Using the 'Scale X' and 'Scale Y' sliders you can scale the position data, which in essence stretches the data out. 
 
-# Sensor Orientation
+## Sensor Orientation
 You want to orient the sensor in such a way that your whole display is visible. You can do this by moving a base or pen to each corner and making sure the sensor can see detect it.<br>
 Make sure 'Calibration Enabled' is switched off in the 'Calibration' section.<br>
 <br>
@@ -106,10 +106,10 @@ If you do this with 4 bases and move them into each corner of your display, you 
 
 # Sensor Calibration
 
-## Single-Point Calibration
+#### Single-Point Calibration
 
-## Multipoint Calibration
+#### Multipoint Calibration
 
-## Offset Calibration
+#### Offset Calibration
 
 # Base Setup
