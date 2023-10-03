@@ -105,10 +105,37 @@ For the best results, you want the sensor to see slightly more than the display.
 If you do this with 4 bases and move them into each corner of your display, you can immediately check if the whole display is in view of the sensor.
 
 # Sensor Calibration
+To function properly, the sensor needs to know the position of your display. To do this, a calibration procedure is required where you tell the sensor where the 4 corners of your display are.<br>
+<br>
+Calibration is performed in the 'Sensor' tab of the 'Material Plane Configuration' screen.<br>
+Under the 'Calibration' section you can find 2 checkboxes. These checkboxes allow you to enable or disable the calibration and calibration offset. Switching them off will result in the sensor outputting raw position data, switching them on will result in the sensor outputting calibrated data (assuming you've performed the calibration procedure).<br>
+<br>
+Below that there's a 'Calibrate' button that will start the calibration procedure.<br>
+<b>Note</b>: Calibration must be performed using bases, you cannot calibrate with a pen.<br>
+There are 3 calibration options:
 
 #### Single-Point Calibration
+Using single-point calibration you calibrate each corner one at a time.
+
+1. Make sure Foundry is running full-screen (F11).
+2. Select 'Single-Point Calibration'.
+3. After pressing the 'Calibrate' button, a popup window will appear with a table for the 4 corners of your display.
+4. Activate a base (by pressing one of its sides) and move it to one of the corners of your display, the coordinates should show up for point 0. Make sure the center of the base aligns with the corner of your display. Release the base and wait a few seconds or press the 'Next' button to move to the next point.
+5. Repeat this process for all 4 corners, you can do the corners in any order.
+6. After the 4th corner the calibration procedure is completed.
+7. Exit the 'Material Plane Configuration' screen and try to move a token. If the procedure went correctly the token will stay directly underneath the base. Move it across the entire display to make sure the calibration is correct everywhere.
+8. If the token does not stay directly underneath the base you can either retry the calibration or make adjustments in the 'Transform' section in the 'Sensor' tab.
 
 #### Multipoint Calibration
+Using multipoint calibration you calibrate all four corners of your display at the same time. To do this you must use 4 bases and have them activated at the same time. The easiest way to do this is to put the bases in 'always-on' mode: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking.
+
+1. Make sure Foundry is running full-screen (F11).
+2. Select 'Multipoint Calibration'.
+3. After pressing the 'Calibrate' button, a popup window will appear with a table for the 4 corners of your display.
+4. Move 4 bases into each corner of your display, making sure the center of the bases aligns with the corners of your display. The coordinates of the bases should show up in the table.
+5. When you're happy, press 'Calibrate', and the calibration procedure is done.
+7. Exit the 'Material Plane Configuration' screen and try to move a token. If the procedure went correctly the token will stay directly underneath the base. Move it across the entire display to make sure the calibration is correct everywhere.
+8. If the token does not stay directly underneath the base you can either retry the calibration or make adjustments in the 'Transform' section in the 'Sensor' tab.
 
 #### Offset Calibration
 
