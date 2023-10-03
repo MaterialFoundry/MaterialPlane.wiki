@@ -1,4 +1,14 @@
+This guide will cover all the essentials for getting Material Plane up and running.<br>
+When first setting up, you should generally move through these steps in order.<br>
 
+* [Connecting the Sensor to a WiFi Network](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#connecting-the-sensor-to-a-wifi-network)
+* [Installing the Foundry Module](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#installing-the-foundry-module)
+* [Basic Module Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#basic-module-configuration)
+*  [Sensor Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#sensor-configuration)
+*  [Sensor Calibration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#sensor-calibration)
+*  [Using Bases](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-bases)
+*  [Using the Pen](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-the-pen)
+* [Base Setup](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#base-setup)
 
 # Connecting the Sensor to a WiFi Network
 For the sensor to function, it must be connected to a WiFi network. There are 2 ways to do this:
@@ -195,3 +205,28 @@ The B button is special, because it enables both the front and rear LEDs. This m
 This is used for rotating things. For example, when using the 'Token' function, you can press B and rotate the pen to rotate a token.
 
 # Base Setup
+Each beta base sends out a unique ID when it is active. This ID allows Foundry to know exactly which base was moved, and can therefore be used to link a base to a token or actor. This can be configured in the 'Base Setup' tab in the 'Material Plane Configuration'.<br>
+<br>
+At the top, you'll find the data of the most recent base and selected token. Activating a different base, or selecting a different token will update this data.<br>
+At the bottom, you can linking tokens or actors to a base.<br>
+<br>
+You can link a base to a specific token on a specific scene, or to a specific actor (which will be active for all scenes).<br>
+By pressing the '+' button, you can add a new rule. Each rule has the following settings:
+
+* <b>Base Id</b>: The Id of the base that you want to link<br>
+* <b>Token Name</b>: The name of the token that you want to link (only required if 'Link Actor' is not enabled)<br>
+* <b>Token Scene</b>: The scene that you want this link to be active in (only required if 'Link Actor' is not enabled)<br>
+* <b>Actor Name</b>: The name of the actor that you want to link (only required if 'Link Actor' is enabled)<br>
+* <b>Link (Actor)</b>: Enabling this will link the actor, instead of the token. This makes the rule active for all scenes<br>
+* <b>ID</b>: Pressing this button will take the most recently detected base Id, and fill this in<br>
+* <b>Data</b>: Pressing this button will take the token data of the most recent selected token, and fill this in<br>
+* <b>Delete</b>: Delete the rule<br>
+
+Basic linking will follow these steps:
+1. Activate the desired base
+2. Select the desired token
+3. Press the '+' button to add a new rule
+4. Press the 'ID' and 'Data' buttons to fill in the base id and token data
+5. (Optional) enable 'Link Actor'
+
+You can also manually enter all the data.
