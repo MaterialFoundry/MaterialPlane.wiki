@@ -138,5 +138,12 @@ Using multipoint calibration you calibrate all four corners of your display at t
 8. If the token does not stay directly underneath the base you can either retry the calibration or make adjustments in the 'Transform' section in the 'Sensor' tab.
 
 #### Offset Calibration
+With the previous calibration methods you had to align the center of the base exactly with the corners of your display. Using offset calibration you can choose different points to calibrate to.<br>
+For example, if your display has a raised bezel, you could move a base into the corner against the bezel to form an easy to locate and accurate calibration point. You could also embed 4 infrared LEDs close to the corners of your display and use those as your calibration points, which would mean that you can calibrate very fast and accurate.<br>
+
+1. Calibrate using 'Single-Point' or 'Multipoint' calibration, but instead of placing bases in the corners of your display, you use your self-defined calibration points.
+2. Select 'Offset' calibration, and follow the exact procedure for 'Single-Point' calibration. This time you do need to place the bases in the corners of your display.
+
+Once you have performed these steps, whenever you need to recalibrate you only need to perform step 1 using your self-defined calibration points.
 
 # Base Setup
