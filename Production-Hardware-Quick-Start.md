@@ -48,8 +48,40 @@ If your Foundry server is secure or if it can't connect to the sensor for anothe
 3. The Foundry client should automatically connect to Material Companion, which should be displayed in the 'Overview' tab in Material Companion and through a notification in Foundry.
 4. If you have trouble connecting to Material Companion, try setting the 'Material Companion IP Address' to the 'Alternative Material Companion Address' shown in the 'Overview' tab in Material Companion.
 
-
 # Sensor Configuration
+You can perform the sensor configuration through the webserver (normally accessible from [http://materialsensor.local](http://materialsensor.local)) or from the 'Sensor' tab in the 'Material Plane Configuration' in Foundry.<br>
+<br>
+It is best if the sensor is mounted in (approximately) its final position above your display before continuing.
+
+## Brightness settings
+There are 2 brightness settings ('Brightness' and 'Minimum Brightness') and an 'Auto Exposure' button.<br>
+You should try the auto exposure first:
+1. Grab a base or pen and activate it (by touching the side of a base or a pressing a button on the pen), make sure it stays activated during the auto exposure process. Make sure only one base or pen is visible to the sensor. 
+2. Hold the base or pen near the center of the display
+3. Press the 'Auto Exposure' button
+4. The sensor will increase the brightness until it detects the base or pen and the brightness is close to 255
+
+<b>Tip</b>: You can keep the base activated without touching it: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.
+
+If the auto exposure did not work:
+1. Set 'Minimum Brightness' to around 100
+2. Slide 'Brightness' all the way down and slowly increase it until the base or pen is detected
+3. Keep increasing it until the maximum brightness is between 220 and 255
+4. If the base or pen is not detected, try increasing the minimum brightness
+5. If the sensor detects more points, increase the minimum brightness
+6. In tricky environments (for example with a lot of stray infrared light) you might have to find a balance between the 'Brightness' and 'Minimum Brightness' slider
+7. Move the base or pen across your display and make sure that the maximum brightness stays well above 'Minimum Brightness'
+
+## Update Rate
+
+## Averaging
+
+## Sensor Orientation
+You want to orient the sensor in such a way that your whole display is visible. You can do this by moving a base or pen to each corner and making sure the sensor can see detect it.<br>
+Make sure 'Calibration Enabled' is switched off in the 'Calibration' section. 
+
+<b>Tip</b>: You can keep the base activated without touching it: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.<br>
+If you do this with 4 bases and move them into each corner of your display, you can immediately check if the whole display is in view of the sensor.
 
 # Sensor Calibration
 
