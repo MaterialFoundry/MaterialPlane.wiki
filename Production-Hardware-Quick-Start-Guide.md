@@ -9,6 +9,7 @@ When first setting up, you should generally move through these steps in order.<b
 *  [Using Bases](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-bases)
 *  [Using the Pen](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-the-pen)
 * [Base Setup](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#base-setup)
+* [Updating Hardware](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide/#updating-hardware)
 
 # Connecting the Sensor to a WiFi Network
 For the sensor to function, it must be connected to a WiFi network. There are 2 ways to do this:
@@ -230,3 +231,22 @@ Basic linking will follow these steps:
 5. (Optional) enable 'Link Actor'
 
 You can also manually enter all the data.
+
+# Updating Hardware
+
+### Sensor
+The sensor firmware and webserver can be updated using Material Companion or using the webserver.
+
+#### Material Companion
+Please follow [this](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane) guide.
+
+#### Webserver
+1. Get the latest firmware (Sensor_Production_Firmware.bin) or webserver (Webserver.bin) release from (here)[https://github.com/MaterialFoundry/MaterialPlane_Sensor/releases]
+2. Navigate to the webserver (normally accessible from [http://materialsensor.local](http://materialsensor.local))
+3. Near the bottom, press 'Update', which will load a new page
+4. Select whether you want to update the firmware or webserver
+5. Press the 'Browse' button to browse to the firmware or drag the file into the white box
+6. Wait for the update to complete
+
+### Base & Pen
+The base and pen can be updated using Material Companion. Please follow [this](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane) guide.
