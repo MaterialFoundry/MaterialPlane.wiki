@@ -111,7 +111,7 @@ Calibration is performed in the 'Sensor' tab of the 'Material Plane Configuratio
 Under the 'Calibration' section you can find 2 checkboxes. These checkboxes allow you to enable or disable the calibration and calibration offset. Switching them off will result in the sensor outputting raw position data, switching them on will result in the sensor outputting calibrated data (assuming you've performed the calibration procedure).<br>
 <br>
 Below that there's a 'Calibrate' button that will start the calibration procedure.<br>
-<b>Note</b>: Calibration must be performed using bases, you cannot calibrate with a pen.<br>
+<b>Note</b>: Calibration must be performed using bases, you cannot calibrate with a pen. It is essential that the orientation of the base stays constant during the calibration procedure (for example, the LED should always stay in the top-right).<br>
 There are 3 calibration options:
 
 #### Single-Point Calibration
@@ -145,5 +145,35 @@ For example, if your display has a raised bezel, you could move a base into the 
 2. Select 'Offset' calibration, and follow the exact procedure for 'Single-Point' calibration. This time you do need to place the bases in the corners of your display.
 
 Once you have performed these steps, whenever you need to recalibrate you only need to perform step 1 using your self-defined calibration points.
+
+# Using Bases
+#### Switching a Base On or Off
+You can switch bases on using the slide switch at the top. Sliding it to the right (towards the LED) switches it on, indicated by 4 flashes of the red LED. Sliding it to the left (away from the LED) switches it off, indicated by 2 flashes of the red LED.
+
+#### Base Activation
+A base is activated by touching the right of left side of the base, which will switch on the red LED and it will start emitting data to the sensor. You can adjust the sensitivity using Material Companion, as is explained [here](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane).<br>
+If you notice that the base stays activated, try lowering the sensitivity.
+
+#### Mounting Minis
+By gluing a magnet to the underside of a mini you can easily attach it to a base. Take care to glue the magnet using the correct polarity. Easiest way is to place the magnet on the base, applying a drop of superglue to the center of the magnet, and placing the mini on top. Take care to not use too much glue or you might glue the magnet to the base.<br>
+You can also choose to just place a mini on top of the base without any magnets, but it will be less stable.<br>
+<br>
+When mounting minis, make sure that the LED is not obscured the the base or any other part (such as weapons, shields, etc) of the mini, because there needs to be line of sight between the LED and sensor.
+
+#### Orientation and Holding of Bases
+During the calibration procedure you had to keep the orientation of the base constant, for example by keeping the LED in the top-right. When using the base you have to stick to this orientation, so rotating the base is not possible. You can, of course, rotate the mini on top of the base.<br>
+<br>
+When moving bases, you should try to keep them as horizontal as possible. Make sure your finger or any other object does not obscure the LED because there needs to be line of sight between the LED and sensor.
+
+#### Token Detection
+There are 2 ways Material Plane can detect which token has to be moved when a base is moved:<br>
+<br>
+The main method is to use the id of the base, which can be linked to a specific token or actor. This means that whenever a specific base is moved, it will only move the linked token or actor (see [Base Setup](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#base-setup) for more info on how to configure that).<br>
+<br>
+A secondary, fallback method is to use the location of the base. Whenever a base is moved, Material Plane checks if there are any tokens close enough. If there are, it will pick the nearest (that is allowed to be moved) and move that token. The disadvantage of this method is that if any interruption occurs, the token might be dropped. It can also result in the wrong token being moved if multiple tokens are close to each other.<br>
+<br>
+Whenever more than one base is moved at a time, the fallback method is always used.
+
+# Using the Pen
 
 # Base Setup
