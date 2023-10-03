@@ -175,5 +175,23 @@ A secondary, fallback method is to use the location of the base. Whenever a base
 Whenever more than one base is moved at a time, the fallback method is always used.
 
 # Using the Pen
+The pen can perform many functions, such as opening doors, moving the canvas, placing templates, and more.
+
+#### Pen Activation
+The pen is activated whenever one of its buttons are pressed, and it will stay activated for a set amount of time. By default this is 10 seconds, but this can be configured using Material Companion as explained [here](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane).
+
+#### Holding the Pen
+To use the pen, the side with the LEDs must be facing up, towards the sensor. For the A, C and D buttons, only the front LED needs to be exposed. When pressing the B button both the front and rear LED need to be exposed.<br>
+<br>
+In general, it's best to hold the pen like a normal writing pen: the thumb and index finger hold the pen close to the buttons, with the rear of the pen resing on the part of the hand connecting the thumb and index finger.
+
+#### Pen Menu
+By pressing the C button the pen menu will open. Here, you can select the function of the pen. You select the function using either the C or D button. You can move the menu around by pressing and holding the center (Material Foundry logo) using the C or D button.<br>
+<br>
+You can enable an info display by pressing the 'i' button in the pen menu. This info display displays the current function and the function of each button.
+
+#### B Button
+The B button is special, because it enables both the front and rear LEDs. This means that the orientation of the pen can be determined.<br>
+This is used for rotating things. For example, when using the 'Token' function, you can press B and rotate the pen to rotate a token.
 
 # Base Setup
