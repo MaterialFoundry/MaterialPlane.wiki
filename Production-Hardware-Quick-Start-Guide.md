@@ -1,7 +1,7 @@
 This guide will cover all the essentials for getting Material Plane up and running.<br>
 When first setting up, you should generally move through these steps in order.<br>
 
-* [Connecting the Sensor to a WiFi Network](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#connecting-the-sensor-to-a-wifi-network)
+* [Connecting the Sensor to a WiFi Network](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#connecting-the-sensor-to-a-wifi-network)
 * [Installing the Foundry Module](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#installing-the-foundry-module)
 * [Basic Module Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#basic-module-configuration)
 *  [Sensor Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#sensor-configuration)
