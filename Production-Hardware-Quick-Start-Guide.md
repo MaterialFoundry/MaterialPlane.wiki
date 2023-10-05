@@ -2,14 +2,14 @@ This guide will cover all the essentials for getting Material Plane up and runni
 When first setting up, you should generally move through these steps in order.<br>
 
 * [Connecting the Sensor to a WiFi Network](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#connecting-the-sensor-to-a-wifi-network)
-* [Installing the Foundry Module](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#installing-the-foundry-module)
-* [Basic Module Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#basic-module-configuration)
-*  [Sensor Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#sensor-configuration)
-*  [Sensor Calibration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#sensor-calibration)
-*  [Using Bases](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-bases)
-*  [Using the Pen](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#using-the-pen)
-* [Base Setup](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start#base-setup)
-* [Updating Hardware](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide/#updating-hardware)
+* [Installing the Foundry Module](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#installing-the-foundry-module)
+* [Basic Module Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#basic-module-configuration)
+*  [Sensor Configuration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#sensor-configuration)
+*  [Sensor Calibration](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#sensor-calibration)
+*  [Using Bases](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#using-bases)
+*  [Using the Pen](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#using-the-pen)
+* [Base Setup](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#base-setup)
+* [Updating Hardware](https://github.com/MaterialFoundry/MaterialPlane/wiki/Production-Hardware-Quick-Start-Guide#updating-hardware)
 
 # Connecting the Sensor to a WiFi Network
 For the sensor to function, it must be connected to a WiFi network. There are 2 ways to do this:
