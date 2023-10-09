@@ -6,7 +6,7 @@ After following one of those guides, please continue to the [configuration](http
 
 # Beta Kit Sensor
 <ol>
-<li>Download the latest version of <a href="https://www.arduino.cc/">Arduino</a></li>
+<li>Download and install version 1.8.19 of the <a href="https://www.arduino.cc/">Arduino</a> software</li>
 <li>Download and install the <a href="https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them">USB drivers</a></li>
 <li>Download and install the <a href="https://github.com/me-no-dev/arduino-esp32fs-plugin">ESP32 filesystem uploader</a></li>
 <li>Add <b>v1.0.6</b> (v2.0.0 is currently not supported) of the ESP32 boards to Arduino. To do so, follow <a href="https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html">this</a> guide</li>
@@ -20,7 +20,7 @@ After following one of those guides, please continue to the [configuration](http
 
 # DIY Sensor
 <ol>
-<li>Download the latest version of <a href="https://www.arduino.cc/">Arduino</a></li>
+<li>Download and install version 1.8.19 of the <a href="https://www.arduino.cc/">Arduino</a> software</li>
 <li>Download and install the <a href="https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers">USB drivers</a></li>
 <li>Download and install the <a href="https://github.com/me-no-dev/arduino-esp32fs-plugin">ESP32 filesystem uploader</a></li>
 <li>Add <b>v1.0.6</b> (v2.0.0 is currently not supported) of the ESP32 boards to Arduino. To do so, follow <a href="https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html">this</a> guide</li>
