@@ -74,7 +74,7 @@ You should try the auto exposure first:
 3. Press the 'Auto Exposure' button
 4. The sensor will increase the brightness until it detects the base or pen and the brightness is close to 255
 
-<b>Tip</b>: You can keep the base activated without touching it: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.
+<b>Tip</b>: You can keep the base activated without touching it: Touch the right side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.
 
 If the auto exposure did not work:
 1. Set 'Minimum Brightness' to around 100
@@ -112,7 +112,7 @@ Make sure 'Calibration Enabled' is switched off in the 'Calibration' section.<br
 <br>
 For the best results, you want the sensor to see slightly more than the display. If, for example, the display covers only 50% of the sensing area, the effective resolution of the sensor drops by half. This means that the position data is less accurate and can reduce the smoothness of the positioning.
 
-<b>Tip</b>: You can keep the base activated without touching it: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.<br>
+<b>Tip</b>: You can keep the base activated without touching it: Touch the right side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking. The base is now in 'always on' mode. You can switch it back by either switching the base off and on, or by doing the same procedure again.<br>
 If you do this with 4 bases and move them into each corner of your display, you can immediately check if the whole display is in view of the sensor.
 
 # Sensor Calibration
@@ -138,7 +138,7 @@ Using single-point calibration you calibrate each corner one at a time.
 8. If the token does not stay directly underneath the base you can either retry the calibration or make adjustments in the 'Transform' section in the 'Sensor' tab.
 
 #### Multipoint Calibration
-Using multipoint calibration you calibrate all four corners of your display at the same time. To do this you must use 4 bases and have them activated at the same time. The easiest way to do this is to put the bases in 'always-on' mode: Touch the side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking.
+Using multipoint calibration you calibrate all four corners of your display at the same time. To do this you must use 4 bases and have them activated at the same time. The easiest way to do this is to put the bases in 'always-on' mode: Touch the right side of the base very short, wait for the red LED to switch off, touch the side of the base again. Repeat this 5 times and the red LED will start blinking.
 
 1. Make sure Foundry is running full-screen (F11).
 2. Select 'Multipoint Calibration'.
