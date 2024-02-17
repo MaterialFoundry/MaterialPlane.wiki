@@ -1,4 +1,4 @@
-# This is still a work in progress!
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
 
 # Introduction
 This is a guide for setting up and using the Material Plane beta hardware.<br>
