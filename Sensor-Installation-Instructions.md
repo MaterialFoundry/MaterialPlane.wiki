@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 This page contains instructions on how to install the firmware onto the Material Plane sensor.<br>
 Depending on what hardware you have, you will need to follow a different guide:<br>
 For the beta kit sensor, follow [this](https://github.com/CDeenen/MaterialPlane/wiki/Sensor-Installation-Instructions#beta-kit-sensor) guide.<br>
