@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 TLDR: You press a switch on the mini's base, the corresponding token moves.<br>
 <br>
 Minis are placed on top of 3D printed bases that contain IR LEDs. These LEDs are powered by a CR2032 battery that's located in the base, and the LED is switched on using a small switch on the side of the base. An IR sensor (DFRobot SEN0158), which is basically a stand-alone WiiMote camera, interfaces with an ESP32 microcontroller using I2C, and gives the coordinates and intensity of up to 4 IR points.<br>
