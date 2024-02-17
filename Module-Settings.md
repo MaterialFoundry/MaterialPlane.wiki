@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 In the module settings, you can configure some module-specific settings. You can enter the module settings by clicking 'Configure Settings' in the 'Game Settings' sidebar tab, then click 'Module Settings' in the top right, and look for 'Material Plane'.
 
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/ModuleSettings.jpg" align="right" height="500">
