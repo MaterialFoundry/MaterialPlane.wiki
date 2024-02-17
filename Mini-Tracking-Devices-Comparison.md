@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 There are a few options when it comes down to the tracking of physical miniatures. On this page I will give an overview of these options, and a comparison between them.
 
 ## Contents
