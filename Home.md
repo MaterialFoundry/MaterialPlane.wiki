@@ -1,4 +1,4 @@
-# This wiki is a work in progress!
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
 
 # Material Plane
 Material Plane is a <a href="https://foundryvtt.com/">Foundry VTT</a> module that allows physical minis to be tracked by Foundry when using a horizontally mounted TV. This allows you to bring the joy of physical minis into Foundry.<br>
