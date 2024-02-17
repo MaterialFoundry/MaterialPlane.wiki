@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/Bases.jpg" width="500">
  <BR CLEAR="right" />
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/MiniWithBase.jpg" width="500">
