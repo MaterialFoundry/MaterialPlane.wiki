@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 You can enable debugging through the browser console (also works with the Foundry application).<br>
 ## Opening the console
 1. Press F12 to open 'Developer Tools'
