@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 # Introduction
 Material Plane uses a sensor to detect the location of one or more IR bases (or IR pens). This data transmission is done either through a websocket or through the USB port.
 
