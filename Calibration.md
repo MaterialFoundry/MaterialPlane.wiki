@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/Module/CalibrationMenu.png" align="right" HSPACE="5" width="350">
 Before the module can be used, it has to be calibrated. The calibration values are stored, so a recalibration is only necessary when either the sensor, or the TV has been moved.<br>
 <br>
