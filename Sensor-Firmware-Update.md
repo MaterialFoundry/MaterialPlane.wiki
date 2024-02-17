@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 You can update the sensor over the air (from the webserver) or by connecting it to your computer through the USB port.
 
 ### Over the Air Updates
