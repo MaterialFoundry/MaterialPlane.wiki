@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 The Material Plane sensor hosts its own webserver through which you can configure the sensor.
 
 ## Accessing the Webserver
