@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 Foundry is made for digital play, but there are some modules available that might enhance your experience when using physical minis:
 
 <ul>
