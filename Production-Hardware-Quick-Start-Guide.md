@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 This guide will cover all the essentials for getting Material Plane up and running.<br>
 When first setting up, you should generally move through these steps in order.<br>
 
