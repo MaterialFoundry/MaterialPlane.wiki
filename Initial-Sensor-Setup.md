@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 <b>Note: It is possible to connect to the sensor through USB instead of WiFi. Info on how to configure that can be found <a href="https://github.com/CDeenen/MaterialPlane/wiki/Beta-Hardware-Guide#connecting-through-material-server">here</a></b><br>
 <br>
 For this guide, I will assume that you use the sensor in a standard configuration. This means that it is connected to your local WiFi network, your Foundry server is run locally and unsecured (no SSL), and the sensor connects to Foundry directly (without Material Server, and over WiFi).<br>
