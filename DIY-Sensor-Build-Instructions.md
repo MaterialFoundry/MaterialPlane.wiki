@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 <img src="https://github.com/CDeenen/MaterialPlane/blob/master/Img/DIY Hardware/FullSensor.jpg" width="500">
 
 There are 2 options for building a DIY sensor: a basic and a full sensor.<br>
