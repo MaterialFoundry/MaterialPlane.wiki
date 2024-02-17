@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 Material Plane can be quite taxing on your computer, because it'll cause the vision of moving tokens to be updated constantly. There are, however, some things you can do to improve performance. All the settings discussed below are only relevant for the computer that your players use (the one connected to the TV), the GM's PC should not notice a significant performance hit when using Material Plane.
 
 This guide will only cover performance improvements related to Material Plane. There are ways to improve the overall performance for Foundry, if you're looking for help with that you could try the [troubleshooting tool](https://prezi.com/view/Wpq1WQv92LC1KNwwAEyG/), check the Foundry [Reddit](https://www.reddit.com/r/FoundryVTT/) or [Discord server](https://discord.gg/Zw3t3bdU49), or use Google.
