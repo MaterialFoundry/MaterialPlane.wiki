@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 ## Connecting Through Material Server
 Most users will not need to use Material Server, however, using Material Server can be useful in the following situations:
 
