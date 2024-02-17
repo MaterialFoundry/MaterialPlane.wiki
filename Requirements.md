@@ -1,3 +1,5 @@
+# This wiki is deprecated, new documentation [here](https://materialfoundry.github.io/MaterialPlane/).
+
 You need the following for this module to work:
 <ul>
 <li><b>Horizontally mounted TV</b></li>
