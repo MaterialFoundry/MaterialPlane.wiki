@@ -1,4 +1,6 @@
-<b>Touch screen support is still experimental. There might be issues with either the module, or due to hardware limitations. Right now I cannot recommend that anyone buys a touch capable screen or IR touch frame for Material Plane, it is probably better to wait until this has been tested more extensively.</b><br>
+<b>Touch screen support is still experimental. There might be issues with either the module, or due to hardware limitations. Right now I cannot recommend that anyone buys a touch capable screen or IR touch frame for Material Plane, it is probably better to wait until this has been tested more extensively.<br>
+<br>
+Touch screen functionality is currently broken in Foundry v11.</b><br>
 
 # Contents
 * <a href="https://github.com/CDeenen/MaterialPlane/wiki/Touch-Screen-Guide#requirements">Requirements</a>
